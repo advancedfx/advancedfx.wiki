@@ -7,7 +7,7 @@ Command | Source 1 game support
 [[mirv_aim|Source:mirv_aim]] | CS:GO
 [[mirv_camexport|Source:mirv_camexport]] | several
 [[mirv_camimport|Source:mirv_camimport]] | several
-[[mirv_camimo|Source:mirv_camio]] | several
+[[mirv_camio|Source:mirv_camio]] | several
 [[mirv_campath|Source:mirv_campath]] | several
 [[mirv_cmd|Source:mirv_cmd]] | several
 [[mirv_cvar_hack|Source:mirv_cvar_hack]] | CS:GO + ?
