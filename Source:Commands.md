@@ -7,6 +7,7 @@ Command | Source 1 game support
 [[mirv_aim|Source:mirv_aim]] | CS:GO
 [[mirv_camexport|Source:mirv_camexport]] | several
 [[mirv_camimport|Source:mirv_camimport]] | several
+[[mirv_camimo|Source:mirv_camio]] | several
 [[mirv_campath|Source:mirv_campath]] | several
 [[mirv_cmd|Source:mirv_cmd]] | several
 [[mirv_cvar_hack|Source:mirv_cvar_hack]] | CS:GO + ?
@@ -17,6 +18,7 @@ Command | Source 1 game support
 [[mirv_gameoverlay|Source:mirv_gameoverlay]] | several
 [[mirv_input|Source:mirv_input]] | several
 [[mirv_listentities|Source:mirv_listentities]] | CS:GO
+[[mirv_pgl|Source:mirv_pgl]] | CS:GO
 [[mirv_replace_name|Source:mirv_replace_name]] | CS:GO
 [[mirv_skip|Source:mirv_skip]] | CS:GO + ?
 [[mirv_snd_filter|Source:mirv_snd_filter]] | CS:GO
