@@ -1,5 +1,9 @@
 [![AfxHookGoldSrc features image](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Hlae_features_image.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlae_features_image.jpg)
 
+# **Not supported anymore**
+
+As of 2017-07-10 [HLAE does not support GoldSrc anymore](http://advancedfx.style-productions.net/forum/viewtopic.php?f=17&t=2127).
+
 # About
 
 AfxHookGoldSrc is HLAE's main and traditional hook for the GoldSrc engine (inlcudes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
