@@ -15,3 +15,10 @@ Frequently asked questions and answers, tips and tricks can be found in here.
 * **[[Links]]**<br />Links to groups and sites related to Half-Life, MDT an movie making.
 * **[[Coordinate systems]]**<br />Lists references about various coordinate systems i.e. the ([[Half-Life coordinate system]])
 * **[[HLAE Interfaces]]**<br />Interfaces HLAE can expose, that may be helpful for other tools wanting to interact with it. Includes example code.
+
+## Tools by other developers:
+
+* **hl-capture**<br />
+https://github.com/YaLTeR/hl-capture
+* **Source Demo Render**<br />
+https://github.com/crashfort/SourceDemoRender
