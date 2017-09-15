@@ -58,6 +58,21 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+## Loading CSSV34 (old Counter-Strike Source)
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe of CSSV34.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game cstrike -afxV34</tt>
+
+Attention: the -afxV34 parameter is case sensitive!
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
 # Features
 
 * [[easy smooth camera paths|Source:mirv_campath]]
