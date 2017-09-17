@@ -5,7 +5,7 @@ This category lists most of the [[AfxHookSource]] console commands.
 Command | Source 1 game support
 --- | ---
 [[mirv_aim|Source:mirv_aim]] | CS:GO
-[[mirv_agr|Source:mirv_agr]] | CS:GO, TF2
+[[mirv_agr|Source:mirv_agr]] | CS:GO, CSSV34, TF2
 [[mirv_calcs|Source:mirv_calcs]] | CS:GO
 [[mirv_cam|Source:mirv_cam]] | CS:GO
 [[mirv_camexport|Source:mirv_camexport]] | several
