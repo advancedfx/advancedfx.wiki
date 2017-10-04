@@ -1,5 +1,9 @@
 This command supports recording voice audio separately from normal game audio and also blocking specific voice audio.
 
+# Supported Games
+
+Only Counter-Strike: Global Offensive is supported.
+
 # mirv_voice block
 
 This command allows blocking voice audio of specific entities / players.
