@@ -19,7 +19,7 @@ Adds the current time and view to the path. (If you happen to exactly hit a time
 
 Currently you need to add at least 4 points before you can enable the camera path.
 
-# Enable the currernt path
+# Enable the current path
 
 <tt>mirv_campath enable _0|1_</tt>
 
