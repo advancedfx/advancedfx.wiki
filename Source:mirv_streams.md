@@ -15,7 +15,9 @@ We [already asked Valve for help](https://twitter.com/dtugend/status/70066954811
 
 # Things you should know
 
-While the preview always shows the in-eye weapon and HUD, if the streams recorded by <tt>mirv_streams record</tt>have in-eye weapon or HUD depends on their drawHud (default 0 (off)) and drawViewModel (default 1 (on)) options.
+You should only use the default preview slot (meaning only 1 stream in preview), since the multi-stream preview is bugged.
+
+Streams are created with drawViewModel -1 and drawHud 0 as default for backwards compatiblity. You might want to set the drawHud property to -1 (-1 means use the game default for those two). For examples see bellow.
 
 You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
 
