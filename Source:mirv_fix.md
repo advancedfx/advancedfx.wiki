@@ -20,7 +20,7 @@ Syntax: <tt>mirv_fix oldDuckFix _**0**|1_</tt>
 
 For CS:GO only, allows to raise / set the FPS limit for physics (i.e. rag dolls, so they don't freeze upon high host_framerate). 
 
-Syntax: <tt>mirv_fix oldDuckFix _\<fValue\>_</tt>
+Syntax: <tt>mirv_fix physicsMaxFps _\<fValue\>_</tt>
 * **_\<fValue\>_**: Floating point or integer value to set as new limit (CS:GO's default is 9999 at the moment).
 
 # mirv_fix playerAnimState
