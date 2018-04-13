@@ -4,14 +4,11 @@ This command accesses the HLAE / AfxHookSource streams system.
 
 Only Counter-Strike: Global Offensive is supported.
 
-# Feburary 17th CS:GO update
-
-Due to the February 17th CS:GO update, the streams are much less accurate than they used to before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
-We [already asked Valve for help](https://twitter.com/dtugend/status/700669548115066880).
-
 # Current Limitations
 
 * Special materials with special shaders can be problematic (inaccurate)
+* Due to breakage in HLAE replacement shaders with the February 17th 2016 CS:GO update, the streams are much less accurate than they used to be before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
+
 
 # Things you should know
 
