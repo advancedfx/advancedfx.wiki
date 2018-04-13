@@ -160,6 +160,10 @@ Next we tell it to manipulate the stream by making a stream suitable for the dep
 
 If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
 
+# Related tutorials
+
+* [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
+
 # See also
 
 * [[Source:Commands]]
