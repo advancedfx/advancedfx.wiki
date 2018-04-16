@@ -30,6 +30,8 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Loading Counter-Strike Source
 
+**For the old CSSV34 version see [Loading CSSV34 (old Counter-Strike Source)](#loading-cssv34-old-counter-strike-source) bellow.**
+
 Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
@@ -72,6 +74,36 @@ Attention: the -afxV34 parameter is case sensitive!
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
+
+## Loading Alien Swarm
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the swarm.exe in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -game swarm -w 1280 -h 720</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Loading Left 4 Dead 2
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the left4dead2.exe in the <tt>..\Steam\steamapps\common\Left 4 Dead 2</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -game left4dead2 -w 1280 -h 720</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
 
 # Features
 
