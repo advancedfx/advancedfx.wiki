@@ -21,6 +21,7 @@ Command | Source 1 game support
 [[mirv_gameoverlay\|Source:mirv_gameoverlay]] | several
 [[mirv_input\|Source:mirv_input]] | several
 [[mirv_listentities\|Source:mirv_listentities]] | CS:GO
+[[mirv_loadlibrary\|Source:mirv_loadlibrary]] | several
 [[mirv_pgl\|Source:mirv_pgl]] | CS:GO
 [[mirv_replace_name\|Source:mirv_replace_name]] | CS:GO
 [[mirv_skip\|Source:mirv_skip]] | CS:GO + ?
