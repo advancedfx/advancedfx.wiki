@@ -30,3 +30,9 @@ Command | Source 1 game support
 [[mirv_streams\|Source:mirv_streams]] | CS:GO
 [[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO
 [[mirv_voice\|Source:mirv_voice]] | CS:GO
+
+# Built in command help / navigation
+
+The manual doesn't cover all the options available through the commands. Basically enter the command into console without options to get help for that command. If the help console text displays a sub-command with [...] behind it, then you can enter everything in-front to get more help for that sub-command.
+
+If you mistype anything after a command, then it will print the most specific sub-command help it can find.
