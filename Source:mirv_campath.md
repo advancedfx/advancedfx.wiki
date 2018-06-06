@@ -69,7 +69,7 @@ If no file path is specified, the file we be loaded from where the game .exe fil
 
 Currently the path needs to be enabled again after loading it:
 
-<tt>mirv_campath enable 1</tt>
+<tt>mirv_campath enabled 1</tt>
 
 # Saving a path
 
