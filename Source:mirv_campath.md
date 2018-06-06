@@ -21,7 +21,7 @@ Currently you need to add at least 4 points before you can enable the camera pat
 
 # Enable the current path
 
-<tt>mirv_campath enable _0|1_</tt>
+<tt>mirv_campath enabled _0|1_</tt>
 
 If you enter 1 the path is enabled (or enter 0 to disable).
 
