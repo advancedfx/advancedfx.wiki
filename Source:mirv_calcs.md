@@ -6,6 +6,8 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Basic Guide
 
+These commands are only a handful of combinations you can use.  
+
 `mirv_calcs handle add key <name1> <spectator slot number>`  
 This will determine which entity or player you want to follow. The slot number of the player can be found on the spectator HUD, on top their avatars. You can also use `mirv_calcs handle add index <name> <index number>` where the index number can be found with `mirv_listentities`.
 
