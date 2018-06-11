@@ -201,7 +201,7 @@ You might also want to check the FAQ and tricks at the specific events.
 
 ## Field Of View
 
-This works for **true** HLTV demos only (meaning POV/in-eye demos with dem_forehltv 1 won't work, for a workaround see [this forum topic](http://advancedfx.style-productions.net/forum/viewtopic.php?f=6&t=1601)).
+This works for **true** HLTV demos only (meaning POV/in-eye demos with dem_forehltv 1 won't work, for a workaround see [this forum topic](http://forum.advancedfx.org/viewtopic.php?f=6&t=1601)).
 
 The Field Of View can be set using the <tt>FOV</tt> field present i.e. in the CAMPATH and CAMERA events.
 
