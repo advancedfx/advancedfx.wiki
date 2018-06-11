@@ -12,7 +12,7 @@ These commands are only a handful of combinations you can use.
 This will determine which entity or player you want to follow. The slot number of the player can be found on the spectator HUD, on top their avatars. You can also use `mirv_calcs handle add index <name> <index number>` where the index number can be found with `mirv_listentities`.
 
 `mirv_calcs vecAng add handleAttachment <name2> <name1> <attachment name>`  
-This will allow you to choose which object you want the camera to attach to. The attachment names can be found in .qc files which need to be decompiled from .mdl files, which can be found in the game files. If you are too lazy to do that, we have compiled a list of a few useful attachment names, [listed below](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_calcs#list-of-attachment-names).  
+This will allow you to choose which object you want the camera to attach to. The attachment names can be found in .qc files which need to be decompiled from .mdl files that can be found in the game files. If you are too lazy to do that, we have compiled a list of a few useful attachment names, [listed below](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_calcs#list-of-attachment-names).  
 
 `mirv_calcs vecAng add value <name3> <fX> <fY> <fZ> <rX> <rY> <rZ>`  
 This will determine the positioning and rotation of the camera.  
@@ -28,6 +28,8 @@ Use this if the model is invisible.
 
 `mirv_cam source calcVecAngClear`  
 This will disable the camera, for when you want to reset the camera back to default.  
+
+**Tip:** You can use `mirv_cam offset <fX> <fY> <fZ> <rX> <rY> <rZ>` to adjust the position and rotation all at once rather than editing the vecAng values one by one.  
 
 # Example #1: Static Face Camera
 
