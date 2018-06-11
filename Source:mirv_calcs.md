@@ -77,7 +77,6 @@ These are a few useful objects, weapons, or body parts you can use for handleAtt
 ### Weapons
 * knife
 * pistol
-* muzzle_flash
 * weapon_hand_L
 * weapon_hand_R 
 
