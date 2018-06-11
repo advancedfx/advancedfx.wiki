@@ -2,7 +2,7 @@
 
 # **Not supported anymore**
 
-As of 2017-07-10 [HLAE does not support GoldSrc anymore](http://advancedfx.style-productions.net/forum/viewtopic.php?f=17&t=2127).
+As of 2017-07-10 [HLAE does not support GoldSrc anymore](http://forum.advancedfx.org/viewtopic.php?f=17&t=2127).
 
 # About
 
