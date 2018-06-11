@@ -12,7 +12,7 @@ These commands are only a handful of combinations you can use.
 This will determine which entity or player you want to follow. The slot number of the player can be found on the spectator HUD, on top their avatars. You can also use `mirv_calcs handle add index <name> <index number>` where the index number can be found with `mirv_listentities`.
 
 `mirv_calcs vecAng add handleAttachment <name2> <name1> <attachment name>`  
-This will allow you to choose which object you want the camera to attach to. The attachment names can be found in .qc files which need to be decompiled from .mdl files. If you are too lazy to do that, we have compiled a list of a few useful attachment names, [listed below](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_calcs#list-of-attachment-names).  
+This will allow you to choose which object you want the camera to attach to. The attachment names can be found in .qc files which need to be decompiled from .mdl files, which can be found in the game files. If you are too lazy to do that, we have compiled a list of a few useful attachment names, [listed below](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_calcs#list-of-attachment-names).  
 
 `mirv_calcs vecAng add value <name3> <fX> <fY> <fZ> <rX> <rY> <rZ>`  
 This will determine the positioning and rotation of the camera.  
@@ -61,7 +61,7 @@ This will disable the camera, for when you want to reset the camera back to defa
 
 # List of Attachment Names
 
-These are objects, weapons, or body parts you can use for handleAttachment to let the camera focus on that specific object.  
+These are a few useful objects, weapons, or body parts you can use for handleAttachment to let the camera focus on that specific object.  
 ### Body
 * facemask 
 ### Equipment
