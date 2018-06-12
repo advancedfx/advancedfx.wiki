@@ -63,7 +63,10 @@ This will disable the camera, for when you want to reset the camera back to defa
 
 # List of Attachment Names
 
-These are a few useful objects, weapons, or body parts you can use for handleAttachment to let the camera focus on that specific object.  
+You can use these for handleAttachment to let the camera focus on that specific attachment of a model / entity object.
+
+## Player model attachments
+
 ### Body
 * facemask 
 ### Equipment
@@ -80,7 +83,9 @@ These are a few useful objects, weapons, or body parts you can use for handleAtt
 * weapon_hand_L
 * weapon_hand_R 
 
+## Weapon model attachments
 
+* muzzle_flash
 
 
 
