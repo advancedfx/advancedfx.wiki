@@ -120,7 +120,7 @@ The command reference / list for AfxHookSource.
 
 ## Camexport / Camimport Video Tutorials
 
-Please not that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
+Please note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
 
 ### English
 
