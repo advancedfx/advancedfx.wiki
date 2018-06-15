@@ -6,7 +6,7 @@ AfxHookSource is a small hook for the Source engine for movie makers. It only ha
 
 # Installation
 
-Download form the official website ( http://advancedfx.org/ ) and extract the latest HLAE.
+Download from the official website ( http://advancedfx.org/ ) and extract the latest HLAE.
 
 ## Loading Counter-Strike Global Offensive
 
