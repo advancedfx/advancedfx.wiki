@@ -43,7 +43,7 @@ This will disable the camera, for when you want to reset the camera back to defa
 
 `mirv_cam source calcVecAng ofsKey0`
 
-# Example #2: Static Active Weapon Camera ([Video](https://www.youtube.com/watch?v=WtKC8uz57o8))
+# Example #2: Static Active Weapon Camera ([Video](https://www.youtube.com/watch?v=WtKC8uz57o8) by Z8)
 
 `mirv_calcs handle add index name1 3`  
 
