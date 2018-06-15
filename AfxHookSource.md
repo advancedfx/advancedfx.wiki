@@ -2,7 +2,7 @@
 
 # About
 
-AfxHookSource is a small hook for the Source engine for movie makers. It only has very few Commands. The supported Source engine games are listed at _Installation_ (bellow), however you can try for your game too and tell us the results.
+AfxHookSource is a small hook for the Source engine for movie makers. It only has very few Commands. The supported Source engine games are listed at _Installation_ (below), however you can try for your game too and tell us the results.
 
 # Installation
 
