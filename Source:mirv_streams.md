@@ -134,7 +134,7 @@ There are two methods to get high precision depth / OpenEXR support:
 Enter the following lines into console:<br />
 <tt>mirv_streams add depth myDepthF</tt><br />
 <tt>mirv_streams edit myDepthF depthValMax 8192.0</tt><br />
-<tt>mirv_streams edit myDetphF captureType depthF </tt>
+<tt>mirv_streams edit myDepthF captureType depthF </tt>
 
 If you want to have the OpenEXR files with ZIP compression (probably slower), then use <tt>depthFZIP</tt> instead of <tt>depthF</tt>.
 
