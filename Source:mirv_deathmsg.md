@@ -1,5 +1,9 @@
 This command allows to filter death notifications and to control the death notification display time.
 
+# PanoramaUI
+
+This command has breaking changes in the HLAE PanoramaUI edition, please stick with the built-in command help and the changelog examples until this manual entry is updated: https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_replace_name
+
 # Supported games
 
 Only Counter-Strike: Global Offensive is supported!
