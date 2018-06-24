@@ -1,5 +1,9 @@
 This command allows to replace name in death notices and bottom bar, however won't replace GOTV player bars on left/right side of the screen.
 
+# PanoramaUI
+
+This command has breaking changes in the HLAE PanoramaUI edition, please stick with the built-in command help and the changelog examples until this manual entry is updated: https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_replace_name
+
 # Supported games
 
 * Counter-Strike: Global Offensive
