@@ -4,7 +4,7 @@ Half-Life Advanced Effects (HLAE), is a collection of tools to enrich Source (ma
 
 # Download
 
-Download from the official page: https://www.advancedfx.org/
+Download from the official page: https://www.advancedfx.org/download/
 
 # [[Manual|Home]]
 
