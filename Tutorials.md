@@ -3,3 +3,19 @@
 See <tt>[[mirv_fix blockObserverTarget|Source:mirv_fix#mirv_fix-blockobservertarget]]</tt> command.
 
 ## [[Smoother Demos|Source:Smoother Demos]]
+
+## Camexport / Camimport Video Tutorials
+
+Please note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
+
+### English
+
+http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
+
+### German
+
+http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
+
+## Easy wallhack (CS:GO)
+
+For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and following the instructions printed in the console. Works best with GOTV demos.
