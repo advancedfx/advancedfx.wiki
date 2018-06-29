@@ -19,8 +19,6 @@ Frequently asked questions and answers, tips and tricks can be found in here.
 
 ### Capturing tools
 
-* **hl-capture**<br />
-https://github.com/YaLTeR/hl-capture
 * **Source Demo Render**<br />
 https://github.com/crashfort/SourceDemoRender
 
@@ -30,5 +28,3 @@ https://github.com/crashfort/SourceDemoRender
 https://csgo-demos-manager.com/
 * **Nem's Tools**<br />
 http://nemesis.thewavelength.net/
-* **COL Demo Player**<br />
-https://code.google.com/archive/p/coldemoplayer/
