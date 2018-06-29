@@ -40,3 +40,5 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 1) In the first 6 minutes you will learn how to quickly find and hide unwanted objects / materials from a depth stream.
 
 2) In the remaining 13 minutes I will show how to solve the advanced exercise of hiding a players shadow and additionally also how to add custom actions and giving specific players a solid colour using those.
+
+## [[Tutorial: CS:GO Separate HUD Stream]]
