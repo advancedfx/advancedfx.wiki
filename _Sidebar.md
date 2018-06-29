@@ -1,6 +1,6 @@
-* [[Home]]
+**[[Home]]**
 
-* [[AfxHookSource]]  
+**[[AfxHookSource]]**  
 About / Install
 
-* [[Commands|Source:Commands]]
+**[[Commands|Source:Commands]]**
