@@ -42,3 +42,5 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 2) In the remaining 13 minutes I will show how to solve the advanced exercise of hiding a players shadow and additionally also how to add custom actions and giving specific players a solid colour using those.
 
 ## [[Tutorial: CS:GO Separate HUD Stream]]
+
+## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
