@@ -21,3 +21,9 @@ http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and following the instructions printed in the console. Works best with GOTV demos.
 
 ## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
+
+## Remove graffiti with mirv_streams
+
+```
+mirv_streams edit <streamNameHere> actionFilter add "decals/playerlogo\*" noDraw
+```
