@@ -27,3 +27,7 @@ For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and 
 ```
 mirv_streams edit <streamNameHere> actionFilter add "decals/playerlogo\*" noDraw
 ```
+
+## Fix crouch height in old CS:GO demos
+
+See <tt>[[mirv_fix oldDuckFix|Source:mirv_fix#mirv_fix-oldduckfix]]</tt>
