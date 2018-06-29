@@ -60,3 +60,20 @@ Overview with short descriptions of the many available console commands. Since t
 * **[[Demo Tools|GoldSrc:Demo Tools]]**<br />Describes the available demo (.dem) file tools (i.e. DemoCleanUp and DemoFix).
 * **[[Render Settings|GoldSrc:Render Settings]]**<br />Description of the launcher dialog's rendering settings. This can be helpful in case the captured images are broken or incomplete.
 * **[[DemoEdit|GoldSrc:DemoEdit]]**<br />(Not related to HLAE) Description of Valve's Demo Edit tool that allows to create Camera Paths.
+
+## Tools by other developers:
+
+### Capturing tools
+
+* **hl-capture**<br />
+https://github.com/YaLTeR/hl-capture
+
+### Other tools
+
+* **Smoofofer**  
+http://chainer.projektas.in/smoofofer/
+Smoofofer is a freeware tool for smoothing campaths under .bvh files.
+* **Nem's Tools**<br />
+http://nemesis.thewavelength.net/
+* **COL Demo Player**<br />
+https://code.google.com/archive/p/coldemoplayer/
