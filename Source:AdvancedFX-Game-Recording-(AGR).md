@@ -10,7 +10,7 @@
 
 
 # Things you should know
-* 30FPS is a must have! Higher framerates can work, but will msotly end up in stuttering PoV animations.
+* 30FPS is a must have! Higher framerates can work, but will mostly end up in stuttering PoV animations.
 * The size of your AGR depends on length, recorded [features](https://github.com/devostatedbot/WikiTest/wiki#commands) and animations.
 
 
