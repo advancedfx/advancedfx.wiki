@@ -2,11 +2,11 @@
 
 * Counter-Strike: Global Offensive
 * Counter-Strike: Source v34
-* Teamfortress 2
+* Team Fortress 2
 
 # What does it do?
 
-* AdvandedFX Game Recording (AGR) is a recording method which allows you to import the recorded data into the 3D software [Blender](https://www.blender.org/).
+* AdvancedFX Game Recording (AGR) is a recording method which allows you to import the recorded data into the 3D software [Blender](https://www.blender.org/).
 
 
 # Things you should know
@@ -67,12 +67,12 @@ mirv_streams record agr recordInvisible 1;
 With these commands you will only record the Character Models and **splits up** the Running- and Death animation. **"record agr recordInvisible 0" won't record the spectated Player, but Running- and Death animation will be merged together.** Weapons, viewmodel and grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure! Weapons and viewmodel can be easily added afterwards.
 
 Pro and cons:
-+ Smaller filesize
-+ Decreasing importtime
-+ More flexibility in terms of Animations (e.g. Custom Death Animations 
++ Smaller file size
++ Decreasing import time
++ More flexibility in terms of Animations (e.g. custom death animations 
 + Changing Weapon (e.g. using a M4A4 instead of AK-47)
-- You have to do the PoV and PoV-bobbing manually (How the Weapon bounces while running)
-- Weapon Drop Animations (dropping and dying) have to be done manually
+- You have to do the PoV and PoV-bobbing manually (How the weapon bounces while running)
+- Weapon drop animations (dropping and dying) have to be done manually
 
 
 ## 2. Recording
@@ -97,7 +97,7 @@ Method 2:
 Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20Decompiled%20with%200.56.rar) with fixed .SMDs for less errors and extra animations.
 
 
-## 4. Setting up Blender and Importing AGR
+## 4. Setting up Blender and importing AGR
 
 * 1: After installing and enabling both Blender scripts, delete the *Default Scene* (Cube, Light and Camera) change the frame rate to 30 fps and go to <tt>File > Save Startup File </tt>.
 * 2: Enable the console <tt>(Window > Toggle System Console)</tt> to see any errors and progress.
@@ -110,7 +110,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
   * `Add interpolated key frames`
   * `Scale`
   * `Scale invisible to zero` (*recordInvisible 1* will be hidden if it's not supposed to be e.g. Running Players after death)
-  * `Preserve SMD Polygons & Normals` (It **decreases** the importtime, but lowers the model quality. Recommanded for those who want to export the AGR to another program like UE4, Maya, C4D etc.)
+  * `Preserve SMD Polygons & Normals` (It **decreases** the import time, but lowers the model quality. Recommanded for those who want to export the AGR to another program like UE4, Maya, C4D etc.)
 * 6: Double click the AGR file or hit `Import` to import the AGR file.
 * 7: Enjoy your AGR.
 
