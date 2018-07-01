@@ -11,7 +11,7 @@
 
 # Things you should know
 * 30 fps is a must have! Higher framerates can work, but will mostly end up in stuttering PoV animations.
-* The size of your AGR depends on length, recorded [features](https://github.com/devostatedbot/WikiTest/wiki#commands) and animations.
+* The size of your AGR depends on length, recorded [features](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#commands) and animations.
 
 
 # Commands
@@ -78,7 +78,7 @@ Pro and cons:
 ## 2. Recording
 
 * The default save path is <tt>Counter-Strike Global Offensive\untitled_rec\takexxxx</tt>.
-* Commands for the [CS:GO mirv_stream](https://github.com/devostatedbot/WikiTest/wiki#counter-strike-global-offensive-only-with-mirv_streams) method:
+* Commands for the [CS:GO mirv_stream](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#counter-strike-global-offensive-only-with-mirv_streams) method:
 ```
 mirv_streams record start
 mirv_streams record end
