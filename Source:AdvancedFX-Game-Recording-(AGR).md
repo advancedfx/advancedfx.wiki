@@ -64,7 +64,7 @@ mirv_streams record agr recordViewmodel 0;
 mirv_streams record agr recordInvisible 1; 
 ```
 
-With these commands you will only record the Character Models and **splitts up** the Running- and Death animation. **"record agr recordInvisible 0" won't record the spectated Player, but Running- and Death animation will be merged together.** Weapons, Viewmodel and Grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure! Weapons and Viewmodel can be easily added afterwards.
+With these commands you will only record the Character Models and **splits up** the Running- and Death animation. **"record agr recordInvisible 0" won't record the spectated Player, but Running- and Death animation will be merged together.** Weapons, Viewmodel and Grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure! Weapons and Viewmodel can be easily added afterwards.
 
 Pro and cons:
 + Smaller filesize
