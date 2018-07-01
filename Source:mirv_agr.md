@@ -69,7 +69,7 @@ With these commands you will only record the Character Models and **splits up** 
 Pro and cons:
 + Smaller file size
 + Decreasing import time
-+ More flexibility in terms of Animations (e.g. custom death animations 
++ More flexibility in terms of Animations (e.g. custom death animations)
 + Changing Weapon (e.g. using a M4A4 instead of AK-47)
 - You have to do the PoV and PoV-bobbing manually (How the weapon bounces while running)
 - Weapon drop animations (dropping and dying) have to be done manually
