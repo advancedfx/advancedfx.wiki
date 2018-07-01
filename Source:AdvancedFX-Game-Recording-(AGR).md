@@ -109,7 +109,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * 5.1: You can change different options such as:
   * `Add interpolated key frames`
   * `Scale`
-  * `Scale invisible to zero`(*recordInvisible 1* will be hidden if it's not supposed to be e.g. Running Players after death)
+  * `Scale invisible to zero` (*recordInvisible 1* will be hidden if it's not supposed to be e.g. Running Players after death)
   * `Preserve SMD Polygons & Normals` (It **decreases** the importtime, but lowers the model quality. Recommanded for those who want to export the AGR to another program like UE4, Maya, C4D etc.)
 * 6: Double click the AGR file or hit `Import` to import the AGR file.
 * 7: Enjoy your AGR.
