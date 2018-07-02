@@ -11,7 +11,8 @@
 
 # Things you should know
 * 30 fps is a must have! Higher framerates can work, but will mostly end up in stuttering PoV animations.
-* The size of your AGR depends on length, recorded [features](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#commands) and animations.
+* To get smoother recordings in CS:GO make sure to follow the [[Smoother Demos guide|https://github.com/advancedfx/advancedfx/wiki/Source%3ASmoother-Demos]]
+* The size of your AGR depends on length, recorded [features](#commands) and animations.
 
 
 # Commands
