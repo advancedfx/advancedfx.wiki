@@ -79,6 +79,7 @@ Pro and cons:
 ## 2. Recording
 
 * The default save path is <tt>Counter-Strike Global Offensive\untitled_rec\takexxxx</tt>.
+* Follow the [[Source:Smoother-Demos]] before recording. Which prevets your Demo from lags.
 * Commands for the [CS:GO mirv_stream](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#counter-strike-global-offensive-only-with-mirv_streams) method:
 ```
 mirv_streams record start
@@ -139,3 +140,4 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 
 * [[Source:Commands]]
 * [[Source:mirv_streams]]
+* [[Source:Smoother-Demos]]
