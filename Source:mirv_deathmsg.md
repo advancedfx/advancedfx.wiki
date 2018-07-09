@@ -8,6 +8,8 @@ Only Counter-Strike: Global Offensive is supported!
 
 The most recent info can be found in the [HLAE 2.51.0 (2018-07-07T12:44Z) changelog here](https://github.com/advancedfx/advancedfx/releases/tag/v2.51.0).
 
+Additional info can be found in this Twitter thread: https://twitter.com/dtugend/status/1016163031347232768
+
 # More options
 
 There are more options for the mirv_deathmsg command and it's subcommands, just enter the command / subcommand without parameters to get a help printed in console.
