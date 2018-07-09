@@ -2,7 +2,22 @@
 
 # **Not supported anymore**
 
-As of 2017-07-10 [HLAE does not support GoldSrc anymore](http://forum.advancedfx.org/viewtopic.php?f=17&t=2127).
+## Release compatible with Steam version from July 2009 (unsupported) ("NOSTEAM"):
+
+[HLAE 2.2.21.14 (2013-02-09T14:16Z)](https://github.com/ripieces/advancedfx-prop/releases/tag/v2.2.21.14)
+
+## Last release with AfxHookGoldSrc and related tools compatible with Steam version before 10th July 2017:
+
+[HLAE 2.34.5 (2017-07-08T14:48Z)](https://github.com/ripieces/advancedfx/releases/tag/v2.34.5)  
+Old engine / mod DLLs by Discord user pete: WARNING, WE DID NOT CHECK IF THESE FILES ARE CLEAN / WORK.
+
+> Pete:  
+> https://yadi.sk/d/zbZNtf173LJ9Di  
+> Yandex.Disk  
+> cs1.6_rollbacks.7z  
+> View and download from Yandex.Disk  
+> You can share this link with anyone.  
+> I cannot guarantee that it will work for all mods but it seems so.
 
 # About
 
