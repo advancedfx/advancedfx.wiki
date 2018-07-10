@@ -67,3 +67,25 @@ Instead we encourage you to use a genuine Steam version in [Offline Mode](https:
 
 Just add <tt>-demoedit</tt> to the space separated list of commands in the HLAE custom launch options. For more information on this Valve tool see [[GoldSrc:DemoEdit]].
 Please be aware that using DemoEdit may lead to decreased performance and crashes.
+
+## game bug: CS 1.6 dynamic crosshair bug for viewdemo
+
+This is not an HLAE bug and not related to the HLAE crosshair (cooldown) fix.
+
+Please use the workaround described bellow (4).
+
+
+**CS 1.6 - crosshair bug for cl_dynamiccrosshair 1 in demo playback**
+
+This bug is most visible on pistols:
+
+1) If you don't play on a server before playing the demo the crosshair on pistols will be very huge. [Here is an example of how it looks (very obvious here)](https://www.youtube.com/watch?v=7iujfVm0Wmc).
+
+2) If you do, then in the demo the last dynamic state (depends on your walking / jumping before you disconnect from the server) will be used in the demo.
+
+3) In other words, despite cl_dynamiccrosshair 1 is supposed to represent the dynamic (movement based) state, it does only represent the last game state or if there is none the default state (maximum).
+
+4) Only **workaround is cl_dynamiccrosshair 0** for movie making / demo playback.
+
+
+The issue is tracked here: https://github.com/ValveSoftware/halflife/issues/1645
