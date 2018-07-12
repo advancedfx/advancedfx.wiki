@@ -14,7 +14,7 @@ For CS:GO only, can fix player stuck in duck for old demos.
 
 Syntax: <tt>mirv_fix oldDuckFix _**0**|1_</tt>
 * **0**: default, don't block (no fix)
-* **1**: enable block (fix)
+* **1**: enable block (fix), might need round restart
 
 # mirv_fix physicsMaxFps
 
