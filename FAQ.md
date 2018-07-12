@@ -57,6 +57,6 @@ Just make sure to run HLAE and Steam with the same user account and access right
 1. Use Aaron Stebner's  [.NET cleanup tool](http://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx) to remove the installation.
 2. The .NET framework is a system component, you need to first remove and then add it again (after reboot) from <tt>System Control -&gt; Programs and Functions (Software) -&gt; Windows components / features / functions</tt>.
 
-## Avoid geetting updates
+## Avoid getting updates during movie production
 
 Since Offline-mode seems to be broken too in CS:GO by now, for movie production the only option is to set it to "Only update this game when I launch it" in Updates tab in game properties and only launch using HLAE, since it should not trigger updates when launched from HLAE instead of Steam.
