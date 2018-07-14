@@ -1,6 +1,4 @@
-**This tutorial is based on a quick write-up by https://twitter.com/ChetdeJong and modified by us, it's not final yet, since Chet Jong is sleeping at the moment, we'll try to improve it later on maybe.**
-
-Currently the screenshots are missing, but if you know HTML (XML) / CSS / did some web development already, then you should be able to work without them.
+This is possible because Valve hid a Panorama UI debugger in the game:
 
 How to change Panorama UI
 1) Download latest HLAE (HLAE 2.52.6 or newer)
@@ -12,13 +10,17 @@ How to change Panorama UI
 7) Delete eveything from D:\HLAE\panorama, except panorama.cfg
 8) Go back to D:\HLAE\ and pack "panorama" folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
-Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line. (screenshot_4). Click "OK".  
+Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
+[![7-zip screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_001.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_001.jpg)
+Click "OK".  
 9) Now open CSGO with HLAE and load any demo for example. 
 10) Open console and execute "mirv_panorama_toggledebugger" command and debugger opens. You can close console now.
 11) Just click inspect and you can see the code. 
 12) Let's make some changes. Use + to open hierarchie tree. Also after you select any element it will be colored in game, so you can see what's you editing. 
 I.e. i'm changing "HudSpectator." I want to hide it, then i select it got to the right side and take a look.
-You can hold mouse on parameter and it'll shot description and possible values. In my case i have to change "visibility" from "visible" to "collapse". And check the result. (screenshot_2, screenshot_3).
+You can hold mouse on parameter and it'll show description and possible values. In my case i have to change "visibility" from "visible" to "collapse". And check the result.  
+[![Debugger screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_002.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_002.jpg)
+[![Result in-game screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_003.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_003.jpg)
 Basically you can change everything in panorama hud, so make your changes.
 13) After you done you have to save everything. Press "Save All Changes" in debugger and close CSGO.
 14) So now you changed the HUD :-)
