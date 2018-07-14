@@ -11,8 +11,8 @@ How to change Panorama UI
 6) Go to CSGO's panorama folder (i.e. C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama) and paste everything that you copied from HLAE's panorama folder.
 7) Delete eveything from D:\HLAE\panorama, except panorama.cfg
 8) Go back to D:\HLAE\ and pack "panorama" folder with 7zip.  
-Right click > 7zip > add to archive...  
-Then put the path to HLAE, name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line. (screenshot_4). Click "OK".  
+Right click the folder > 7zip > add to archive...  
+Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line. (screenshot_4). Click "OK".  
 9) Now open CSGO with HLAE and load any demo for example. 
 10) Open console and execute "mirv_panorama_toggledebugger" command and debugger opens. You can close console now.
 11) Just click inspect and you can see the code. 
