@@ -28,7 +28,7 @@ Basically you can change everything in panorama hud, so make your changes.
 Notice: 
 1) You have to keep `-panorama -afxDetourPanorama` in HLAE's command line. If panorama is not updated, it is sufficient to res-tart at 9) after you have worked through the list once.
 2) Valve is updating HUD and game, so it will be useful to at least write somewhere what exactly you change in HUD.  
-We recommend for advanced users to use a diff / patch tool to reapply your differences to new updates faster.  
+We recommend for advanced users to use a version control system (i.e. GIT, see https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) to re-apply changes faster.  
 Future updates can break your HUG, etc.  
 In case of an HUD update delete panorama.my.zip and start at 1) again.  
 
