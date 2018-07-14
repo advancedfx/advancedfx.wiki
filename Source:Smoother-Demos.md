@@ -21,11 +21,13 @@ cl_clock_correction 0
 
 ## 4.
 
-For new demos you probably always need to do this: Check the console for red warning messages from HLAE similar to:
+For new demos you probably always need to do this:
 
-<tt>touring_csgo__RecvProxy_m_flCycle: HLAE detected cycle inconsistency at 0x0634f394: 0.802082 -> 0.798279! You may want to use &quot;mirv_fix playerAnimState 1&quot;!</tt>
+```
+mirv_fix playerAnimState 1
+```
 
-If you see them do what the message suggests! (If you want more info, use <tt>mirv_fix playerAnimState 2</tt> instead of 1, since the fix is best effort, it will display then, if there are still unfixable errors.
+This fixes remaining stutter in model animations, but is only best effort (not perfectly).
 
 ## 5.
 
