@@ -31,3 +31,5 @@ Notice:
 We recommend for advanced users to use a diff / patch tool to reapply your differences to new updates faster.  
 Future updates can break your HUG, etc.  
 In case of an HUD update delete panorama.my.zip and start at 1) again.  
+
+Thanks to [Chet Jong](https://twitter.com/ChetdeJong) for helping with the tutorial etc.
