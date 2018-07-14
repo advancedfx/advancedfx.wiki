@@ -1,4 +1,4 @@
-**This tutorial is based on a quick write-up by https://twitter.com/ChetdeJong and dtugend, it's not final yet, since Chet Jong is sleeping at the moment, we'll try to improve it later on maybe.**
+**This tutorial is based on a quick write-up by https://twitter.com/ChetdeJong and modified by us, it's not final yet, since Chet Jong is sleeping at the moment, we'll try to improve it later on maybe.**
 
 Currently the screenshots are missing, but if you know HTML (XML) / CSS / did some web development already, then you should be able to work without them.
 
