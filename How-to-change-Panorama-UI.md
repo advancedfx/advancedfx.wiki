@@ -2,7 +2,7 @@ This is possible because Valve hid a Panorama UI debugger in the game:
 
 How to change Panorama UI
 1) Download latest HLAE (HLAE 2.52.6 or newer)
-2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher.
+2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher and **make sure you launch in windowed mode (not fullscreen)**.
 3) Launch CSGO with HLAE and close.
 4) Open HLAE's folder, find panorama.org.zip and unpack it (use latest 7-zip: https://www.7-zip.org/ )
 5) Open panorama folder (i.e. D:\HLAE\panorama), select and copy everything.
