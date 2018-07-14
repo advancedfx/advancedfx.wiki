@@ -4,6 +4,8 @@ See <tt>[[mirv_fix blockObserverTarget|Source:mirv_fix#mirv_fix-blockobservertar
 
 ## [[Smoother Demos|Source:Smoother Demos]]
 
+## [[How to change Panorama UI]]
+
 ## Camexport / Camimport Video Tutorials
 
 Please note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
