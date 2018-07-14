@@ -1,0 +1,31 @@
+**This tutorial is based on a quick write-up by https://twitter.com/ChetdeJong and dtugend, it's not final yet, since Chet Jong is sleeping at the moment, we'll try to improve it later on maybe.**
+
+Currently the screenshots are missing, but if you know HTML (XML) / CSS / did some web development already, then you should be able to work without them.
+
+How to change Panorama UI
+1) Download latest HLAE (HLAE 2.52.6 or newer)
+2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher.
+3) Launch CSGO with HLAE and close.
+4) Open HLAE's folder, find panorama.org.zip and unpack it (use latest 7-zip: https://www.7-zip.org/ )
+5) Open panorama folder (i.e. D:\HLAE\panorama), select and copy everything.
+6) Go to CSGO's panorama folder (i.e. C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama) and paste everything that you copied from HLAE's panorama folder.
+7) Delete eveything from D:\HLAE\panorama, except panorama.cfg
+8) Go back to D:\HLAE\ and pack "panorama" folder with 7zip.  
+Right click > 7zip > add to archive...  
+Then put the path to HLAE, name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line. (screenshot_4). Click "OK" and now you changed the hud.  
+9) Now open CSGO with HLAE and load any demo for example. 
+10) Open console and execute "mirv_panorama_toggledebugger" command and debugger opens. You can close console now.
+11) Just click inspect and you can see the code. 
+12) Let's make some changes. Use + to open hierarchie tree. Also after you select any element it will be colored in game, so you can see what's you editing. 
+I.e. i'm changing "HudSpectator." I want to hide it, then i select it got to the right side and take a look.
+You can hold mouse on parameter and it'll shot description and possible values. In my case i have to change "visibility" from "visible" to "collapse". And check the result. (screenshot_2, screenshot_3).
+Basically you can change everything in panorama hud, so make your changes.
+13) After you done you have to save everything. Press "Save All Changes" in debugger and close CSGO.
+14) So now you changed the HUD :-)
+
+Notice: 
+1) You have to keep `-panorama -afxDetourPanorama` in HLAE's command line. If panorama is not updated, it is sufficient to res-tart at 9) after you have worked through the list once.
+2) Valve is updating HUD and game, so it will be useful to at least write somewhere what exactly you change in HUD.  
+We recommend for advanced users to use a diff / patch tool to reapply your differences to new updates faster.  
+Future updates can break your HUG, etc.  
+In case of an HUD update delete panorama.my.zip and start at 1) again.  
