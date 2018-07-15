@@ -89,3 +89,16 @@ This bug is most visible on pistols:
 
 
 The issue is tracked here: https://github.com/ValveSoftware/halflife/issues/1645
+
+## TFC - Stuck on blackscreen
+
+This is not a HLAE bug, it's a known TFC bug:
+In order to play in-eye demos (viewdemo) properly you need to either
+a) Create a server first and play a few seconds
+or b) Watch a HLTV demo first.
+
+If I don't do this the demo will hang whether or not using HLAE. When doing a) or b) first I can watch it fine with and without HLAE.
+
+You can do a) with HLAE, it will ask when you join the server (CREATE SERVER) for security reasons, but since listenservers don't have VAC you can savely join it without getting banned (mean reply the HLAE dialog with Yes upon create server). Do not join an internet server though, this might get you VAC banned, use CREATE SERVER instead.
+
+If you prefer b) you need an HLTV demo of course.
