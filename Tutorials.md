@@ -55,3 +55,22 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 2) Use mat_force_tonemap_scale and try values between 1.0 to 2.0 (i.e. 1.0 or 1.1 or whatever you like).
 
 (This also fixed the brightness change / overbright when skipping through the demo.)
+
+## CS:GO Flash Removal
+
+```
+mirv_cvar_unhide_all
+sv_cheats 1
+mat_suppress "effects/flashbang.vmt"
+mat_suppress "effects/flashbang_white.vmt"
+```
+
+To enable flash overlay again, enter both lines with mat_suppress again (meaning it works like a toggle).
+
+If you want to bind them to a key use this: 
+
+```
+bind keyNameHere "mirv_cvar_unhide_all; sv_cheats 1; mat_suppress effects/flashbang.vmt; mat_suppress effects/flashbang_white.vmt"
+```
+
+Pressing the key will toggle flashes off/on.
