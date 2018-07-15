@@ -18,3 +18,7 @@ The following programs are known to cause problems with HLAE:
 - Comodo Cloud Anti-Virus
 
 Please try to add an exception for HLAE / temporary disable or uninstall the Anti Cheat.
+
+# [[Source:Commands]]
+
+# [[Tutorials]]
