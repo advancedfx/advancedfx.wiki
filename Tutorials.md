@@ -74,3 +74,11 @@ bind keyNameHere "mirv_cvar_unhide_all; sv_cheats 1; mat_suppress effects/flashb
 ```
 
 Pressing the key will toggle flashes off/on.
+
+## Tutorials by fuze
+
+1. Using depth maps  
+https://www.youtube.com/watch?v=WeWXWMgp-CA
+2. Recording streams and depth effects in AAE
+https://www.youtube.com/watch?v=4LVBlvzurcc
+
