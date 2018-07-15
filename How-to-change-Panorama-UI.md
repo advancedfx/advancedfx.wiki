@@ -29,7 +29,7 @@ Notice:
 1) You have to keep `-panorama -afxDetourPanorama` in HLAE's command line. If panorama is not updated, it is sufficient to res-tart at 9) after you have worked through the list once.
 2) Valve is updating HUD and game, so it will be useful to at least write somewhere what exactly you change in HUD.  
 We recommend for advanced users to use a version control system (i.e. GIT, see https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) _locally_ to re-apply changes faster (**do not upload to public repositories, this will get you DMCAed by Valve**).
-Future updates can break your HUG, etc.  
+Future updates can break your HUD, etc.  
 In case of an HUD update delete panorama.my.zip and start at 1) again.  
 
 Thanks to [Chet Jong](https://twitter.com/ChetdeJong) for helping with the tutorial etc.
