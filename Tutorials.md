@@ -82,3 +82,8 @@ https://www.youtube.com/watch?v=WeWXWMgp-CA
 2. Recording streams and depth effects in AAE
 https://www.youtube.com/watch?v=4LVBlvzurcc
 
+## Remove nametags
+
+```
+mirv_streams edit green actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw"
+```
