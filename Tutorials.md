@@ -48,3 +48,10 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 ## [[Tutorial: CS:GO Separate HUD Stream]]
 
 ## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
+
+## How to fix CS:GO bomb plant brightness
+
+1) Load the demo.
+2) Use mat_force_tonemap_scale and try values between 1.0 to 2.0 (i.e. 1.0 or 1.1 or whatever you like).
+
+(This also fixed the brightness change / overbright when skipping through the demo.)
