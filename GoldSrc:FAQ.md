@@ -102,3 +102,26 @@ If I don't do this the demo will hang whether or not using HLAE. When doing a) o
 You can do a) with HLAE, it will ask when you join the server (CREATE SERVER) for security reasons, but since listenservers don't have VAC you can savely join it without getting banned (mean reply the HLAE dialog with Yes upon create server). Do not join an internet server though, this might get you VAC banned, use CREATE SERVER instead.
 
 If you prefer b) you need an HLTV demo of course.
+
+## TFC: How to remove hud_centerid text from screen
+
+One way is using a high value for hud_centerid since it's value is used to align it vertically (in number of lines from the center), i.e.
+```
+hud_centerid 100
+```
+should do.  
+_(I.e. -12 would align it at the top for 640x480 with default fonts.)_
+
+Another way is to use HLAE's hud separation feature ([[GoldSrc:mirv_movie_separate_hud]])
+
+
+## TFC: Removing the prematch text / changing player names:
+
+The easiest way without special tools / commands is probably using a hexeditor and replacing that text in the demo file with spaces.
+
+Same goes for player names, as long as you don't change their length.
+
+I.e. XVI32 is a free hexeditor:
+http://www.google.com/search?hl=en&q=XVI32
+
+For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc..
