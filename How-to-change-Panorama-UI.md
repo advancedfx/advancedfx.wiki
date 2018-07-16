@@ -15,8 +15,7 @@ Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `
 Click "OK".  
 9) Now open CSGO with HLAE and load any demo for example. 
 10) Open console and execute `mirv_panorama_toggledebugger` command and debugger opens. You can close console now.
-11) Just click inspect and you can see the code. 
-The inspector / debug overlay opactiy can be changed with the `@panorama_debug_overlay_opacity` console variable (default is 0.8, maybe try 0.1).
+11) Just click inspect and you can see the code. (Hint: The inspector / debug overlay opactiy can be changed with the `@panorama_debug_overlay_opacity` console variable (default is 0.8, maybe try 0.1).)
 12) Let's make some changes. Use + to open hierarchie tree. Also after you select any element it will be colored in game, so you can see what's you editing. 
 I.e. i'm changing "HudSpectator." I want to hide it, then i select it got to the right side and take a look.
 You can hold mouse on parameter and it'll show description and possible values. In my case i have to change "visibility" from "visible" to "collapse". And check the result.  
