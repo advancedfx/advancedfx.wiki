@@ -14,7 +14,7 @@ Some info can be found in the [HLAE 2.51.0 (2018-07-07T12:44Z) changelog here](h
 
 ## Script by Chet Jong
 
-This script toggles on/off to limit the death notices to the currently spectated player and adds red border to them.
+This script toggles on/off to limit the death notices to the currently spectated player.
 
 ```
 alias "localplayer" "localplayer_on"
