@@ -87,3 +87,5 @@ https://www.youtube.com/watch?v=4LVBlvzurcc
 ```
 mirv_streams edit green actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw"
 ```
+
+## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
