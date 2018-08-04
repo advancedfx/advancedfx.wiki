@@ -116,7 +116,11 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * 6: Double click the AGR file or hit `Import` to import the AGR file.
 * 7: Enjoy your AGR.
 
-## 4.1 Import and Export w/ [Darkhandrob's CSGO-AGR-Import-Export-FBX script](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX)
+## 4.1 Export
+* For the export of your AGR to other 3D programs you need following settings:
+![](http://thatnwp.com/3D/exportsettings.png)
+
+## 4.2 Import and Export w/ [Darkhandrob's CSGO-AGR-Import-Export-FBX script](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX)
 
 ### What is it and what does it do?
 * It's made for Unreal Engine 4 users and automatically exports your AGR as FBX
