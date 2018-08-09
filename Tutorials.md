@@ -65,7 +65,7 @@ mat_suppress "effects/flashbang.vmt"
 mat_suppress "effects/flashbang_white.vmt"
 ```
 
-# CS:GO remove xray and caster camera / xray control:
+## CS:GO remove xray and caster camera / xray control:
 
 ```
 mirv_cvar_unhide_all
