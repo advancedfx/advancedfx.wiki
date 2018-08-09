@@ -65,6 +65,17 @@ mat_suppress "effects/flashbang.vmt"
 mat_suppress "effects/flashbang_white.vmt"
 ```
 
+# CS:GO remove xray and caster camera / xray control:
+
+```
+mirv_cvar_unhide_all
+spec_autodirector 0
+spec_autodirector_cameraman 0
+spec_cameraman_ui 0
+spec_cameraman_xray 0
+spec_show_xray 0
+```
+
 To enable flash overlay again, enter both lines with mat_suppress again (meaning it works like a toggle).
 
 If you want to bind them to a key use this: 
