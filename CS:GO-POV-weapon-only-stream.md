@@ -8,8 +8,9 @@ Add this to your config **if you don't need stickery anyway**:
 // This settings need to be one after the demo is loaded, since some can change with demo:
 fog_enable 0
 fog_color "0 255 0"
-fog_start 0
-fog_end 0
+fog_start 1
+fog_end 1
+fog_override 1
 fog_hdrcolorscale 1
 fog_maxdensity 1
 mirv_streams add matteEntity myMatte
@@ -24,8 +25,9 @@ mirv_streams edit myMatte stickerAction noDraw
 // This settings need to be one after the demo is loaded, since some can change with demo:
 fog_enable 0
 fog_color "0 255 0"
-fog_start 0
-fog_end 0
+fog_start 1
+fog_end 1
+fog_override 1
 fog_hdrcolorscale 1
 fog_maxdensity 1
 mirv_streams add matteEntity myMatte
