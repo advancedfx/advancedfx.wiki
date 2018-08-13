@@ -104,3 +104,9 @@ mirv_streams edit green actionFilter addEx "name=models/weapons/uid/\*" "action=
 ## [[How to change demos from day to night as of early 2017]]
 
 ## [[CS:GO POV weapon only stream]]
+
+## CS:GO ReShade with HLAE
+
+[CS:GO Editing Tutorials #44 - ReShade Setup with HLAE (2018)  
+https://youtu.be/phRX0uZmdu4](https://youtu.be/phRX0uZmdu4)  
+Tutorial by https://twitter.com/AlanGamingHD
