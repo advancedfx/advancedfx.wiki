@@ -1,6 +1,12 @@
-This is possible because Valve hid a Panorama UI debugger in the game:
+This is possible because Valve hid a Panorama UI debugger in the game.
 
-How to change Panorama UI
+## Related video tutorial:
+
+[**Edit CS:GO Panorama UI with HLAE - Example: Reduced HUD**
+https://youtu.be/iEwzpkM4zow](https://youtu.be/iEwzpkM4zow)
+
+## How to change Panorama UI
+
 1) Download latest HLAE (HLAE 2.52.6 or newer)
 2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher and **make sure you launch in windowed mode (not fullscreen)**.
 3) Launch CSGO with HLAE and close.
