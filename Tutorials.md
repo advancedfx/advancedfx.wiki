@@ -38,7 +38,14 @@ See <tt>[[mirv_fix oldDuckFix|Source:mirv_fix#mirv_fix-oldduckfix]]</tt>
 
 ## mirv_streams - picker - Hiding materials / entites and special effects
 
-[![thumbnail](http://img.youtube.com/vi/aLxHUIOpGcU/default.jpg)
+### New tutorial
+
+[Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)  
+![thumbnail](http://img.youtube.com/vi/7Mnbr-3RvPs/default.jpg) https://youtu.be/7Mnbr-3RvPs](https://youtu.be/7Mnbr-3RvPs)
+
+### Original tutorial (longer, more details)
+
+[![thumbnail](http://img.youtube.com/vi/aLxHUIOpGcU/default.jpg) 
 https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 
 1) In the first 6 minutes you will learn how to quickly find and hide unwanted objects / materials from a depth stream.
