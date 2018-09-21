@@ -14,6 +14,7 @@ Load the demo with playdemo or demoui - if it's choppy, load it again with playd
 
 Execute these commands _**after**_ the demo has been loaded:
 ```
+sv_cheats 1
 host_timescale 0
 mirv_snd_timescale 1
 cl_clock_correction 0
