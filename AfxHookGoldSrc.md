@@ -1,24 +1,5 @@
 [![AfxHookGoldSrc features image](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Hlae_features_image.jpg)](https://github.com/advancedfx/advancedfx/blob/wiki-files/Hlae_features_image.jpg)
 
-# **Not supported anymore**
-
-## Release compatible with Steam version from July 2009 (unsupported) ("NOSTEAM"):
-
-[HLAE 2.2.21.14 (2013-02-09T14:16Z)](https://github.com/advancedfx/advancedfx-prop/releases/tag/v2.2.21.14)
-
-## Last release with AfxHookGoldSrc and related tools compatible with Steam version before 10th July 2017:
-
-[HLAE 2.34.5 (2017-07-08T14:48Z)](https://github.com/advancedfx/advancedfx/releases/tag/v2.34.5)  
-Old engine / mod DLLs by Discord user pete: WARNING, WE DID NOT CHECK IF THESE FILES ARE CLEAN / WORK.
-
-> Pete:  
-> https://yadi.sk/d/zbZNtf173LJ9Di  
-> Yandex.Disk  
-> cs1.6_rollbacks.7z  
-> View and download from Yandex.Disk  
-> You can share this link with anyone.  
-> I cannot guarantee that it will work for all mods but it seems so.
-
 # About
 
 AfxHookGoldSrc is HLAE's main and traditional hook for the GoldSrc engine (inlcudes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
@@ -92,3 +73,9 @@ Smoofofer is a freeware tool for smoothing campaths under .bvh files.
 http://nemesis.thewavelength.net/
 * **COL Demo Player**<br />
 https://code.google.com/archive/p/coldemoplayer/
+
+# Special Old Releases
+
+## Release compatible with Steam version from July 2009 (unsupported) ("NOSTEAM"):
+
+[HLAE 2.2.21.14 (2013-02-09T14:16Z)](https://github.com/advancedfx/advancedfx-prop/releases/tag/v2.2.21.14)
