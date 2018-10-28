@@ -6,6 +6,13 @@ Only Counter-Strike: Global Offensive is supported!
 
 # Examples
 
+# How to block everything but a specific player:
+
+1) `mirv_listentities isPlayer=1` // note down the XUID (replace <XUID> bellow with it)
+2) `mirv_deathmsg filter clear`
+3) `mirv_deathmsg filter add attackerMatch=!x<XUID> victimMatch=!x<XUID> block=1 lastRule=1`
+
+
 
 ## Block everything except specific multiple players:
 ```
