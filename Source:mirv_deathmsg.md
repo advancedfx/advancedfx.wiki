@@ -4,15 +4,45 @@ This command allows to filter death notifications and to control the death notif
 
 Only Counter-Strike: Global Offensive is supported!
 
-# This page needs to be updated
+# Examples
 
+
+## Block everything except specific multiple players:
+```
+mirv_deathmsg filter clear
+mirv_deathmsg filter add block=1
+// Repeat these two for every player <XUID> you want to see:
+mirv_deathmsg filter add attackerMatch=x<XUID> block=0
+mirv_deathmsg filter add victimMatch=x<XUID> block=0
+```
+
+## Block everything except specific multiple players + highlight (red-border):
+```
+mirv_deathmsg filter clear
+mirv_deathmsg filter add block=1
+// Repeat these two for every player <XUID> you want to see:
+mirv_deathmsg filter add attackerMatch=x<XUID> attackerIsLocal=1 block=0 
+mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1 block=0
+```
+
+## Highlight (red-border) only specific multiple players, without blocking
+```
+mirv_deathmsg localPlayer default
+mirv_deathmsg filter clear
+mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
+// Repeat these two for every player <XUID> in question:
+mirv_deathmsg filter add attackerMatch=x<XUID> attackerIsLocal=1
+mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1
+```
+
+# This page needs to be updated
 
 Additional info can be found in this Twitter thread: https://twitter.com/dtugend/status/1016163031347232768
 In this Twitter thread too: https://twitter.com/dtugend/status/1018367109036945408
 
 Some info can be found in the [HLAE 2.51.0 (2018-07-07T12:44Z) changelog here](https://github.com/advancedfx/advancedfx/releases/tag/v2.51.0).
 
-## Script by Chet Jong
+# Script by Chet Jong
 
 This script toggles on/off to limit the death notices to the currently spectated player.
 
