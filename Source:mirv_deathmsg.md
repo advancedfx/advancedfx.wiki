@@ -30,7 +30,7 @@ mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1 block=0
 mirv_deathmsg localPlayer default
 mirv_deathmsg filter clear
 mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
-// Repeat these two for every player <XUID> in question:
+// Repeat these two for every player <XUID> you want to highlight:
 mirv_deathmsg filter add attackerMatch=x<XUID> attackerIsLocal=1
 mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1
 ```
