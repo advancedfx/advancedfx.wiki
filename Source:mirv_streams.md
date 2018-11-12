@@ -18,6 +18,8 @@ Streams are created with drawViewModel -1 and drawHud 0 as default for backwards
 
 You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
 
+You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
+
 # Built in command help / navigation
 
 The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or it's sub commands to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
@@ -159,6 +161,7 @@ If you want to have the OpenEXR files with ZIP compression (probably slower) use
 
 # Related tutorials
 
+* [[Source:Smoother-Demos]]
 * [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
 
 # See also
