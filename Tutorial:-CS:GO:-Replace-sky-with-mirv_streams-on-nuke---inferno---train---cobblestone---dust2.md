@@ -1,6 +1,6 @@
 ## HLAE, without mirv_streams
 
-### nuke / inferno / train
+### nuke / inferno / train / cobblestone
 
 **To use a different sky on current version of nuke / inferno / train / cobblestone do this:**
 
