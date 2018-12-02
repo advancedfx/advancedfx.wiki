@@ -2,7 +2,7 @@
 
 ### nuke / inferno / train
 
-**To use a different sky on current version of nuke / inferno / train do this:**
+**To use a different sky on current version of nuke / inferno / train / cobblestone do this:**
 
 ```
 mirv_cvar_unhide_all
@@ -23,11 +23,18 @@ sv_skyname <skyName>
 mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
 ```
 
+#### To hide clouds and mountains on cobblestone
+```
+mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001"
+mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
+mat_suppress "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl"
+```
+
 ## HLAE + mirv_streams
 
-### nuke / inferno / train
+### nuke / inferno / train / cobblestone
 
-**To use a different sky on current version of nuke / inferno / train do this:***
+**To use a different sky on current version of nuke / inferno / train / cobblestone do this:***
 
 ```
 mirv_streams add baseFx <streamName>
@@ -52,6 +59,13 @@ sv_skyname <skyName>
 #### To hide clouds as well:
 ```
 mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
+```
+
+#### To hide clouds and mountains on cobblestone
+```
+mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001" noDraw
+mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
+mirv_streams edit <streamName> actionFilter add "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl" noDraw
 ```
 
 ## Background info
