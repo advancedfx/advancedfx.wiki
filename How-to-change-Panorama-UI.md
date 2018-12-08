@@ -7,8 +7,8 @@ Modified Panorama files still work via -afxDetourPanorama as expected however.
 
 ## Related video tutorial:
 
-[**Edit CS:GO Panorama UI with HLAE - Example: Reduced HUD**
-https://youtu.be/iEwzpkM4zow](https://youtu.be/iEwzpkM4zow)
+[**Edit CS:GO Panorama UI with HLAE - Example: Reduced HUD**  
+https://youtu.be/iEwzpkM4zow](https://youtu.be/iEwzpkM4zow)  
 _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but after that shows properly how to edit without it._
 
 ## How to change Panorama UI
