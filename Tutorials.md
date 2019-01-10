@@ -72,6 +72,16 @@ mat_suppress "effects/flashbang.vmt"
 mat_suppress "effects/flashbang_white.vmt"
 ```
 
+To enable flash overlay again, enter both lines with mat_suppress again (meaning it works like a toggle).
+
+If you want to bind them to a key use this: 
+
+```
+bind keyNameHere "mirv_cvar_unhide_all; sv_cheats 1; mat_suppress effects/flashbang.vmt; mat_suppress effects/flashbang_white.vmt"
+```
+
+Pressing the key will toggle flashes off/on.
+
 ## CS:GO remove xray and caster camera / xray control:
 
 ```
@@ -82,16 +92,6 @@ spec_cameraman_ui 0
 spec_cameraman_xray 0
 spec_show_xray 0
 ```
-
-To enable flash overlay again, enter both lines with mat_suppress again (meaning it works like a toggle).
-
-If you want to bind them to a key use this: 
-
-```
-bind keyNameHere "mirv_cvar_unhide_all; sv_cheats 1; mat_suppress effects/flashbang.vmt; mat_suppress effects/flashbang_white.vmt"
-```
-
-Pressing the key will toggle flashes off/on.
 
 ## Tutorials by fuze
 
