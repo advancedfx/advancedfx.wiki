@@ -117,3 +117,11 @@ mirv_streams edit green actionFilter addEx "name=models/weapons/uid/\*" "action=
 [CS:GO Editing Tutorials #44 - ReShade Setup with HLAE (2018)  
 https://youtu.be/phRX0uZmdu4](https://youtu.be/phRX0uZmdu4)  
 Tutorial by https://twitter.com/AlanGamingHD
+
+## CS:GO disable distance fading of props
+
+```
+sv_cheats 1
+r_disable_distance_fade_on_big_props 1
+r_disable_distance_fade_on_big_props_thresh 0
+```
