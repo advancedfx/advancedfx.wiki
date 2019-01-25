@@ -90,6 +90,23 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+## Loading Insurgency (stand-alone game) 32bit version
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the insurgency.exe in the <tt>..\Steam\steamapps\common\insurgency2</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -w 1280 -h 720</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+**It is not known if -insecure is enough, SO DO NOT JOIN ANY SERVERS, also might be a good idea to turn off the Battle Eye client or even un-install it first.**
+
 ## Loading Left 4 Dead 2
 
 Start HLAE.exe.
