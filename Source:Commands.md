@@ -29,6 +29,7 @@ Command | Source 1 game support
 [[mirv_snd_filter\|Source:mirv_snd_filter]] | CS:GO
 [[mirv_snd_timescale\|Source:mirv_snd_timescale]] | CS:GO
 [[mirv_streams\|Source:mirv_streams]] | CS:GO
+[[mirv_time\|Source_mirv_time]] | CS:GO
 [[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO
 [[mirv_voice\|Source:mirv_voice]] | CS:GO
 
