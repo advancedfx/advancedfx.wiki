@@ -10,6 +10,13 @@ mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_skydome_001"
 sv_skyname <skyName>
 ```
 
+#### To hide clouds and mountains on cobblestone
+```
+mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001"
+mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
+mat_suppress "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl"
+```
+
 ### dust2
 ```
 mirv_cvar_unhide_all
@@ -21,13 +28,6 @@ sv_skyname <skyName>
 
 ```
 mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
-```
-
-#### To hide clouds and mountains on cobblestone
-```
-mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001"
-mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
-mat_suppress "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl"
 ```
 
 ## HLAE + mirv_streams
