@@ -45,6 +45,13 @@ sv_skyname <skyName>
 
 **Hint: if you want to hide the additional clouds too, use the mirv_streams picker as in the tutorial bellow to find the material name.**
 
+#### To hide clouds and mountains on cobblestone
+```
+mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001" noDraw
+mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
+mirv_streams edit <streamName> actionFilter add "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl" noDraw
+```
+
 ### dust2
 
 Replace `<streamName>` with a name of your choice that's not used yet.
@@ -59,13 +66,6 @@ sv_skyname <skyName>
 #### To hide clouds as well:
 ```
 mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
-```
-
-#### To hide clouds and mountains on cobblestone
-```
-mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001" noDraw
-mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
-mirv_streams edit <streamName> actionFilter add "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl" noDraw
 ```
 
 ## Background info
