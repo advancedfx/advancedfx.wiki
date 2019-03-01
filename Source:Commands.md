@@ -4,6 +4,7 @@ This category lists most of the [[AfxHookSource]] console commands.
 
 Command | Source 1 game support
 --- | ---
+[[afx_interop\|Source:afx_interop]] | CS:GO
 [[mirv_aim\|Source:mirv_aim]] | CS:GO
 [[mirv_agr\|Source:mirv_agr]] | CS:GO, CSSV34, TF2
 [[mirv_calcs\|Source:mirv_calcs]] | CS:GO
