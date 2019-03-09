@@ -131,7 +131,18 @@ Then depth value of the OpenEXR files will be between the stream's depthVal and 
 
 There are two methods to get high precision depth / OpenEXR support:
 
-### OpenEXR depth stream - The preferred "modern" way
+### OpenEXR depth stream - The latest way
+
+```
+mirv_streams add depth depth
+mirv_streams edit depth depthVal 1
+mirv_streams edit depth depthValMax 8192 // or higher
+mirv_streams edit depth drawZ rgb
+mirv_streams edit depth drawZMode linear
+mirv_streams edit depth captureType depth24
+```
+
+### OpenEXR depthF stream [currently broken]
 
 Enter the following lines into console:<br />
 <tt>mirv_streams add depth myDepthF</tt><br />
@@ -159,10 +170,20 @@ Next we tell it to manipulate the stream by making a stream suitable for the dep
 
 If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
 
+## Quick view model matte
+
+```
+// Quick black and white viewmodel mask:
+mirv_streams add depth vmm
+mirv_streams edit vmm detphVal 15 // use 7 if you want gray scale
+mirv_streams edit vmm depthValMax 15 // note shells ejected are further away, because the game munges the depth of the viewmodel to have it on-top
+```
+
 # Related tutorials
 
 * [[Source:Smoother-Demos]]
 * [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
+* [[Tutorial: CS:GO Separate HUD Stream]]
 
 # See also
 
