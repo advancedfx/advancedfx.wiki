@@ -47,7 +47,16 @@ mirv_agr start <FilePath>
 # Import 
 
 
-In order to import an AGR file to [Blender](https://www.blender.org), you have to download and install the [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts) and [Blender Source Tools](http://steamreview.org/BlenderSourceTools).
+In order to import an AGR file to [Blender](https://www.blender.org), you have to download and install the [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts) and [Blender Source Tools](http://steamreview.org/BlenderSourceTools). 
+Please choose the right script versions here:
+
+Blender 2.8 Beta:
+[AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/tag/v1.7.0)
+[Blender Source Tools](https://github.com/Devostated/BlenderSourceTools)
+
+Blender 2.79 or earlier:
+[AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/tag/v1.6.0)
+[Blender Source Tools](http://steamreview.org/BlenderSourceTools)
 
 # Example (CSGO)
 
