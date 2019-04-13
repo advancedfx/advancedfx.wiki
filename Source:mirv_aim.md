@@ -10,7 +10,7 @@ The manual doesn't cover all the options available through the mirv_aim command.
 
 # Priority
 
-Your settings for the mirv_aim command are applied on-top of all other commands that change the camera, meaning you can use it on-top of i.e. [[mirv_campath|Source:mirv_campath]],  [[mirv_camimport|Source:mirv_camimport]] [[mirv_input|Source:mirv_input]].
+See [[Source:Order of camera overrides]].
 
 # Mini tutorials
 
@@ -127,3 +127,4 @@ Don't forget to end mirv_input camera mode ;)
 
 * [[Source:Commands]]
 * [[mirv_listentities|Source:mirv_listentities]]
+* [[Source:Order of camera overrides]]
