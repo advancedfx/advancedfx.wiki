@@ -13,6 +13,7 @@ Command | Source 1 game support
 [[mirv_camimport\|Source:mirv_camimport]] | several
 [[mirv_camio\|Source:mirv_camio]] | several
 [[mirv_campath\|Source:mirv_campath]] | several
+[[mirv_cfg\|Source:mirv_cfg]] | several
 [[mirv_cmd\|Source:mirv_cmd]] | several
 [[mirv_cvar_hack\|Source:mirv_cvar_hack]] | CS:GO + ?
 [[mirv_cvar_unhide_all\|Source:mirv_cvar_unhide_all]] | CS:GO + ?
