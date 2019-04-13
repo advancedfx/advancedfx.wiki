@@ -1,1 +1,0 @@
-[![advancedfx.org](http://www.advancedfx.org/files/hlae_64x64.png) &larr; return to <b>advancedfx.org</b> &larr;](http://www.advancedfx.org/)
