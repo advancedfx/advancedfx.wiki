@@ -1,13 +1,13 @@
 Currently it is computed in this order (last one has is applied last / wins)
-1) [[Source:mirv_cam]] source
-2) [[Source:mirv_campath]]
-3) [[Source:mirv_camimport]]
-4) [[Source:mirv_camio]]
-5) [[Source:mirv_fov]]
-6) [[Source:mirv_input]] camera
-7) [[Source:mirv_aim]]
-8) [[Source:mirv_cam]] offset
-9) [[Source:mirv_cam]] fov
+1) <tt>[[mirv_cam|Source:mirv_cam]] source</tt>
+2) <tt>[[mirv_campath|Source:mirv_campath]]</tt>
+3) <tt>[[mirv_camimport|Source:mirv_camimport]]</tt>
+4) <tt>[[mirv_camio|Source:mirv_camio]]</tt>
+5) <tt>[[mirv_fov|Source:mirv_fov]]</tt>
+6) <tt>[[mirv_input|Source:mirv_input]] camera</tt>
+7) <tt>[[mirv_aim|Source:mirv_aim]]</tt>
+8) <tt>[[mirv_cam|Source:mirv_cam|]] offset</tt>
+9) <tt>[[mirv_cam|Source:mirv_cam]] fov</tt>
 
 # See also
 - [[Source:Commands]]
