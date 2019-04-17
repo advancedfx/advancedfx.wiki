@@ -22,7 +22,7 @@ bind "h" "localplayer"
 
 ## Display time of death notifications
 
-`mirv_deathsmg lifetime` Allows to set the display time of normal death notices in seconds. To clear notices set `mirv_deathmsg lifeTime default` (or even 0) and jump back to i.e. round start.
+`mirv_deathmsg lifetime` Allows to set the display time of normal death notices in seconds. To clear notices set `mirv_deathmsg lifeTime default` (or even 0) and jump back to i.e. round start.
 
 `mirv_deathmsg lifetimeMod` Is a multiplier in seconds for the localPlayer (red border), so the display time of those notices is lifetime * lifetimeMod
 
