@@ -179,6 +179,26 @@ mirv_streams edit vmm detphVal 15 // use 7 if you want gray scale
 mirv_streams edit vmm depthValMax 15 // note shells ejected are further away, because the game munges the depth of the viewmodel to have it on-top
 ```
 
+# FFMPEG image stream encoding (to video):
+
+First follow the instructions in `ffmpeg/readme.advancedfx.txt` (in HLAE folder) to install FFMPEG for HLAE.
+
+```
+// Example usage:
+host_framerate 120
+mirv_streams add normal norm
+mirv_streams edit norm settings afxFfmpegYuv420p
+mirv_streams add depth depth
+mirv_streams edit depth settings afxFfmpegLosslessBest
+mirv_streams record start
+// ...
+mirv_streams record end
+```
+
+Hint: You can add custom profiles / see the other default profiles by using the mirv_streams settings command.
+
+Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can't handle the latter.
+
 # Related tutorials
 
 * [[Source:Smoother-Demos]]
