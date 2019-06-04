@@ -10,6 +10,8 @@ Don't use the game's highlight feature, always use playdemo or demoui.
 
 Load the demo with playdemo or demoui - if it's choppy, load it again with playdemo or demoui right away!
 
+(_For some also letting the round end without fast forwarding and then jumping back to the round fixes it._)
+
 ## 3.
 
 Execute these commands _**after**_ the demo has been loaded:
