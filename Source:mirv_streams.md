@@ -197,7 +197,7 @@ mirv_streams record end
 
 Hint: You can add custom profiles / see the other default profiles by using the mirv_streams settings command.
 
-Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can't handle the latter.
+Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can only handle the latter.
 
 # Related tutorials
 
