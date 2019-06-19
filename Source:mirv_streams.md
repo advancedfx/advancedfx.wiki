@@ -199,10 +199,12 @@ Hint: You can add custom profiles / see the other default profiles by using the 
 
 Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can only handle the latter.
 
+
 # Related tutorials
 
 * [[Source:Smoother-Demos]]
 * [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
+* [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming
 * [[Tutorial: CS:GO Separate HUD Stream]]
 
 # See also
