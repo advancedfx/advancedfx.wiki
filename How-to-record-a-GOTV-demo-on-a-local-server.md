@@ -1,5 +1,3 @@
-# How to record a GOTV demo on a local server
-
 ## 1. 
 If you want the local GOTV demo to be recorded in 128 tick then add the command line `-tickrate 128` to your Counter-Strike: Global Offensive [launch options on Steam](https://support.steampowered.com/kb_article.php?ref=1040-JWMT-2947).
 
