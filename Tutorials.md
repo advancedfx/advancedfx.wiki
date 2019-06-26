@@ -125,3 +125,5 @@ sv_cheats 1
 r_disable_distance_fade_on_big_props 1
 r_disable_distance_fade_on_big_props_thresh 0
 ```
+
+## [[How to record a GOTV demo on a local server]]
