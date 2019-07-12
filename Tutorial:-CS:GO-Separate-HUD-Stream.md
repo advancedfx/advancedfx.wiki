@@ -12,6 +12,8 @@ How to separate the HUD from game footage and composite it again.
 
 ## Separate scope / death notifications (Scaleform UI)
 
+**Does not work with current CS:GO version / Panorama UI anymore!**
+
 It is possible to have streams that either have the scope or the death notifications, example:
 
 Try this:
