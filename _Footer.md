@@ -1,2 +1,1 @@
-**[Wiki additions / changes](https://github.com/advancedfx/advancedfx/issues/new?assignees=&labels=documentation&template=wiki-additions---changes.md&title=%5BWiki%5D+)** _(open in new tab)_  
-Use this to propose additions / changes to the Wiki (HLAE Manual).
+[If you have contributed to the Wiki, you can post in issue #203 in order to be added to the credits.](https://github.com/advancedfx/advancedfx/issues/203)
