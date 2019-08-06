@@ -57,7 +57,7 @@ Prints all points in the path (if point has been already passed, id, time, posit
 
 <tt>mirv_campath remove _&lt;id&gt;_</tt>
 
-Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt> (See [[Printing points in the path|Source:mirv_campath#Printing points in the path]] bellow).
+Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt> (See [[Printing points in the path|Source:mirv_campath#Printing points in the path]] below).
 
 # Loading a path
 
