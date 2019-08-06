@@ -2,7 +2,7 @@
 
 This command allows to set the Field Of View in degrees, where the argument either is a floating point value (_&lt;f&gt;_) between 1.0 and 179.0 degrees or the special value _default_ for restoring the game's default behaviour.
 
-**Also see [[Useful related sub-commands|Source:mirv_fov#useful-related-sub-commands]] bellow!**
+**Also see [[Useful related sub-commands|Source:mirv_fov#useful-related-sub-commands]] below!**
 
 The field of view value will be picked up by the campath features ([[mirv_campath|Source:mirv_campath]]). However for technical reasons it will be ignored by the camera import / export features ([[mirv_camexport|Source:mirv_camexport]] / [[mirv_camimport|Source:mirv_camimport]]).
 
