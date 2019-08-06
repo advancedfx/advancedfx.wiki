@@ -14,7 +14,7 @@ Only Counter-Strike: Global Offensive is supported.
 
 You should only use the default preview slot (meaning only 1 stream in preview), since the multi-stream preview is bugged.
 
-Streams are created with drawViewModel -1 and drawHud 0 as default for backwards compatiblity. You might want to set the drawHud property to -1 (-1 means use the game default for those two). For examples see bellow.
+Streams are created with drawViewModel -1 and drawHud 0 as default for backwards compatiblity. You might want to set the drawHud property to -1 (-1 means use the game default for those two). For examples see below.
 
 You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
 
