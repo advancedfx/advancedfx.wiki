@@ -9,11 +9,16 @@ Download [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v
 ## Brief Description
 
 Step 1: Install ffmpeg to `hlae/ffmpeg/`. (With installer, it is automatically done)
+
 Step 2: Download ffmpeg.cfg to you cfg folder.
+
 Step 3: Open and check ffmpeg.cfg. Change default setting appears in Line 30 if you want to.
+
 Step 4: Start csgo with hlae, exec your cfg and ffmpeg.cfg.
 
-It only changes record settings. Do other things as usual. And it's done if you're satisfied with default preset. If not, use commands appear in console to change settings.![1565080764180](E:\hlae翻译文档\wiki-ffmpeg\1565080764180.png)
+It only changes record settings. Do other things as usual. And it's done if you're satisfied with default preset. If not, use commands appear in console to change settings.
+
+![1565080764180](https://user-images.githubusercontent.com/47248616/62528250-1da8e780-b86f-11e9-8edb-4254cec9c40d.png)
 
 For instance, default preset is `p3`. I want to record with smaller size. So type `p1` in console, then it is done.
 
