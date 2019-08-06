@@ -7,7 +7,7 @@ Enables the camera input mode.
 * Overrides the game's camera.
 * The camera mode input is suspended as long as the console is open.
 * Camera mode supersedes <tt>[[mirv_campath|Source:mirv_campath]]</tt> .
-* For sensitivity control see <tt>mirv_input cfg</tt> bellow.
+* For sensitivity control see <tt>mirv_input cfg</tt> below.
 
 Currently the key / mouse bindings are hard-coded as follows:
 
