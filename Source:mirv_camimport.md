@@ -4,7 +4,7 @@ Make sure that the footage you import was recorded or exported with high enough 
 
 To start importing:<br />
 <tt>mirv_camimport start test.bvh</tt><br />
-In case no path is specified the .bvh file will be loaded from the folder where the csgo.exe of your game is located.
+In case no path is specified the .bvh file will be loaded from the folder where the game .exe is located.
 
 To stop importing:<br />
 <tt>mirv_camimport stop</tt>
