@@ -83,7 +83,7 @@ For security reasons this interface
 * is only exposed when HLAE is launched as follows: <tt>hlae.exe -ipcremote</tt>
 * is exposed through the IPC (Inter Process Communication) channel only, limiting the availability to the localhost (for security reasons).
 
-Example code for the client can be found bellow.
+Example code for the client can be found below.
 
 ## .NET 4.0 Microsoft Visual C# example code
 
