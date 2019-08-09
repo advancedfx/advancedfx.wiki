@@ -200,6 +200,23 @@ Hint: You can add custom profiles / see the other default profiles by using the 
 Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can only handle the latter.
 
 
+# Sampling System
+There is a default 30 down-sampler setting named afxSampler30 in afxSettings. If you want to change settings (e.g. output fps, please add a new sampler using `mirv_streams settings add [...]` and edit that one.
+
+Example usage:
+```
+mirv_streams settings edit afxSampler30 settings afxClassic // if you have FFMPEG installed for HLAE, you can use one of those settings (e.g. afxFfmpegYuv420p) instead of afxClassic
+mirv_streams settings edit afxDefault settings afxSampler30
+mirv_streams add normal myNorm
+
+// Start recording:
+host_framerate 1200; mirv_streams record start
+
+// End recording:
+mirv_streams record end; host_framerate 0
+```
+Please avoid cascading samplers for now, since that will probably cause problems, since HLAE will refuse to allocate more than 3 image buffers at the same time and just lock up waiting for a buffer to get available.
+
 # Related tutorials
 
 * [[Source:Smoother-Demos]]
