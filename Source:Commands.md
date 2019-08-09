@@ -17,6 +17,7 @@ Command | Source 1 game support
 [[mirv_cmd\|Source:mirv_cmd]] | several
 [[mirv_cvar_hack\|Source:mirv_cvar_hack]] | CS:GO + ?
 [[mirv_cvar_unhide_all\|Source:mirv_cvar_unhide_all]] | CS:GO + ?
+[[mirv_exec\|Source:mirv_exec]] | CS:GO
 [[mirv_deathmsg\|Source:mirv_deathmsg]] | CS:GO
 [[mirv_fix\|Source:mirv_fix]] | CS:GO
 [[mirv_fov\|Source:mirv_fov]] | several
@@ -34,6 +35,7 @@ Command | Source 1 game support
 [[mirv_time\|Source:mirv_time]] | CS:GO
 [[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO
 [[mirv_voice\|Source:mirv_voice]] | CS:GO
+[[mirv_vpanel\|Source:mirv_vpanel]] | CS:GO
 
 # Built in command help / navigation
 
