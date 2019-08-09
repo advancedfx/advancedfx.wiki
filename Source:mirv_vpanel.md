@@ -3,7 +3,7 @@
 Counter-Strike: Global Offensive
 
 # mirv_vpanel
-`mirv_vpanel command <panelName> <sModule> <command>` - Execute <command> on panel with name <panelName> in module <sModule> (options are case-sensitive, <sModule> can e.g. be BaseUI or ClientDLL).
+`mirv_vpanel command <panelName> <sModule> <command>` - Execute \<command\> on panel with name \<panelName\> in module \<sModule\> (options are case-sensitive, \<sModule\> can e.g. be BaseUI or ClientDLL).
 
 # Example
 `mirv_vpanel command DemoUIPanel BaseUI play`
