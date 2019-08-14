@@ -1,6 +1,6 @@
 # Half-Life 1 coordinate system
 
-![Half-Life coordinate system graphic](https://github.com/ripieces/advancedfx/blob/wiki-files/Half-Life_coordinate_system.jpg)
+![Half-Life coordinate system graphic](https://user-images.githubusercontent.com/3610128/63039584-e87e4400-bec3-11e9-968b-448be9ce2f49.jpg)
 
 The image above shows the internal left-handed Half-Life 1 coordinate system, which is equivalent to the Quake 1 coordinate system:
 
@@ -28,7 +28,7 @@ See [Right hand grip rule](http://en.wikipedia.org/wiki/Right_hand_grip_rule).
 
 # DemoEdit coordinates
 
-![DemoEdit coordinates image](https://github.com/ripieces/advancedfx/blob/wiki-files/Half-Life_demoedit_coordinates.jpg)
+![DemoEdit coordinates image](https://user-images.githubusercontent.com/3610128/63039590-eae09e00-bec3-11e9-9da9-619eea869fc5.jpg)
 
 The position and angles are coded in the Half-Life order as shown in the image above (color codes and namings as in Half-Life coordinate system image in previous section).
 
