@@ -1,4 +1,4 @@
-[![AfxHookGoldSrc features image](https://github.com/ripieces/advancedfx/blob/wiki-files/400px-AfxHookSource_features.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxHookSource_features.jpg)
+[<img alt="AfxHookGoldSrc features image" src="https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg" width="400" height="225">](https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg)
 
 # About
 
