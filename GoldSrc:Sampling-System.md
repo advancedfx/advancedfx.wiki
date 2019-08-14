@@ -4,7 +4,7 @@ The example test images show a scene from a Counter-Strike 1.6 mod match where t
 
 no sampling | sps 180 -&gt; fps 30 |  sps 1200 -&gt; fps 30
 --- | --- | ---
-[![no sampling](https://github.com/ripieces/advancedfx/blob/wiki-files/120px-Sampling_na_30_x1.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Sampling_na_30_x1.jpg) | [![sampling x6](https://github.com/ripieces/advancedfx/blob/wiki-files/120px-Sampling_180_30_x6.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Sampling_180_30_x6.jpg) | [![sampling x40](https://github.com/ripieces/advancedfx/blob/wiki-files/120px-Sampling_1200_30_x40.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Sampling_1200_30_x40.jpg)
+[<img alt="no sampling" src="https://user-images.githubusercontent.com/3610128/63041899-2a5db900-bec9-11e9-936c-a1de04ee92cc.jpg" width="120" height="90">](https://user-images.githubusercontent.com/3610128/63041899-2a5db900-bec9-11e9-936c-a1de04ee92cc.jpg) | [<img alt="sampling x6" src="https://user-images.githubusercontent.com/3610128/63041897-29c52280-bec9-11e9-8f5e-4335c9860d26.jpg" width="120" height="90">](https://user-images.githubusercontent.com/3610128/63041897-29c52280-bec9-11e9-8f5e-4335c9860d26.jpg) | [<img alt="sampling x40" src="https://user-images.githubusercontent.com/3610128/63041898-29c52280-bec9-11e9-96e7-92f7353094d2.jpg" width="120" height="90">](https://user-images.githubusercontent.com/3610128/63041898-29c52280-bec9-11e9-96e7-92f7353094d2.jpg)
 
 The human eye is good at spotting things that don't seem to be continuous motion. For a real movie camera the [Shutter speed](http://en.wikipedia.org/wiki/Shutter_speed) allows to control motion blur, or in other words the time a frame is exposed to the scene.
 
