@@ -1,5 +1,5 @@
 HLAE Cam 2 Cinema4D Import dialog screenshot:<br />
-![HLAE Cam 2 Cinema4D Import dialog screenshot](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlcam2c4d.gif)
+![HLAE Cam 2 Cinema4D Import dialog screenshot](https://user-images.githubusercontent.com/3610128/63039720-3004d000-bec4-11e9-9ca4-2a9d16e4c6ed.gif)
 
 # Download
 
