@@ -23,7 +23,7 @@ _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but a
 8) Go back to D:\HLAE\ and pack `panorama` folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
 Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
-[![7-zip screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_001.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_001.jpg)
+[![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)
 Click "OK".  
 9) Now open CSGO with HLAE and load any demo for example.
 
@@ -37,8 +37,8 @@ Click "OK".
 
 ~~You can hold mouse on parameter and it'll show description and possible values. In my case i have to change "visibility" from "visible" to "collapse". And check the result.~~ 
 
-[![Debugger screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_002.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_002.jpg)
-[![Result in-game screenshot](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_003.jpg)](https://raw.githubusercontent.com/advancedfx/advancedfx/wiki-files/panorama_003.jpg)
+![Debugger screenshot](https://user-images.githubusercontent.com/3610128/63040101-06987400-bec5-11e9-88fb-f7e97a59e51e.jpg)
+![Result in-game screenshot](https://user-images.githubusercontent.com/3610128/63040104-06987400-bec5-11e9-9a19-132ba0d119ad.jpg)
 ~~Basically you can change everything in panorama hud, so make your changes.~~
 
 ~~13) After you done you have to save everything. Press "Save All Changes" in debugger and close CSGO.~~
