@@ -9,9 +9,9 @@ Allows to enable output of images containing depth information:
 value | function | image | speed normal | speed sampled
 --- | --- | --- | --- | ----
 0 | none | n/a | n/a | n/a
-1 | linear | [![linear depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Linear.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Linear.jpg) | fast | fastest
-2 | logarithmic | [![loagrithmic depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Log.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Log.jpg) | slow | slow
-3 | Inverse (OpenGl) | [![inverse depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Gl.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Gl.jpg) | fastest | fast
+1 | linear | [<img alt="linear depth dump" src="https://user-images.githubusercontent.com/3610128/63042721-e7044a00-beca-11e9-89a1-d1da20f4a6a2.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042721-e7044a00-beca-11e9-89a1-d1da20f4a6a2.jpg) | fast | fastest
+2 | logarithmic | [<img alt="logarithmic depth dump" src="https://user-images.githubusercontent.com/3610128/63042722-e7044a00-beca-11e9-870f-6f252c30b0c9.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042722-e7044a00-beca-11e9-870f-6f252c30b0c9.jpg) | slow | slow
+3 | Inverse (OpenGl) | [<img alt="inverse depth dump" src="https://user-images.githubusercontent.com/3610128/63042720-e66bb380-beca-11e9-8b59-43dba7b49e01.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042720-e66bb380-beca-11e9-8b59-43dba7b49e01.jpg) | fastest | fast
 
 # Split Streams
 
