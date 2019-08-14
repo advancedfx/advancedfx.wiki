@@ -150,17 +150,17 @@ This might take one to two minutes or so.
 
 The scene I'll be talking about is located shortly after 23:30, so use the slider to jump to it.
 Make sure you have Autodirector and Freelookmode enabled:<br />
-![DemoEdit How to split 1](https://github.com/ripieces/advancedfx/blob/wiki-files/Demoedit_split_0001.jpg)
+![DemoEdit How to split 1](https://user-images.githubusercontent.com/3610128/63040465-ce456580-bec5-11e9-8d54-a4c85aed565a.jpg)
 
 there you will see a series of CAMPATHs:
 Screenshot:<br />
-![DemoEdit How to split 2](https://github.com/ripieces/advancedfx/blob/wiki-files/Demoedit_split_0002.jpg)
+![DemoEdit How to split 2](https://user-images.githubusercontent.com/3610128/63040467-ce456580-bec5-11e9-8415-c23212079d85.jpg)
 
 You will notice that all CAMPATH have set their flags to 0 except the two that have set it to 1, since the whole scene has been splited into two campath series.
 Also notice that there are no other events between the CAMPATH events (I have removed them).
 
 Now lets take a look at the split (selecting the camevents and using the modify button):<br />
-![DemoEdit How to split 3](https://github.com/ripieces/advancedfx/blob/wiki-files/Demoedit_split_0003.jpg)
+![DemoEdit How to split 3](https://user-images.githubusercontent.com/3610128/63040468-ce456580-bec5-11e9-94da-b96027c26185.jpg)
 
 You will notice, that the time and camera position and angle (nearly) are the same. I have done this by jumping to the Campath (click on the event and use the GOTO button) where I needed to cut (since the scene would have to many waypoints otherwise (if this happens there is a console message)). Then I clicked add and selectect Campath event and clicked GetView and Gettime. This produced two Campath events that were the same but both had flags zero. So i selected the lower one of the two and made it‘s flag to 1 to tell Half-Life this would be a new campath. You can see all this on the 3rd screenshot.
 
@@ -216,7 +216,7 @@ However with FOV values greater than 90 there may be problems with the visibilit
 
 This one is very easy: Just change the third value of a campaths‘s or camera‘s "View Angle" field (which is 0.0 by defualt and measured in degrees) like it is shown here:
 
-![DemoEdit camera rolling](https://github.com/ripieces/advancedfx/blob/wiki-files/Demoedit_camera_rolling.jpg)
+![DemoEdit camera rolling](https://user-images.githubusercontent.com/3610128/63040464-cdaccf00-bec5-11e9-9446-78c61e7148ba.jpg)
 
 ## Coordinate system
 
