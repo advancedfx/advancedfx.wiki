@@ -106,7 +106,7 @@ Browse to the folder, select the <tt>de_dust2.obj</tt>, that we created with Cra
 
 And now here is the part where we need to **pay a little bit of attention** and push the right buttons and enter the right value to save us a few headaches (see screenshot bellow):
 
-![Blender map import tut dialogue](https://github.com/ripieces/advancedfx/blob/wiki-files/Blender_map_import_tut_dialog.gif)
+![Blender map import tut dialogue](https://user-images.githubusercontent.com/3610128/63040316-7d357180-bec5-11e9-8bdb-e19ab9ad3689.gif)
 
 * Make sure that the <tt>Material</tt>-button is pushed-in, so the meshes / polygons get grouped by material, otherwise we would run into rendering problems later on
 * Enter <tt>0</tt> into the clamp text box as value. The auto scaling would just cause problems, we will scale it afterwards.
@@ -139,7 +139,7 @@ And scale x,y and z with by 0.01.
 
 You should get s.th. like shown on the left bellow:
 
-![Blender map import tut done.jpg](https://github.com/ripieces/advancedfx/blob/wiki-files/Blender_map_import_tut_done.jpg)
+![Blender map import tut done.jpg](https://user-images.githubusercontent.com/3610128/63040317-7d357180-bec5-11e9-9054-57e5fc27ab65.jpg)
 
 
 And at least as far as the scope of the importing maps into Blender tutorial goes we are done for now.
