@@ -21,7 +21,7 @@ stream images:
 
 world | entity
 --- | ---
-[<img alt="world stream" src="https://user-images.githubusercontent.com/3610128/63042413-3a29cd00-beca-11e9-9b73-340bd15b05e4.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042413-3a29cd00-beca-11e9-9b73-340bd15b05e4.jpg) | [<img alt="entity stream" src="https://user-images.githubusercontent.com/3610128/63042412-3a29cd00-beca-11e9-8af3-49284da22a9d.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042412-3a29cd00-beca-11e9-8af3-49284da22a9d.jpg)
+[<img alt="world stream" src="https://user-images.githubusercontent.com/3610128/63042618-b6241500-beca-11e9-8604-2387942aea2d.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042618-b6241500-beca-11e9-8604-2387942aea2d.jpg) | [<img alt="entity stream" src="https://user-images.githubusercontent.com/3610128/63042575-9bea3700-beca-11e9-8a75-3b1b6be9829b.jpg" width="300" height="169">](https://user-images.githubusercontent.com/3610128/63042575-9bea3700-beca-11e9-8a75-3b1b6be9829b.jpg)
 
 
 This mode is superior to keying in when it comes transparency and anti-aliasing.
