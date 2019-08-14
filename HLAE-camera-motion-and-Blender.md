@@ -57,7 +57,7 @@ The default import settings should be fine, so you can just confirm the box that
 
 In case everything went fine, you should have a new camera object and if you check it's IPO curve editor you will see the keyframes that the import plugin imported from the bvh file:
 
-[![Blender motion data and map](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Blender_motion_data_and_map.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Blender_motion_data_and_map.jpg)
+[<img alt="Blender motion data and map" src="https://user-images.githubusercontent.com/3610128/63039905-9ab60b80-bec4-11e9-994c-eda3b75dcf1d.jpg" width="300" height="203">](https://user-images.githubusercontent.com/3610128/63039905-9ab60b80-bec4-11e9-994c-eda3b75dcf1d.jpg)
 
 
 # Manipulation in Blender
@@ -75,7 +75,7 @@ Simply select a single object (i.e. the camera we imported) inside Blender by ri
 
 In the box that pops up you might want to check if the starting frame and the end frame fit the start and the end of your path in Blender:
 
-![Blender HLAE camera motion export dialogue](https://github.com/ripieces/advancedfx/blob/wiki-files/Blender_hlae_camera_motion_export_dialog.gif)
+![Blender HLAE camera motion export dialogue](https://user-images.githubusercontent.com/3610128/63040027-d9e45c80-bec4-11e9-9d50-de986c6477bc.gif)
 
 The FPS setting only controls the frame rate of the output file, the export plug-in will simply export each frame in the range you set.
 
