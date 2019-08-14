@@ -1,4 +1,4 @@
-![HLAE Cam Importer dialogue](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlaecamimporter.gif)
+![HLAE Cam Importer dialogue](https://user-images.githubusercontent.com/3610128/63039789-5aef2400-bec4-11e9-8d11-5abc43a5e912.gif)
 
 # Download
 
