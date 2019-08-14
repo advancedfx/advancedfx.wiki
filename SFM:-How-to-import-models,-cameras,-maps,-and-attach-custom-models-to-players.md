@@ -30,7 +30,7 @@ Find the bit where it says SearchPaths, add a line that says "Game csgo". Save i
 Now you can open SFM and load in your map. 
 
 
-![Image](https://github.com/advancedfx/advancedfx/raw/wiki-files/sfm_tut_flatypus_001.jpg)
+![Image](https://user-images.githubusercontent.com/3610128/63042937-6b56cd00-becb-11e9-834b-5601472adbb2.jpg)
 
 
 ## How to get a POV camera and player animations in SFM:
@@ -71,7 +71,7 @@ We only need that "camera1" to import the .agr. Right click the camera>rig>advan
 It will take a little while to load. If this crashes your SFM it means your .agr file is too big (you recorded for too long).  
 Now it has also imported the .agr pov camera called "afxCam". Go the tab under the preview window where it says Work Camera and press the drop down menu on the right side. Change scene camera>afxCam
 
-![image](https://github.com/advancedfx/advancedfx/raw/wiki-files/sfm_tut_flatypus_002.jpg)
+![image](https://user-images.githubusercontent.com/3610128/63042938-6b56cd00-becb-11e9-92af-23111cec21db.jpg)
 
 You can click the text where it says afxCam and it will switch between the POV camera and your SFM work camera which you will use to edit things in.
 
@@ -79,7 +79,7 @@ You can click the text where it says afxCam and it will switch between the POV c
 
 ## If you want to attach a mask or a chicken or a second head to a playermodel:
 
-![imgage](https://github.com/advancedfx/advancedfx/raw/wiki-files/sfm_tut_flatypus_003.jpg)
+![imgage](https://user-images.githubusercontent.com/3610128/63042940-6bef6380-becb-11e9-957c-a20188daff23.jpg)
 
 Make sure you have the Motion Editor selected so we can edit things in 3D space and time  
 To import a mask go to the Animation Set Editor and right click>create animation set for new model  
@@ -103,7 +103,7 @@ Now go to the next frame, which should be the first frame of the ragdoll
 The mask wont be in the right place now but we'll fix that in a minute  
 First we need to use the Motion Editor. You'll notice that it's all green, this is because the whole clip is selected.
 
-![image](https://github.com/advancedfx/advancedfx/raw/wiki-files/sfm_tut_flatypus_004.jpg)
+![image](https://user-images.githubusercontent.com/3610128/63042941-6bef6380-becb-11e9-83bb-ce5d1fcf3229.jpg)
 
 So you should still be on the first frame of the ragdoll, go to the far left of the Motion Editor and drag the green over to the right so only the part with the ragdoll is selected. You can zoom in with the scroll wheel to make sure you have the correct frame.
 
