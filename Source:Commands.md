@@ -22,6 +22,7 @@ Command | Source 1 game support
 [[mirv_fix\|Source:mirv_fix]] | CS:GO
 [[mirv_fov\|Source:mirv_fov]] | several
 [[mirv_gameoverlay\|Source:mirv_gameoverlay]] | several
+[[mirv_guides\|Source:mirv_guides]] | CS:GO
 [[mirv_input\|Source:mirv_input]] | several
 [[mirv_listentities\|Source:mirv_listentities]] | CS:GO
 [[mirv_loadlibrary\|Source:mirv_loadlibrary]] | several
