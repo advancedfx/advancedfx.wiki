@@ -6,7 +6,7 @@
 
 # What does it do?
 
-* AdvancedFX Game Recording (AGR) is a recording method which allows you to import the recorded data into the 3D software [Blender](https://www.blender.org/).
+* AdvancedFX Game Recording (AGR) is a recording method which allows you to import recorded motion data into the 3D software [Blender](https://www.blender.org/).
 
 
 # Things you should know
