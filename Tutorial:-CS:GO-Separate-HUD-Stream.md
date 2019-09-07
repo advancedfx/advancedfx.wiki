@@ -13,49 +13,49 @@ How to separate the HUD from game footage and composite it again.
 ### Seperate HUD Config:
 
 ```
-mirv_streams add normal main  
-mirv_streams add baseFX hudBlack  
-mirv_streams add baseFX hudWhite  
+mirv_streams add normal main
+mirv_streams add baseFX hudBlack
+mirv_streams add baseFX hudWhite
 
-mirv_streams edit main drawHud 0  
-mirv_streams edit hudBlack drawHud 1  
-mirv_streams edit hudWhite drawHud 1  
+mirv_streams edit main drawHud 0
+mirv_streams edit hudBlack drawHud 1
+mirv_streams edit hudWhite drawHud 1
 
-mirv_streams edit hudBlack clientEffectTexturesAction noDraw  
-mirv_streams edit hudBlack worldTexturesAction noDraw  
-mirv_streams edit hudBlack skyboxTexturesAction black  
-mirv_streams edit hudBlack staticPropTexturesAction noDraw  
-mirv_streams edit hudBlack cableAction noDraw  
-mirv_streams edit hudBlack playerModelsAction noDraw  
-mirv_streams edit hudBlack weaponModelsAction noDraw  
-mirv_streams edit hudBlack statTrakAction noDraw  
-mirv_streams edit hudBlack shellModelsAction noDraw  
-mirv_streams edit hudBlack otherModelsAction noDraw  
-mirv_streams edit hudBlack decalTexturesAction noDraw  
-mirv_streams edit hudBlack effectsAction noDraw  
-mirv_streams edit hudBlack shellParticleAction noDraw  
-mirv_streams edit hudBlack otherParticleAction noDraw  
-mirv_streams edit hudBlack stickerAction noDraw  
-mirv_streams edit hudBlack errorMaterialAction noDraw  
-mirv_streams edit hudBlack otherAction noDraw  
+mirv_streams edit hudBlack clientEffectTexturesAction noDraw
+mirv_streams edit hudBlack worldTexturesAction noDraw
+mirv_streams edit hudBlack skyboxTexturesAction black
+mirv_streams edit hudBlack staticPropTexturesAction noDraw
+mirv_streams edit hudBlack cableAction noDraw
+mirv_streams edit hudBlack playerModelsAction noDraw
+mirv_streams edit hudBlack weaponModelsAction noDraw
+mirv_streams edit hudBlack statTrakAction noDraw
+mirv_streams edit hudBlack shellModelsAction noDraw
+mirv_streams edit hudBlack otherModelsAction noDraw
+mirv_streams edit hudBlack decalTexturesAction noDraw
+mirv_streams edit hudBlack effectsAction noDraw
+mirv_streams edit hudBlack shellParticleAction noDraw
+mirv_streams edit hudBlack otherParticleAction noDraw
+mirv_streams edit hudBlack stickerAction noDraw
+mirv_streams edit hudBlack errorMaterialAction noDraw
+mirv_streams edit hudBlack otherAction noDraw
 
-mirv_streams edit hudWhite clientEffectTexturesAction noDraw  
-mirv_streams edit hudWhite worldTexturesAction noDraw  
-mirv_streams edit hudWhite skyboxTexturesAction white  
-mirv_streams edit hudWhite staticPropTexturesAction noDraw  
-mirv_streams edit hudWhite cableAction noDraw  
-mirv_streams edit hudWhite playerModelsAction noDraw  
-mirv_streams edit hudWhite weaponModelsAction noDraw  
-mirv_streams edit hudWhite statTrakAction noDraw  
-mirv_streams edit hudWhite shellModelsAction noDraw  
-mirv_streams edit hudWhite otherModelsAction noDraw  
-mirv_streams edit hudWhite decalTexturesAction noDraw  
-mirv_streams edit hudWhite effectsAction noDraw  
-mirv_streams edit hudWhite shellParticleAction noDraw  
-mirv_streams edit hudWhite otherParticleAction noDraw  
-mirv_streams edit hudWhite stickerAction noDraw  
-mirv_streams edit hudWhite errorMaterialAction noDraw  
-mirv_streams edit hudWhite otherAction noDraw  
+mirv_streams edit hudWhite clientEffectTexturesAction noDraw
+mirv_streams edit hudWhite worldTexturesAction noDraw
+mirv_streams edit hudWhite skyboxTexturesAction white
+mirv_streams edit hudWhite staticPropTexturesAction noDraw
+mirv_streams edit hudWhite cableAction noDraw
+mirv_streams edit hudWhite playerModelsAction noDraw
+mirv_streams edit hudWhite weaponModelsAction noDraw
+mirv_streams edit hudWhite statTrakAction noDraw
+mirv_streams edit hudWhite shellModelsAction noDraw
+mirv_streams edit hudWhite otherModelsAction noDraw
+mirv_streams edit hudWhite decalTexturesAction noDraw
+mirv_streams edit hudWhite effectsAction noDraw
+mirv_streams edit hudWhite shellParticleAction noDraw
+mirv_streams edit hudWhite otherParticleAction noDraw
+mirv_streams edit hudWhite stickerAction noDraw
+mirv_streams edit hudWhite errorMaterialAction noDraw
+mirv_streams edit hudWhite otherAction noDraw
 ```
 
 ## Separate scope / death notifications (Scaleform UI)
