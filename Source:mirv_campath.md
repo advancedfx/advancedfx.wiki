@@ -112,7 +112,7 @@ Please enter it without further options in the console to list all available sub
 
 When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will be only applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
 
-Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabeled.
+Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
 # See also
 
