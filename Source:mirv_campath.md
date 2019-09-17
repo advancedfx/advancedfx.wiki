@@ -15,7 +15,7 @@ For POV demos you should switch to thirdperson mode and enable <tt>mirv_input ca
 
 <tt>mirv_campath add</tt>
 
-Adds the current time and view to the path. (If you happen to exactly hit a time already set in the path (which is unlikely), then it will be overwritten.
+Adds the current time and view to the path. If you happen to exactly hit a time already set in the path (which is unlikely), then it will be overwritten.
 
 Currently you need to add at least 4 points before you can enable the camera path.
 
