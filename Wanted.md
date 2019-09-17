@@ -2,9 +2,9 @@ These is a list of things that are still missing from documentation:
 
 ## Commands
 
-* [[mirv_camio||Source::mirv_camio]]
-* [[mirv_pgl||Source::mirv_pgl]]
-* [[mirv_vpanel||Source::mirv_vpanel]]
+* [[mirv_camio|Source::mirv_camio]]
+* [[mirv_pgl|Source::mirv_pgl]]
+* [[mirv_vpanel|Source::mirv_vpanel]]
   - for old VGUI (Valve GUI) panels only (there's plenty of them, panorama runs inside one)
   - can show / hide a panel (be aware some panels are updated by code and reset next frame if you don't force with attach commands of a stream or s.th.
   - can run "commands" on a panel, which are usually used by the buttons of a panel, thus the example of DemoUI panel
