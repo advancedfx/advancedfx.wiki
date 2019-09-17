@@ -33,6 +33,11 @@ Currently you need to add at least 4 points before you can enable the camera pat
 
 If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on screen, assuming that your modification is supported.
 
+## Change the visualization of the campath keyframes
+<tt>mirv_campath draw keyAxis 0|1</tt> (default 0)
+
+<tt>mirv_campath draw keyCam 0|1</tt> (default 1)
+
 ## Supported modifications for mirv_campath draw
 
 * Counter-Strike: Global Offensice
@@ -101,7 +106,7 @@ To get a list and help for those enter <tt>mirv_campath edit</tt> into the conso
 
 # Keyframe selection tools
 
-Keyframes can be selected with <tt>mirv_campath select</tt>.
+Keyframes can be selected with <tt>mirv_campath select</tt>
 
 Please enter it without further options in the console to list all available sub-commands and a few handy examples in the console.
 
