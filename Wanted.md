@@ -1,4 +1,4 @@
-These is a list of things that are still missing from documentation:
+This is a list of things that are still missing from documentation:
 
 ## Commands
 
