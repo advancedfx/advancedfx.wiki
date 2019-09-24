@@ -122,6 +122,21 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+## Loading Garry's Mod
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\GarryMod</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game garrysmod</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
 # Features
 
 * [[easy smooth camera paths|Source:mirv_campath]]
