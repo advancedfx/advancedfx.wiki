@@ -80,8 +80,8 @@ It should display the _current value_.
 
 ## 5. Stop previewing a stream
 
-To stop previewing a stream enter the empty string (_&quot;&quot;_) as _streamName_ for the preview subcommand:<br />
-<tt>mirv_streams preview &quot;&quot;</tt>
+To stop previewing a stream there are two ways:<br />
+<tt>mirv_streams preview &quot;&quot;</tt> or <tt>mirv_streams previewend</tt>
 
 ## 6. A more complete example
 
