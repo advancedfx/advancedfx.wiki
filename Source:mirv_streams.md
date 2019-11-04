@@ -121,11 +121,11 @@ Now let's record:<br />
 Now stop the recording:<br />
 <tt>mirv_streams record end; host_framerate 0</tt>
 
-If everything went well, you should have now the recorded image files and the audio file in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
+If everything went well, you should now have the recorded image files and audio file in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the steps above, then they will be there).
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
-_The actual accuracy is about 23 bits maximum. Depending on your graphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
+_The actual accuracy is about 23 bits maximum. Depending on your graphics card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
 Then depth value of the OpenEXR files will be between the stream's depthVal and depthValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), the the distance is depthValMax or above.
 
