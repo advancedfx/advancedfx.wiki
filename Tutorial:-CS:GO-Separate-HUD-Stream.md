@@ -70,13 +70,13 @@ cl_draw_only_deathnotices 1
 
 // streamNoUI = everything but death notifications
 mirv_streams add basefx streamNoUI 
-mirv_streams edit streamNoUI drawHud 1
+mirv_streams edit streamNoUI drawHud -1
 mirv_streams edit streamNoUI attachcommands "r_drawscaleform 0"
 mirv_streams edit streamNoUI detachcommands "r_drawscaleform 1"
 
 // streamNoScope = everything but scope
 mirv_streams add basefx streamNoScope
-mirv_streams edit streamNoScope drawHud 1
+mirv_streams edit streamNoScope drawHud -1
 mirv_streams edit streamNoScope attachcommands "mirv_vpanel hide HudZoom"
 mirv_streams edit streamNoScope detachcommands "mirv_vpanel show HudZoom"
 ```
