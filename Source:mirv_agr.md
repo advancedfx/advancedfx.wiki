@@ -32,8 +32,9 @@ mirv_streams record agr recordInvisible [...]; (Not Recommended)
 
 ## CS:GO, CS:S v34 and TF2 without [[mirv_streams|Source:mirv_streams]]
 ```
-host_timescale 0; 
-host_framerate 30; 
+host_timescale 0 
+host_framerate 30
+mirv_agr enabled [...] - Enable / disable recording (Has to be enabled before loading the demo if you want to use AGR!).
 mirv_agr recordCamera [...]
 mirv_agr recordPlayers [...]
 mirv_agr recordWeapons [...]
@@ -42,6 +43,7 @@ mirv_agr recordViewmodel [...]
 mirv_agr recordInvisible [...]
 mirv_agr debug 0|1|2 - Debug level
 mirv_agr start <FilePath>
+mirv_agr stop - Stop recording.
 ```
 
 # Import 
