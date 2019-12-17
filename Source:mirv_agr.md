@@ -42,7 +42,7 @@ mirv_agr recordProjectiles [...]
 mirv_agr recordViewmodel [...]
 mirv_agr recordInvisible [...]
 mirv_agr debug 0|1|2 - Debug level
-mirv_agr start <FilePath>
+mirv_agr start <"FilePath\Name.agr">
 mirv_agr stop - Stop recording.
 ```
 
