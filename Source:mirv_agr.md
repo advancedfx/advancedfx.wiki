@@ -114,7 +114,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * 4: Open the folder of your AGR <tt>(Default: Counter-Strike Global Offensive\untitled_rec\takexxxx)</tt>. 
 * 5: Add the path of your Decompiled Models folder (e.g. <tt>C:\Users\%USERNAME%\Desktop\CSGO)</tt>. and get your import settings. 
 
-![](http://thatnwp.com/AFX/AGR1.png)
+![](http://thatnwp.com/AFX/AGR12.png)
 * 5.1: You can change different options such as:
   * `Add interpolated key frames`
   * `Scale`
@@ -127,7 +127,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 
 ## 4.1 Export
 * For the export of your AGR to other 3D programs you need following settings:
-![](http://thatnwp.com/AFX/exportsettings.png)
+![](http://thatnwp.com/AFX/exportsettings2.png)
 
 ## 4.2 Import and Export w/ [Darkhandrob's CSGO-AGR-Import-Export-FBX script](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX)
 
