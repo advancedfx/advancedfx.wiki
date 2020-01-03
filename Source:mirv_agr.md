@@ -52,12 +52,8 @@ mirv_agr stop - Stop recording.
 In order to import an AGR file to [Blender](https://www.blender.org), you have to download and install the [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts) and [Blender Source Tools](http://steamreview.org/BlenderSourceTools). 
 Please choose the right script versions here:
 
-Blender 2.8 Beta:
-[AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/tag/v1.7.0)
-[Blender Source Tools](https://github.com/Devostated/BlenderSourceTools)
-
-Blender 2.79 or earlier:
-[AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/tag/v1.6.0)
+Blender 2.8 or later:
+[AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/)
 [Blender Source Tools](http://steamreview.org/BlenderSourceTools)
 
 # Example (CSGO)
@@ -107,7 +103,7 @@ Method 1:
 * 5: Create a new folder called e.g.  <tt>CSGO</tt>, create another folder inside called <tt>models</tt> and move the decompiled Players and Weapons folders inside there.
 
 Method 2:
-Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20Decompiled%20with%200.56.rar) with fixed .SMDs for less errors and extra animations.
+Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20Decompiled%20with%200.56.rar) with fixed .SMDs for less errors and extra models and animations.
 
 
 ## 4. Setting up Blender and importing AGR
@@ -123,8 +119,9 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
   * `Add interpolated key frames`
   * `Scale`
   * `Scale invisible to zero` (*recordInvisible 1* will be hidden if it's not supposed to be e.g. Running Players after death)
-  * `Preserve SMD Polygons & Normals` (It **decreases** the time to import by a good amount)
+  * `Skip Physic Meshes` (Skips collision boxes, so you don't have to remove them manually and leads to faster import time)
   * `Bones (skeleton) only` (This will decrease the time to import. I recommend to you use it, if you plan to export your AGR to another program like UE4, Maya or C4D)
+  * `Model instancing` (Instances Models instead of reimporting the same models again)
 * 6: Double click the AGR file or hit `Import` to import the AGR file.
 * 7: Enjoy your AGR.
 
