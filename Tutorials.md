@@ -137,3 +137,7 @@ r_disable_distance_fade_on_big_props_thresh 0
 ```
 
 ## [[How to record a GOTV demo on a local server]]
+
+## Blood removal config
+
+- https://twitter.com/MolenTV/status/1134400694335791105
