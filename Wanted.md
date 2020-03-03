@@ -18,3 +18,4 @@ Newly added features, changes and examples from changelogs need to be added:
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.74.0
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.76.0.1
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.79.0
+* https://github.com/advancedfx/advancedfx/releases/tag/v2.89.0
