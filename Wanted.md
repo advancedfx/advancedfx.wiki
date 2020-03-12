@@ -18,4 +18,4 @@ Newly added features, changes and examples from changelogs need to be added:
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.74.0
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.76.0.1
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.79.0
-* https://github.com/advancedfx/advancedfx/releases/tag/v2.89.0 -> Tools ColorLookupTables instead of AfxRgbaLut, file for death notification colors in panoramaUI is hud.css, for over head should be hudgameicons.css.
+* https://github.com/advancedfx/advancedfx/releases/tag/v2.89.0 -> Tools ColorLookupTables instead of AfxRgbaLut, file for death notification colors in panoramaUI is hud.css, for over head: "The over head names are controlled by Panorama UI in styles\hud\hudreticle.css, (see .playerid--team-(c)t related CSS selectors there)"
