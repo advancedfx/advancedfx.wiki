@@ -1,4 +1,25 @@
-This is actually a weakness of the current way mirv_streams is implemented.
+## New Method
+
+Requires HLAE 2.90.1 or newer.
+
+```
+// viewmodel only stream:
+mirv_streams add baseFx viewModel
+// mirv_streams edit viewModel actionFilter addEx "shader=WeaponDecal_dx9" "action=noDraw" // uncomment to hide stickers
+// mirv_streams edit viewModel actionFilter addEx "name=models/weapons/stattrack/\*" "action=noDraw" // uncomment to hide stattrack
+// mirv_streams edit viewModel actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw" // uncomment to hide name tags
+mirv_streams edit viewModel actionFilter addEx "className=predicted_viewmodel" "action=draw"
+mirv_streams edit viewModel actionFilter addEx "name=vgui_\*" "action=draw"
+mirv_streams edit viewModel actionFilter addEx "name=dev/glow_\*" "action=noDraw"
+mirv_streams edit viewModel actionFilter addEx "name=dev/halo_\*" "action=noDraw"
+mirv_streams edit viewModel actionFilter addEx "name=engine/\*" "action=draw"
+mirv_streams edit viewModel actionFilter addEx "name=dev/\*" "action=draw"
+mirv_streams edit viewModel actionFilter addEx "action=mask"
+mirv_streams edit viewModel drawHud 0
+mirv_streams preview viewModel
+```
+
+## Old method
 
 If you don't need the map fog (most official maps don't have fog), you can use the fogui to work around that problem, add these to your config.
 
