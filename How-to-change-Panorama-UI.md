@@ -16,13 +16,13 @@ _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but a
 1) Download latest HLAE (HLAE 2.52.6 or newer)
 2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher and **make sure you launch in windowed mode (not fullscreen)**.
 3) Launch CSGO with HLAE and close.
-4) Open HLAE's folder, find panorama.org.zip and unpack it (use latest 7-zip: https://www.7-zip.org/ )
-5) Open panorama folder (i.e. D:\HLAE\panorama), select and copy everything.
+4) Open ~~HLAE's~~ "`%APPDATA%\HLAE`" folder, find `panorama.org.zip` and unpack it (use latest 7-zip: https://www.7-zip.org/ )
+5) Open panorama folder (i.e. ~~D:\HLAE\panorama~~ "%APPDATA%\HLAE\panorama"), select and copy everything.
 6) Go to CSGO's panorama folder (i.e. C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama) and paste everything that you copied from HLAE's panorama folder.
-7) Delete eveything from D:\HLAE\panorama, except panorama.cfg
+7) Delete eveything from ~~D:\HLAE\panorama~~ "%APPDATA%\HLAE\panorama", except panorama.cfg
 8) Go back to D:\HLAE\ and pack `panorama` folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
-Then put the path to HLAE, name your archive `D:\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
+Then put the path to HLAE, name your archive `%APPDATA%\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
 [![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)
 Click "OK".  
 9) Now open CSGO with HLAE and load any demo for example.
