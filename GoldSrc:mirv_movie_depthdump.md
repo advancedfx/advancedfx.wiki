@@ -17,6 +17,10 @@ value | function | image | speed normal | speed sampled
 
 When using the [[mirv_movie_splitstreams|GoldSrc:mirv_movie_splitstreams]] ([[matte effects|GoldSrc:Matte Effects|]]) have a look at [[mirv_depth_streams|GoldSrc:mirv_depth_streams]].
 
+# Tip: 23 Bit precision OpenEXR streams
+
+See [[mirv_depth_exr|GoldSrc:mirv_depthexr]]
+
 # Tip: Depth slicing
 
 The debug commands [[__mirv_depth_slice_lo|GoldSrc:__mirv_depth_slice_lo]] and [[__mirv_depth_slice_hi|GoldSrc:__mirv_depth_slice_hi]] allow to output only a slice of the depth buffer. This is useful in case your output format has way lower precision than your graphic card buffer, which is usually the case in the default settings ([[__mirv_depth_bpp|GoldSrc:__mirv_depth_bpp]]).
