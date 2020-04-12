@@ -21,12 +21,12 @@ Newly added features, changes and examples from changelogs need to be added:
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.89.0 -> Tools ColorLookupTables instead of AfxRgbaLut, file for death notification colors in panoramaUI is hud.css, for over head: "The over head names are controlled by Panorama UI in styles\hud\hudreticle.css, (see .playerid--team-(c)t related CSS selectors there)"  , also add CSS for playerid__name: 
 ```
 .playerid--team-t .playerid__name {
-	color:#ff0000;
-	wash-color-fast: #ff0000;
+	color:#ff0000 !important;
+	wash-color-fast: #ff0000 !important;
 }
 
 .playerid--team-ct .playerid__name {
-	color:#0000ff;
-	wash-color-fast: #0000ff;
+	color:#0000ff !important;
+	wash-color-fast: #0000ff !important;
 }
 ```
