@@ -21,12 +21,13 @@ Newly added features, changes and examples from changelogs need to be added:
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.89.0 -> Tools ColorLookupTables instead of AfxRgbaLut, file for death notification colors in panoramaUI is hud.css, for over head: "The over head names are controlled by Panorama UI in styles\hud\hudreticle.css, (see .playerid--team-(c)t related CSS selectors there)"  , also add CSS for playerid__name: 
 ```
 .playerid--team-t .playerid__name {
-	color:#ff0000 !important;
-	wash-color-fast: #ff0000 !important;
+	color:#ffffff !important;
+	wash-color-fast: #ffffff !important;
 }
 
 .playerid--team-ct .playerid__name {
-	color:#0000ff !important;
-	wash-color-fast: #0000ff !important;
+	color:#ffffff !important;
+	wash-color-fast: #ffffff !important;
 }
-```
+```  
+You also need to `update Panorama_HUD_playerid_overhead_ct*` / `Panorama_HUD_playerid_overhead_t*` in `C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\resource\csgo_english.txt` or the language that applies.
