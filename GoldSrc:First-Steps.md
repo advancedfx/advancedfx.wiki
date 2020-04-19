@@ -40,7 +40,7 @@ Open your console in CS by pressing the console key (key above TAB) and you'll s
 
 
 Start a demo using command _viewdemo DEMONAME_.
-In the example bellow the demo is named _awp.dem_:
+In the example below the demo is named _awp.dem_:
 
 ![viewdemo command](https://user-images.githubusercontent.com/3610128/63041049-38aad580-bec7-11e9-9132-1614bcda70d1.gif)
 
