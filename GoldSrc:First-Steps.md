@@ -112,7 +112,7 @@ and the depth images **FILENAME_00_depthall_xxxxx.tga**.
 The exported sound file **FILENAME_00_sound.wav** is located in the same folder.
 
 
-''Original tutorial by msthavoc.''
+_Original tutorial by msthavoc._
 
 
 # See also
