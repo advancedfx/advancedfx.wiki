@@ -107,7 +107,7 @@ After you finished capturing you can close the game and browse to the path, wher
 ![recorded files](https://user-images.githubusercontent.com/3610128/63041278-c38bd000-bec7-11e9-82c6-736e4253e962.gif)
 
 You can see the captured images **FILENAME_00_all_xxxxx.tga**
-and the depthimages **FILENAME_00_depthall_xxxxx.tga**.
+and the depth images **FILENAME_00_depthall_xxxxx.tga**.
 
 The exported sound file **FILENAME_00_sound.wav** is located in the same folder.
 
