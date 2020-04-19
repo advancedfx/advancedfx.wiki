@@ -73,7 +73,7 @@ If we want we can also turn on the depthdump using the command <tt>[[mirv_movie_
 
 ![mirv_movie_depthdump command entered](https://user-images.githubusercontent.com/3610128/63041173-7c9dda80-bec7-11e9-9742-794985d6c550.gif)
 
-When enabled this gives us gray scale images that contain information how far things on the capture are away, which can be used for effects like Depth of Field, for example.
+When enabled this gives us gray scale images that contain information on how far away objects are, which can be used for effects like Depth of Field, for example.
 
 
 But now to a really handy feature:
