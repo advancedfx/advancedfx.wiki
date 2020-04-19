@@ -16,12 +16,12 @@ We recommend using Steam's [Offline Mode](https://support.steampowered.com/kb_ar
 
 Now start the **hlae.exe** and select launch from the menu:
 
-![launch](https://user-images.githubusercontent.com/3610128/63041304-d9999080-bec7-11e9-92a4-4081fd5f27c6.gif)
+![launch](https://user-images.githubusercontent.com/3610128/63040997-16b15300-bec7-11e9-8532-42d8f045dd4d.gif)
 
 
 This will bring up the game launch dialog:
 
-![launch dialogue]https://user-images.githubusercontent.com/3610128/63040997-16b15300-bec7-11e9-8532-42d8f045dd4d.gif)
+![launch dialogue](https://user-images.githubusercontent.com/3610128/63041304-d9999080-bec7-11e9-92a4-4081fd5f27c6.gif)
 
 First you should click the &quot;Browse ...&quot; button and browse to your game's hl.exe and select it (HLAE will remember the setting next time).
 In case it's Counter-Strike, you can leave the modification set to cstrike and the rest of the options is okay for now.
