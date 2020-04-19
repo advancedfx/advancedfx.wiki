@@ -31,7 +31,7 @@ This dialog also allows to set various other options, including the game's resol
 
 Hit _Launch_ to launch the game (if everything went right the game will display) and proceed to the next section :)
 
-# You first capture with sound
+# Your first capture with sound
 
 Let's check if HLAE has been successfully hooked into the game:
 Open your console in CS by pressing the console key (key above TAB) and you'll see a notice similar to this one:
@@ -59,7 +59,7 @@ First we want to change the save location and also the name of the image sequenc
 
 To do that we use the command [[mirv_movie_filename|GoldSrc:mirv_movie_filename]], which we can use to set a filename or even a full path.
 
-I our example we want to save in the directory mdttmp on the drive g: and give the files the name FILENAME, thus we enter <tt>mirv_movie_filename &quot;g:\mdttmp\FILENAME&quot;</tt> into console:
+In our example we want to save in the directory mdttmp on the drive g: and give the files the name FILENAME, thus we enter <tt>mirv_movie_filename &quot;g:\mdttmp\FILENAME&quot;</tt> into console:
 
 ![mirv_movie_filname command entered](https://user-images.githubusercontent.com/3610128/63041127-68f27400-bec7-11e9-8788-b45d06f04ef2.gif)
 
@@ -73,7 +73,7 @@ If we want we can also turn on the depthdump using the command <tt>[[mirv_movie_
 
 ![mirv_movie_depthdump command entered](https://user-images.githubusercontent.com/3610128/63041173-7c9dda80-bec7-11e9-9742-794985d6c550.gif)
 
-When enabled this gives us gray scale images that contain information how far things on the capture are away, which can be used for effects like Depth of Field i.e..
+When enabled this gives us gray scale images that contain information how far things on the capture are away, which can be used for effects like Depth of Field, for example.
 
 
 But now to a really handy feature:
@@ -85,7 +85,7 @@ Enable the sound export by typing <tt>[[GoldSrc:mirv_movie_export_sound]] 1</tt>
 ![mirv_movie_export_sound command entered](https://user-images.githubusercontent.com/3610128/63041213-93dcc800-bec7-11e9-8c83-7ad90960988e.gif)
 
 
-Now we can start capturing our Demo Scene.
+Now we can start capturing our demo scene.
 Just hit the play button on the viewdemo panel to play the demo.
 
 To start the capture type the command <tt>[[mirv_recordmovie_start|GoldSrc:mirv_recordmovie_start]]</tt> into console.
