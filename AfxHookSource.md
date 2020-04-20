@@ -23,7 +23,6 @@ Open the CS:GO launcher: <tt>HLAE -&gt; Menu -&gt; File -&gt; Launch CS:GO</tt>
 * Movie making config parent folder: allows to select the parent folder where your <tt>cfg</tt> folder will be created / located. Click the <tt>What's this?</tt> button for more help.
 * Graphic Resolution: allows to set resolution easily (this will just be added as command-line arguments to the game, so the actual results depend on the game).
 * Custom command line options: allows to set custom command line options to be passed to the game
- * also add these: ...: You should leave this option checked in order to avoid risking VAC bans.
 
 Click Launch.
 If launching was successful you should see a console message by advancedfx.org.
