@@ -8,7 +8,7 @@ AfxHookSource is a small hook for the Source engine for movie makers. It only ha
 
 There are two ways to install HLAE: the first method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract it somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install anything, and you can safely delete the folder whenever you no longer intend to use HLAE. A downside is that you will need to manually download and extract ffmpeg if you want to use that feature.
 
-The second method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run an installer and actually install the software. This will fix potential issues related to uncommon characters in the file paths, if you are using a foreign language. This method also installs ffmpeg for you. For updates, you simply run the HLAE_setup.exe (from the latest version) and install it in the same place as your current HLAE version to update it.
+The second method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run an installer and actually install the software. This will fix potential issues related to uncommon characters in the file paths, if you are using a foreign language. This method also installs ffmpeg for you. For updates, you simply run the HLAE_setup.exe (from the latest version) and install it in the same place as your current HLAE version to update it. Settings will be saved.
 
 ## Loading Counter-Strike Global Offensive
 
