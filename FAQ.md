@@ -1,6 +1,6 @@
 # Getting help
 
-In case nothing helps, you can still contact us in the forums on http://advancedfx.org/
+In case nothing helps, you can contact us on Discord or Github: https://www.advancedfx.org/support/
 
 # General problems
 
