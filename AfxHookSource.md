@@ -3,7 +3,7 @@
 **Table of Contents**
 * [About](#about)
 * [Download and Installation](#download-and-installation)
-* Launching CS:GO
+* [Launching CS:GO](#launching-counter-strike-global-offensive)
 * Launching CS:S
 * Launching CSSV34
 * Launching DoD: Source
