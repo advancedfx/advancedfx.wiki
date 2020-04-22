@@ -2,7 +2,7 @@
 
 **Table of Contents**
 * [About](#about)
-* Download and Installation
+* [Download and Installation](#download-and-installation)
 * Launching CS:GO
 * Launching CS:S
 * Launching CSSV34
