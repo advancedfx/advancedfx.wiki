@@ -155,8 +155,9 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 # Features
 
-* [[easy smooth camera paths|Source:mirv_campath]]
-* [[And a few more ...|Source:Commands]]
+* [[Making smooth camera paths|Source:mirv_campath]]
+* [[Moving around freely when a demo is paused|Source:mirv_input]]
+* [[Blocking specific deathnotices and more|Source:mirv_deathmsg]]
 
 # [[Commands|Source:Commands]]
 
