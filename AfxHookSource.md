@@ -6,8 +6,8 @@
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
-* Launching DoD: Source
-* Launching Alien Swarm
+* [Launching DoD: Source](#launching-day-of-defeat-source)
+* [Launching Alien Swarm](#launching-alien-swarm)
 * Launching Insurgency
 * Launching Left 4 Dead 2
 * Launching Garry's Mod
