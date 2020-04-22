@@ -1,7 +1,7 @@
 [<img alt="AfxHookGoldSrc features image" src="https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg" width="400" height="225">](https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg)
 
 **Table of Contents**
-* About
+* [About](#about)
 * Download and Installation
 * Launching CS:GO
 * Launching CS:S
