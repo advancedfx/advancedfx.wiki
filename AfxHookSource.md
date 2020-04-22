@@ -5,7 +5,7 @@
 * [Download and Installation](#download-and-installation)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
-* Launching CSSV34
+* [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
 * Launching DoD: Source
 * Launching Alien Swarm
 * Launching Insurgency
