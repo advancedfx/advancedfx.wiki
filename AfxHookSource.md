@@ -1,5 +1,20 @@
 [<img alt="AfxHookGoldSrc features image" src="https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg" width="400" height="225">](https://user-images.githubusercontent.com/3610128/63039368-6ee65600-bec3-11e9-9fa0-ada88a9643e0.jpg)
 
+**Table of Contents**
+* About
+* Download and Installation
+* Launching CS:GO
+* Launching CS:S
+* Launching DoD: Source
+* Launching CSSV34
+* Launching Alien Swarm
+* Launching Insurgency
+* Launching Left 4 Dead 2
+* Launching Garry's Mod
+* Features
+* Command list
+* Tutorials
+
 # About
 
 AfxHookSource is a small hook for the Source engine for movie makers. It only has very few commands. The supported Source engine games are listed below, however you can try for your game too and tell us the results.
@@ -10,7 +25,7 @@ There are two ways to install HLAE: the first method is to [download](https://gi
 
 The second method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run an installer and actually install the software. This will fix potential issues related to uncommon characters in the file paths, if you are using a foreign language. This method also installs ffmpeg for you. For updates, you simply run the HLAE_setup.exe (from the latest version) and install it in the same place as your current HLAE version to update it. Settings won't be overwritten.
 
-## Loading Counter-Strike Global Offensive
+## Launching Counter-Strike: Global Offensive
 
 This is also available as YouTube tutorial by proutounz:<br />
 [![thumbnail](https://img.youtube.com/vi/NvOxxii8J88/default.jpg)https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)
@@ -29,7 +44,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading Counter-Strike Source
+## Launching Counter-Strike: Source
 
 **For the old CSSV34 version see [Loading CSSV34 (old Counter-Strike Source)](#loading-cssv34-old-counter-strike-source) below.**
 
@@ -46,7 +61,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading Day Of Defeat Source
+## Launching Day of Defeat: Source
 
 Start HLAE.exe.
 
@@ -61,7 +76,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading CSSV34 (old Counter-Strike Source)
+## Launching CSSV34 (old Counter-Strike: Source)
 
 Start HLAE.exe.
 
@@ -76,7 +91,7 @@ Attention: the -afxV34 parameter is case sensitive!
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
-## Loading Alien Swarm
+## Launching Alien Swarm
 
 Start HLAE.exe.
 
@@ -91,7 +106,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading Insurgency (stand-alone game) 32bit version
+## Launching Insurgency (stand-alone game) 32bit version
 
 Start HLAE.exe.
 
@@ -108,7 +123,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 **It is not known if -insecure is enough, SO DO NOT JOIN ANY SERVERS, also might be a good idea to turn off the Battle Eye client or even un-install it first.**
 
-## Loading Left 4 Dead 2
+## Launching Left 4 Dead 2
 
 Start HLAE.exe.
 
@@ -123,7 +138,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading Garry's Mod
+## Launching Garry's Mod
 
 Start HLAE.exe.
 
