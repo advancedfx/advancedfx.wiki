@@ -12,8 +12,8 @@
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Garry's Mod](#launching-garrys-mod)
 * [Features](#features)
-* Command list
-* Tutorials
+* [Command list](#commands)
+* [Tutorials](#tutorials)
 
 # About
 
