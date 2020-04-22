@@ -10,8 +10,8 @@
 * [Launching Alien Swarm](#launching-alien-swarm)
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
-* Launching Garry's Mod
-* Features
+* [Launching Garry's Mod](#launching-garrys-mod)
+* [Features](#features)
 * Command list
 * Tutorials
 
