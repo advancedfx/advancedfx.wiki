@@ -159,6 +159,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 * [[Moving around freely when a demo is paused|Source:mirv_input]]
 * [[Blocking specific deathnotices and more|Source:mirv_deathmsg]]
 * [[Blocking specific sounds|Source:mirv_snd_filter]]
+* And more: see the command list below.
 
 # [[Commands|Source:Commands]]
 
