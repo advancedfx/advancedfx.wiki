@@ -10,7 +10,7 @@ Don't use the game's highlight feature, always use playdemo or demoui.
 
 Load the demo with playdemo or demoui - if it's choppy, load it again with playdemo or demoui right away!
 
-(_For some also letting the round end without fast forwarding and then jumping back to the round fixes it._)
+_(For some also letting the round end without fast forwarding and then jumping back to the round fixes it.)_
 
 ## 3.
 
@@ -30,7 +30,7 @@ For new demos you probably always need to do this:
 mirv_fix playerAnimState 1
 ```
 
-This fixes remaining stutter in model animations, but is only best effort (not perfectly).
+This attempts to fix remaining stutter in model animations.
 
 ## 5.
 
