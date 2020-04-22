@@ -46,7 +46,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Counter-Strike: Source
 
-**For the old CSSV34 version see [Loading CSSV34 (old Counter-Strike Source)](#loading-cssv34-old-counter-strike-source) below.**
+**For the old CSSV34 version see [Loading CSSV34 (old Counter-Strike Source)](#launching-cssv34-old-counter-strike-source) below.**
 
 Start HLAE.exe.
 
