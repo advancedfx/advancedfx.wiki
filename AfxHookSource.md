@@ -8,8 +8,8 @@
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
 * [Launching DoD: Source](#launching-day-of-defeat-source)
 * [Launching Alien Swarm](#launching-alien-swarm)
-* Launching Insurgency
-* Launching Left 4 Dead 2
+* [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
+* [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * Launching Garry's Mod
 * Features
 * Command list
