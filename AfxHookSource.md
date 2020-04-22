@@ -5,8 +5,8 @@
 * Download and Installation
 * Launching CS:GO
 * Launching CS:S
-* Launching DoD: Source
 * Launching CSSV34
+* Launching DoD: Source
 * Launching Alien Swarm
 * Launching Insurgency
 * Launching Left 4 Dead 2
@@ -61,21 +61,6 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Day of Defeat: Source
-
-Start HLAE.exe.
-
-Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Customloader </tt>
-
-* HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
-* CommandLine: <code><nowiki>-steam -insecure +sv_lan 1 -window -console -game dod</nowiki></code>
-
-Click okay.
-If launching was successful you should see a console message by advancedfx.org.
-
-Don't join any VAC protected servers, that might get you VAC banned.
-
 ## Launching CSSV34 (old Counter-Strike: Source)
 
 Start HLAE.exe.
@@ -90,6 +75,21 @@ Attention: the -afxV34 parameter is case sensitive!
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
+
+## Launching Day of Defeat: Source
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Customloader </tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
+* CommandLine: <code><nowiki>-steam -insecure +sv_lan 1 -window -console -game dod</nowiki></code>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Alien Swarm
 
