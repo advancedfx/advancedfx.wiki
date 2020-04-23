@@ -17,7 +17,7 @@
 
 # About
 
-AfxHookSource is a part of HLAE that is targeted at Source (1) engine (mainly CS:GO) movie making. The supported Source engine games are listed on this page, however you can try for your game too and tell us the results.
+One of the hooks of HLAE is AfxHookSource, which is targeted at Source (1) engine (mainly CS:GO) movie making. The supported Source engine games are listed on this page, however you can try for your game too and tell us the results.
 
 # Download and Installation
 
