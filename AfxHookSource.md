@@ -41,7 +41,7 @@ The command reference / list for AfxHookSource.
 
 # [[Tutorials]]
 
-Mainly a list of tutorials for CS:GO.
+Mostly a list of tutorials for CS:GO.
 
 ## Launching Counter-Strike: Global Offensive
 
