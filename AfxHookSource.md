@@ -3,6 +3,9 @@
 **Table of Contents**
 * [About](#about)
 * [Download and Installation](#download-and-installation)
+* [Features](#features)
+* [Command list](#commands)
+* [Tutorials](#tutorials)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
@@ -11,9 +14,6 @@
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Garry's Mod](#launching-garrys-mod)
-* [Features](#features)
-* [Command list](#commands)
-* [Tutorials](#tutorials)
 
 # About
 
@@ -24,6 +24,22 @@ One of the hooks of HLAE is AfxHookSource, which is targeted at Source (1) engin
 There are two ways to install HLAE: the first method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract it somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install anything, and you can safely delete the folder whenever you no longer intend to use HLAE. A downside is that you will need to manually download and extract ffmpeg if you want to use that feature.
 
 The second method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run an installer and actually install the software. This will fix potential issues related to uncommon characters in the file paths, if you are using a foreign language. This method also installs ffmpeg for you. For updates, you simply run the HLAE_setup.exe (from the latest version) and install it in the same place as your current HLAE version to update it. Settings won't be overwritten.
+
+# Features
+
+* [[Making smooth camera paths|Source:mirv_campath]]
+* [[Moving around freely when a demo is paused|Source:mirv_input]]
+* [[Blocking specific deathnotices and more|Source:mirv_deathmsg]]
+* [[Muting specific sounds|Source:mirv_snd_filter]]
+* And more: see the command list below.
+
+# [[Commands|Source:Commands]]
+
+The command reference / list for AfxHookSource.
+
+# [[Tutorials]]
+
+Mainly a list of tutorials for CS:GO.
 
 ## Launching Counter-Strike: Global Offensive
 
@@ -152,17 +168,3 @@ Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
-
-# Features
-
-* [[Making smooth camera paths|Source:mirv_campath]]
-* [[Moving around freely when a demo is paused|Source:mirv_input]]
-* [[Blocking specific deathnotices and more|Source:mirv_deathmsg]]
-* [[Muting specific sounds|Source:mirv_snd_filter]]
-* And more: see the command list below.
-
-# [[Commands|Source:Commands]]
-
-The command reference / list for AfxHookSource.
-
-# [[Tutorials]]
