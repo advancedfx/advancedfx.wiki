@@ -39,7 +39,7 @@ Now put the stream into preview:<br />
 You should be able to see the depth stream preview now. 
 
 Now lets edit the maximum depth value of the stream we added, since the default of 1024 is a bit low:<br />
-<tt>mirv_streams edit mydepth depthValMax 4096.0</tt>
+<tt>mirv_streams edit mydepth depthValMax 4096</tt>
 
 To check if the value has been set properly enter:<br />
 <tt>mirv_streams edit mydepth depthValMax</tt><br />
@@ -66,7 +66,7 @@ Enter this in console to add a matteEntity stream named _mymatte_:<br />
 Preview that stream using:<br />
 <tt>mirv_streams preview mymatte</tt>
 
-The normal stream is if you need to record an additional normal view, it has much less options than other streams.
+The normal stream is if you need to record an additional normal view, however it has fewer options than other streams.
 
 ## 4. Marking streams as do not record or record
 
