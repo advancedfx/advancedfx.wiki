@@ -30,7 +30,9 @@ The second method is to [download](https://github.com/advancedfx/advancedfx/rele
 * [[Making smooth camera paths|Source:mirv_campath]]
 * [[Moving around freely when a demo is paused|Source:mirv_input]]
 * [[Blocking specific deathnotices and more|Source:mirv_deathmsg]]
-* [[Muting specific sounds|Source:mirv_snd_filter]]
+* [[Advanced stream recording system|Source:mirv_streams]]
+* [[Blocking specific sounds|Source:mirv_snd_filter]]
+* [[Various demo fixes|Source:mirv_fix]]
 * And more: see the command list below.
 
 # [[Commands|Source:Commands]]
