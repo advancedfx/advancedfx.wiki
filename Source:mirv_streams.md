@@ -1,4 +1,4 @@
-This command accesses the HLAE / AfxHookSource streams system.
+This command accesses the HLAE / AfxHookSource streams system, which will allow you to set up a stream (or several) to record.
 
 # Supported Games
 
