@@ -1,5 +1,25 @@
 This command accesses the HLAE / AfxHookSource streams system, which will allow you to set up a stream (or several) to record, as well as making both simple and complex changes to individual streams to suit your needs.
 
+### Beginner's section
+* [Supported games](#supported-games)
+* [Current limitations](#current-limitations)
+* [Things you should know](#things-you-should-know)
+* [Example: Adding a normal stream](#1-adding-a-normal-stream)
+* [Example: Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit)
+* [Example: Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it)
+* [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record)
+* [Stop previewing a stream](#5-stop-previewing-a-stream)
+* [A more complete example](#6-a-more-complete-example)
+* [Recording](#recording-example)
+* [Related tutorials](#related-tutorials)
+
+### Advanced section
+* [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr)
+* [Quick viewmodel matte](#quick-viewmodel-matte)
+* [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video)
+* [Sampling system](#sampling-system)
+* [Related tutorials](#related-tutorials)
+
 # Supported Games
 
 Only Counter-Strike: Global Offensive is supported.
@@ -8,34 +28,36 @@ Only Counter-Strike: Global Offensive is supported.
 
 * Special materials with special shaders can be problematic (inaccurate)
 * Due to breakage in HLAE replacement shaders with the February 17th 2016 CS:GO update, the streams are much less accurate than they used to be before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
+* You should only use the default preview slot (meaning only 1 stream in preview), since the multi-stream preview is bugged.
 
 
 # Things you should know
 
-You should only use the default preview slot (meaning only 1 stream in preview), since the multi-stream preview is bugged.
-
-Streams are created with drawViewModel -1 and drawHud 0 as default for backwards compatiblity. You might want to set the drawHud property to -1 (-1 means use the game default for those two). For examples see below.
-
-You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
-
-You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
-
-# Built in command help / navigation
-
-The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or it's sub commands to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
-
+* You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
+* You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
+* The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub commands to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
 If you mistype anything after mirv_streams, then it will print the most specific (sub-)command help it can find.
 
 # Examples
 
-## 1. Adding a depth stream and previewing it and editing it a bit
+## 1. Adding a normal stream
+
+A normal stream is simply a stream that doesn't have many possible settings, you can use it to record the view without special effects.
+
+Enter this in console to add a normal stream named _mynormal_:<br />
+<tt>mirv_streams add normal mynormal</tt>
+
+Preview that stream using:<br />
+<tt>mirv_streams preview mynormal</tt><br />
+Note: you probably won't see any difference because a normal stream basically looks the same as the base game.
+
+## 2. Adding a depth stream, previewing it and editing it a bit
 
 To add a depth stream named _mydepth_ enter this:<br />
 <tt>mirv_streams add depth mydepth</tt>
 
 Now put the stream into preview:<br />
-<tt>mirv_streams preview mydepth</tt>
-
+<tt>mirv_streams preview mydepth</tt><br />
 You should be able to see the depth stream preview now. 
 
 Now lets edit the maximum depth value of the stream we added, since the default of 1024 is a bit low:<br />
@@ -45,19 +67,6 @@ To check if the value has been set properly enter:<br />
 <tt>mirv_streams edit mydepth depthValMax</tt><br />
 It should display the _current value_.
 
-## 2. Adding a normal stream
-
-A normal stream is simply a stream that doesn't have much possible settings, you can use it to record the view without special effects.
-
-Enter this in console to add a normal stream named _mynormal_:<br />
-<tt>mirv_streams add normal mynormal</tt>
-
-Enter this in console to make the stream you just added draw the HUD when the game draws it:<br />
-<tt>mirv_streams edit mynormal drawHud -1</tt>
-
-Preview that stream using:<br />
-<tt>mirv_streams preview mynormal</tt>
-
 ## 3. Adding a matte entity stream and previewing it
 
 Enter this in console to add a matteEntity stream named _mymatte_:<br />
@@ -66,15 +75,15 @@ Enter this in console to add a matteEntity stream named _mymatte_:<br />
 Preview that stream using:<br />
 <tt>mirv_streams preview mymatte</tt>
 
-The normal stream is if you need to record an additional normal view, however it has fewer options than other streams.
-
 ## 4. Marking streams as do not record or record
+
+Streams will be recorded by default.
 
 Enter this in console to mark a stream named _mymatte_ as do not record:<br />
 <tt>mirv_streams edit _mymatte_ record 0</tt><br />
-This will cause the stream to not be recorded when using <tt>mirv_streams record</tt>.
+This will cause the stream to not be recorded when using <tt>mirv_streams record</tt>
 
-If you want to check that the setting has been applied enter:
+If you want to check that the setting has been applied, enter:
 <tt>mirv_streams edit _mymatte_ record</tt><br />
 It should display the _current value_.
 
@@ -170,7 +179,7 @@ Next we tell it to manipulate the stream by making a stream suitable for the dep
 
 If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
 
-## Quick view model matte
+## Quick viewmodel matte
 
 ```
 // Quick black and white viewmodel mask:
