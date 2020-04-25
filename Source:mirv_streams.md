@@ -35,7 +35,7 @@ Only Counter-Strike: Global Offensive is supported.
 
 * You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
 * You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
-* The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub-commands to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
+* The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub-commands to get help for the current (sub-)command. If the help displays a sub-command with <tt>[...]</tt> behind it, then you can enter everything in front to get more help for that sub-command.
 If you mistype anything after mirv_streams, then it will print the most specific (sub-)command help it can find.
 
 # Examples
