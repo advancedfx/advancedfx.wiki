@@ -1,4 +1,4 @@
-This guide will go through the process of making your first recording in CS:GO with HLAE.
+This guide will go through the process of making your first recording in CS:GO with HLAE. If you haven't yet downloaded HLAE, check this page: [[AfxHookSource#download-and-installation]]
 
 **Table of Contents**
 * [Launching CS:GO with HLAE](#hlae-launch-settings-for-csgo)
