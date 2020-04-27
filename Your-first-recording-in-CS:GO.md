@@ -1,12 +1,12 @@
 Table of Contents
-* Work
-* In
-* Progress
-* Wait
-* Some
-* Etc
-* Hmm
-* Last one
+* Launching CS:GO with HLAE
+* How to load a demo
+* Useful commands
+* Setting up a stream
+* Sound recording
+* Starting the recording
+* What to do with the images?
+* Related wiki pages
 
 ## HLAE launch settings for CS:GO
 
