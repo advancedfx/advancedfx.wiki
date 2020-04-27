@@ -19,7 +19,7 @@ Note that -insecure will be forced, in order to prevent joining VAC servers, sin
 
 # Your first recording in CS:GO
 
-If you are having issues with launching the game, check the FAQ for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
+If you are having issues with launching the game, check the [FAQ](https://github.com/advancedfx/advancedfx/wiki/FAQ) for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
 
 ## Loading a demo
 
@@ -103,3 +103,9 @@ Once you have your scene recorded as an image sequence, you essentially have two
 2) Import the image sequence straight into your editing software (not all of them might have that feature)
 
 Note: don't forget the sound (.wav) file in the folder you recorded to as well.
+
+## Related wiki pages
+
+* [Smoother demos](https://github.com/advancedfx/advancedfx/wiki/Source%3ASmoother-Demos)
+* [mirv_streams](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_streams)
+* [AfxHookSource](https://github.com/advancedfx/advancedfx/wiki/AfxHookSource)
