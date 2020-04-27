@@ -1,12 +1,14 @@
-Table of Contents
-* Launching CS:GO with HLAE
-* How to load a demo
-* Useful commands
-* Setting up a stream
-* Sound recording
-* Starting the recording
-* What to do with the images?
-* Related wiki pages
+This guide will go through the process of making your first recording in CS:GO with HLAE.
+
+**Table of Contents**
+* [Launching CS:GO with HLAE](#hlae-launch-settings-for-csgo)
+* [How to load a demo](#loading-a-demo)
+* [Useful commands](#useful-commands)
+* [Setting up a stream](#setting-up-a-stream)
+* [Recording sound](#enabledisable-sound-recording)
+* [Starting the recording](#starting-the-recording)
+* [What to do with the images](#what-to-do-with-the-images)
+* [Related wiki pages](#related-wiki-pages)
 
 ## HLAE launch settings for CS:GO
 
