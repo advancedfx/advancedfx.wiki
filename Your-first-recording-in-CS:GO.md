@@ -1,4 +1,10 @@
-// Table of Contents here!
+Table of Contents
+* Work
+* In
+* Progress
+* Wait
+* Some
+* Etc
 
 ## HLAE launch settings for CS:GO
 
@@ -17,9 +23,7 @@ Note that -insecure will be forced, in order to prevent joining VAC servers, sin
 
 * Click **Launch** when ready.
 
-# Your first recording in CS:GO
-
-If you are having issues with launching the game, check the [FAQ](https://github.com/advancedfx/advancedfx/wiki/FAQ) for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
+If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
 
 ## Loading a demo
 
