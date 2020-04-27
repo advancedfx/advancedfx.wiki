@@ -54,7 +54,7 @@ You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream
 
-A stream is what HLAE will record and dump to your drive in the form of uncompressed images. For advanced users, there is also ffmpeg which lets you record straight to video files instead, but here we will focus on image recording.
+A stream is what HLAE will record and dump to your drive in the form of uncompressed images. For advanced users, there is also [FFMPEG](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_streams#ffmpeg-image-stream-encoding-to-video) which lets you record straight to video files instead, but here we will focus on image recording.
 
 First we should set up a folder where we want the images to be written to:<br>
 `mirv_streams record name "C:\FolderPathExample"`
