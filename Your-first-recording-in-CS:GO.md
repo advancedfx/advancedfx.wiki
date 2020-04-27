@@ -69,7 +69,7 @@ A normal stream will generally look exactly the same as the original game. If yo
 `mirv_streams preview name`<br>
 `mirv_streams previewEnd` // to stop previewing
 
-HLAE supports recording several streams at once, if you want to add more than one stream.
+**Tip**: HLAE supports recording several streams at once, if you want to add more than one stream.
 
 ## Enable/disable sound recording
 
