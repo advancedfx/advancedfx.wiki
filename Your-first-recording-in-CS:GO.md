@@ -1,0 +1,105 @@
+// Table of Contents here!
+
+## HLAE launch settings for CS:GO
+
+* Start HLAE.exe
+* File -> Launch CS:GO
+* Browse the file path to the csgo.exe
+`...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
+* **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
+If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom movie making config(s) in the cfg folder (the same place as the config.cfg).<br>
+<br>**Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command or graphics changes, those will carry over to your gaming settings, and vice versa.
+
+* **(Optional)** Setting a custom resolution
+* **(Optional)** Custom command line options<br>
+Note that -insecure will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
+* **(Optional, but recommended)** _Remember my changes_
+
+* Click **Launch** when ready.
+
+# Your first recording in CS:GO
+
+If you are having issues with launching the game, check the FAQ for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
+
+## Loading a demo
+
+Enter `demoui` in the console to bring up the demo player. Click `Load...` and browse your demo.
+
+Alternatively you can load a demo straight away by typing: `playdemo <demo name>` <br>Note that the demo files generally need to be stored in the `...\Counter-Strike Global Offensive\csgo` folder.
+
+Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift+F2` and this is where you can control things like demo speed, rewinding, fast forwarding, pausing etc. Advanced users would probably have binds for those, but that won't be covered here.
+
+## Useful commands
+
+`sv_cheats 1` // gives us access to more commands basically<br>
+`mirv_cvar_unhide_all` // unlocks even more "hidden" CS:GO commands<br>
+`host_timescale 0` // this will disable the in-game sound and may help with reducing demo stutter<br>
+`mirv_snd_timescale 1` // recommended as replacement for host_timescale<br>
+`cl_clock_correction 0` // might remove or reduce potential demo stutter<br>
+`mirv_fix playerAnimState 1` // attempts to remove potential stutter in player models<br>
+`mirv_fix oldDuckFix 1` // if you are watching a very old demo, this command should fix a crouch bug<br>
+`cl_draw_only_deathnotices 1` // gets rid of the HUD and will only show the crosshair and deathnotices
+
+**Tip**: You might want to put those commands in your custom movie making config and you would need to execute that config after loading a demo: `exec name`
+
+You could also place the rest of the commands this guide covers, seen below.
+
+## Setting up a stream
+
+A stream is what HLAE will record and dump to your drive in the form of uncompressed images. For advanced users, there is also ffmpeg which lets you record straight to video files instead, but here we will focus on image recording.
+
+First we should set up a folder where we want the images to be written to:<br>
+`mirv_streams record name "C:\FolderPathExample"`
+
+**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 and 120 fps, you are looking at ~712MB of data to be written each second! This amount of data would increase if you use a higher resolution, frame rate, or the amount of streams you add. HLAE has a file size calculator you could use to see what the total data would be: `Tools -> Calculators -> File size`. Keep in mind that it only calculates one stream. A second stream would double the value, and so on.
+
+**How to add a normal stream**:<br>
+`mirv_streams add normal name`
+
+A normal stream will generally look exactly the same as the original game. If you type `mirv_streams add` you will get a list of all stream "presets"; streams that offer pre-determined settings for specific effects, such as depth, matte (greenscreen) and more. After you have added a stream, you can preview it by typing:
+
+`mirv_streams preview name`<br>
+`mirv_streams previewEnd` // to stop previewing
+
+HLAE supports recording several streams at once, if you want to add more than one stream.
+
+## Enable/disable sound recording
+
+Sound will be recorded by default, as long as `mirv_snd_timescale` is set to **1**!
+
+If you want to disable sound recording, there are two ways:
+1) `mirv_streams record startMovieWav 0`
+2) `mirv_snd_timescale 0` (which will also mute everything in the demo)
+
+Note: if `host_timescale` is set to **1** (which we don't want anyway), that will also record sound, unless you set `startMovieWav` to **0**.
+
+## Starting the recording
+
+One last command before we are ready to record is to set the frame rate:
+
+`host_framerate 120` // a higher frame rate will take more time and drive space<br>
+It's generally recommended to use a value that is divisible by the final frame rate of your project, which is usually 30 or 60 fps.
+
+Once you are ready to record, use this command to start recording:<br>
+`mirv_streams record start`
+
+When it has begun recording, the game will usually slow down as your drive will need to write a lot of data.
+Once your scene has been recorded, it's time to stop recording:<br>
+`mirv_streams record end`
+
+It's highly recommended that you bind these commands, for example:<br>
+`bind F1 "mirv_streams record start"`<br>
+`bind F2 "mirv_streams record end"`
+
+Alternatively you could also add _host_framerate_ to those binds, like this:<br>
+`bind F1 "host_framerate 120; mirv_streams record start"`<br>
+`bind F2 "host_framerate 0; mirv_streams record end"`
+
+## What to do with the images?
+
+Once you have your scene recorded as an image sequence, you essentially have two options:
+
+1) Using a software (i.e. VirtualDub) to convert the images into video, which you then can import into your editing software
+2) Import the image sequence straight into your editing software (not all of them might have that feature)
+
+Note: don't forget the sound (.wav) file in the folder you recorded to as well.
