@@ -1,4 +1,4 @@
-This guide will go through the process of making your first basic recording in CS:GO with HLAE. If you haven't yet downloaded HLAE, check this page: [[AfxHookSource#download-and-installation]]
+This guide will go through the process of making your first basic recording in CS:GO with HLAE. If you haven't yet downloaded HLAE, [visit this page for instructions](https://github.com/advancedfx/advancedfx/wiki/AfxHookSource#download-and-installation).
 
 **Table of Contents**
 * [Launching CS:GO with HLAE](#hlae-launch-settings-for-csgo)
@@ -18,7 +18,7 @@ This guide will go through the process of making your first basic recording in C
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
 * **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
 If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom movie making config(s) in the cfg folder (the same place as the config.cfg).<br>
-<br>**Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command or graphics changes, those will carry over to your gaming settings, and vice versa.
+**Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command or graphics changes, those will carry over to your gaming settings, and vice versa.
 
 * **(Optional)** Setting a custom resolution
 * **(Optional)** Custom command line options<br>
