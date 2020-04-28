@@ -22,7 +22,7 @@ If the folder doesn't exist, HLAE will create it for you when you launch the gam
 
 * **(Optional)** Setting a custom resolution
 * **(Optional)** Custom command line options<br>
-Note that -insecure will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
+Note that _-insecure_ will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
 * **(Optional, but recommended)** _Remember my changes_
 
 * Click **Launch** when ready.
