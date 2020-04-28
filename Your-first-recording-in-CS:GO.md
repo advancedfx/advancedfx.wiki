@@ -85,7 +85,7 @@ Note: if `host_timescale` is set to **1** (which we don't want anyway), that wil
 
 One last command before we are ready to record is to set the frame rate:
 
-`host_framerate 120` // a higher frame rate will take more time and take up more storage<br>
+`host_framerate 120` // a higher frame rate will take more time and storage space<br>
 It's generally recommended to use a value that is divisible by the final frame rate of your project, which is usually 30 or 60 fps.
 
 Once you are ready to record, use this command to start recording:<br>
