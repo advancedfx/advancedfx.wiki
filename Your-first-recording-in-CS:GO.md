@@ -48,7 +48,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 `mirv_fix oldDuckFix 1` // if you are watching a very old demo, this command should fix a crouch bug<br>
 `cl_draw_only_deathnotices 1` // gets rid of the HUD and will only show the crosshair and deathnotices
 
-**Tip**: You might want to put those commands in your custom movie making config (see [#4](#hlae-launch-settings-for-csgo)) and you would need to execute that config after loading a demo for the first time after starting the game: `exec name`
+**Tip**: You might want to put those commands in your custom movie making config (see [#4](#hlae-launch-settings-for-csgo)) and you would need to execute that config after loading a demo for the first time after starting the game: `exec name.cfg`
 
 You could also place the rest of the commands this guide covers, seen below.
 
