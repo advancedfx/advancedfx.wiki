@@ -12,20 +12,20 @@ This guide will go through the process of making your first basic recording in C
 
 ## HLAE launch settings for CS:GO
 
-* Start HLAE.exe
-* File -> Launch CS:GO
-* Browse the file path to the csgo.exe
+1. Start HLAE.exe
+2. File -> Launch CS:GO
+3. Browse the file path to the csgo.exe
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
-* **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
+4. **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
 If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom movie making config(s) in the cfg folder (the same place as the config.cfg).<br>
 **Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command or graphics changes, those may carry over to your gaming settings, and vice versa.
 
-* **(Optional)** Setting a custom resolution
-* **(Optional)** Custom command line options<br>
+5. **(Optional)** Setting a custom resolution
+6. **(Optional)** Custom command line options<br>
 Note that _-insecure_ will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
-* **(Optional, but recommended)** _Remember my changes_
+7. **(Optional, but recommended)** _Remember my changes_
 
-* Click **Launch** when ready.
+8. Click **Launch** when ready.
 
 If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some neccessary commands and eventually record our demo footage.
 
@@ -48,7 +48,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 `mirv_fix oldDuckFix 1` // if you are watching a very old demo, this command should fix a crouch bug<br>
 `cl_draw_only_deathnotices 1` // gets rid of the HUD and will only show the crosshair and deathnotices
 
-**Tip**: You might want to put those commands in your custom movie making config and you would need to execute that config after loading a demo for the first time after starting the game: `exec name`
+**Tip**: You might want to put those commands in your custom movie making config (see [#4](#hlae-launch-settings-for-csgo)) and you would need to execute that config after loading a demo for the first time after starting the game: `exec name`
 
 You could also place the rest of the commands this guide covers, seen below.
 
