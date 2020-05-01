@@ -78,8 +78,6 @@ If you want to disable sound recording, there are two ways:
 1) `mirv_streams record startMovieWav 0`
 2) `mirv_snd_timescale 0` (which will also mute everything in the demo)
 
-Note: if `host_timescale` is set to **1** (which we don't want anyway), that will also record sound, unless you set `startMovieWav` to **0**.
-
 ## Starting the recording
 
 One last command before we are ready to record is to set the frame rate:
