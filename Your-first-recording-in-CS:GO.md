@@ -111,6 +111,6 @@ Note: don't forget the sound (.wav) file in the folder you recorded to as well.
 
 ## Related wiki pages
 
-* [Smoother demos](https://github.com/advancedfx/advancedfx/wiki/Source%3ASmoother-Demos)
-* [mirv_streams](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_streams)
+* [[Smoother demos|Source:Smoother-Demos]]
+* [[mirv_streams|Source:mirv_streams]]
 * [[AfxHookSource]]
