@@ -75,7 +75,8 @@ A normal stream will generally look exactly the same as the original game. If yo
 Sound will be recorded by default, as long as `mirv_snd_timescale` is set to **1**!
 
 If you want to disable sound recording, there are two ways:
-1) `mirv_streams record startMovieWav 0`
+1) `mirv_streams record startMovieWav 0`<br>
+or<br>
 2) `mirv_snd_timescale 0` (which will also mute everything in the demo)
 
 ## Starting the recording
