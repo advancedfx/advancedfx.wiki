@@ -41,7 +41,7 @@ The command reference / list for AfxHookSource.
 
 # [[Tutorials]]
 
-Mostly a list of tutorials for CS:GO.
+Recommended guide if you are new to HLAE: [[Your first recording in CS:GO]]
 
 ## Launching Counter-Strike: Global Offensive
 
