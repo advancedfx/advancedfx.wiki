@@ -42,7 +42,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 `sv_cheats 1` // gives us access to more commands basically<br>
 `mirv_cvar_unhide_all` // unlocks even more "hidden" CS:GO commands<br>
 `host_timescale 0` // this will disable the in-game sound and may help with reducing demo stutter<br>
-`mirv_snd_timescale 1` // enables the in-game sound<br>
+`mirv_snd_timescale 1` // enables the in-game sound again, in normal speed<br>
 `cl_clock_correction 0` // might remove or reduce potential demo stutter<br>
 `mirv_fix playerAnimState 1` // attempts to remove potential stutter in player models<br>
 `cl_draw_only_deathnotices 1` // gets rid of the HUD and will only show the crosshair and deathnotices
