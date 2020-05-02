@@ -149,3 +149,9 @@ r_disable_distance_fade_on_big_props_thresh 0
 ## Blood removal config
 
 - https://twitter.com/MolenTV/status/1134400694335791105
+
+## Remove black smoke from molotovs:
+```
+mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_gray action=noDraw
+mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw
+```
