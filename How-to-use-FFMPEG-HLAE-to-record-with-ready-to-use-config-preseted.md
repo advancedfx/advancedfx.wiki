@@ -10,7 +10,7 @@ Download [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v
 
 Step 1: Install ffmpeg to `hlae/ffmpeg/`. (With installer, it is automatically done)
 
-Step 2: Download ffmpeg.cfg to you cfg folder.
+Step 2: Download ffmpeg.cfg to your cfg folder.
 
 Step 3: Open and check ffmpeg.cfg. Change default setting appears in Line 30 if you want to.
 
