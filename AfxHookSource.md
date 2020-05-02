@@ -39,10 +39,11 @@ The second method is to [download](https://github.com/advancedfx/advancedfx/rele
 
 The command reference / list for AfxHookSource.
 
-# [[Tutorials]]
+# Tutorials
 
-Recommended guide if you are new to HLAE:<br>
+* Recommended guide if you are new to HLAE:<br>
 [[Your first recording in CS:GO]]
+* You can find more tutorials on the [[Tutorials page|Tutorials]]
 
 ## Launching Counter-Strike: Global Offensive
 
