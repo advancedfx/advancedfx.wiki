@@ -20,9 +20,9 @@ Make sure you extracted _all_ files and folders from the latest HLAE download.
 This is usually caused by Anti Cheat or sometimes Anti Virus software.
 
 The following programs are known to cause problems with HLAE:
-- ChallangeMe.gg Anit Cheat client, see this link.
-- Faceit Anti Cheat
-- Comodo Cloud Anti-Virus
+- ChallangeMe.gg anti-cheat client, see this link.
+- Faceit anti-cheat
+- Comodo Cloud anti-virus
 
 Please try to add an exception for HLAE / temporary disable or uninstall the Anti Cheat.
 
