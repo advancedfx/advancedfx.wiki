@@ -1,6 +1,6 @@
 ## [[Your first recording in CS:GO]]
 
-Basic guide aimed at beginners.
+Basic (text) guide aimed at beginners.
 
 ## [How to use FFMPEG+HLAE to record with ready-to-use config preseted](https://github.com/advancedfx/advancedfx/wiki/How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted)
 
