@@ -10,12 +10,12 @@ If you are new to AfxHookSource we recommend starting here: [[AfxHookSource]]
 
 ## Image injection failed / Launch failed
 
-This is usually caused by Anti Cheat or sometimes Anti Virus software.
+This is usually caused by anti-cheats or sometimes anti-virus software.
 
 The following programs are known to cause problems with HLAE:
-- ChallengeMe.gg Anti Cheat client, see this link.
-- Faceit Anti Cheat
-- Comodo Cloud Anti-Virus
+- ChallengeMe.gg anti-cheat client, see this link.
+- Faceit anti-cheat
+- Comodo Cloud anti-virus
 
 Please try to add an exception for HLAE / temporarily disable or uninstall the Anti Cheat.
 
