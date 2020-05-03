@@ -58,7 +58,7 @@ To add a depth stream named _mydepth_ enter this:<br />
 
 Now put the stream into preview:<br />
 <tt>mirv_streams preview mydepth</tt><br />
-You should be able to see the depth stream preview now. 
+You should be able to see the depth stream now. 
 
 Now lets edit the maximum depth value of the stream we added, since the default of 1024 is a bit low:<br />
 <tt>mirv_streams edit mydepth depthValMax 4096</tt>
