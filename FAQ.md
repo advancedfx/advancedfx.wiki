@@ -47,11 +47,6 @@ Just make sure to run HLAE and Steam with the same user account and access right
 
 ## Fixing broken .NET installations
 
-### Windows XP
-
-1.  Use Aaron Stebner's  [.NET cleanup tool](http://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx) to remove the installation.
-2. Install it again by obtaining a installer from http://www.microsoft.com/net/
-
 ### Windows 7 / Vista
 
 1. Use Aaron Stebner's  [.NET cleanup tool](http://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx) to remove the installation.
