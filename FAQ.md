@@ -24,7 +24,7 @@ The following programs are known to cause problems with HLAE:
 - Faceit anti-cheat
 - Comodo Cloud anti-virus
 
-Please try to add an exception for HLAE / temporary disable or uninstall the Anti Cheat.
+Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
 
 # Game (engine) specific problems
 
