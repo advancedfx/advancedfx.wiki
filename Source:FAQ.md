@@ -13,7 +13,7 @@ If you are new to AfxHookSource we recommend starting here: [[AfxHookSource]]
 This is usually caused by anti-cheats or sometimes anti-virus software.
 
 The following programs are known to cause problems with HLAE:
-- ChallengeMe.gg anti-cheat client, see this link.
+- ChallengeMe.gg anti-cheat client
 - Faceit anti-cheat
 - Comodo Cloud anti-virus
 
