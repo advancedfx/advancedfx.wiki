@@ -17,10 +17,10 @@ Make sure you extracted _all_ files and folders from the latest HLAE download.
 
 ## Image injection failed / Launch failed
 
-This is usually caused by Anti Cheat or sometimes Anti Virus software.
+This is usually caused by anti-cheats or sometimes anti-virus software.
 
 The following programs are known to cause problems with HLAE:
-- ChallangeMe.gg anti-cheat client, see this link.
+- ChallengeMe.gg anti-cheat client, see this link.
 - Faceit anti-cheat
 - Comodo Cloud anti-virus
 
