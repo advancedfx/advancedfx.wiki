@@ -22,7 +22,7 @@ This is usually caused by anti-cheats or sometimes anti-virus software.
 The following programs are known to cause problems with HLAE:
 - ChallengeMe.gg anti-cheat client
 - Faceit anti-cheat
-- Comodo Cloud anti-virus
+- Sometimes anti-virus software
 
 Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
 
