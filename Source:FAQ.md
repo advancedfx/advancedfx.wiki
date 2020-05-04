@@ -15,8 +15,7 @@ This is usually caused by anti-cheats or sometimes anti-virus software.
 The following programs are known to cause problems with HLAE:
 - ChallengeMe.gg anti-cheat client
 - Faceit Client (anti-cheat)
-- ESEA Client (anit-cheat)
-- Sometimes anti-virus software
+- ESEA Client (anti-cheat)
 
 Please try to add an exception for HLAE / temporarily disable or uninstall the Anti Cheat.
 
