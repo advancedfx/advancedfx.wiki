@@ -53,12 +53,12 @@ You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream
 
-A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] which allows you to encode ddire to video files instead, but here we will focus on image recording.
+A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] which allows you to encode directly to video files instead, but here we will focus on image recording.
 
 First we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:<br>
 `mirv_streams record name "C:\FolderPathExample"`
 
-**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 fps, you are looking at ~712MB of data to be written each second! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see what the total data would be: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second streams would double the size, and so on for any more streams you add. Additionally the calculator isn't applicable to users using FFMPEG to encode to video.
+**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 fps, you are looking at ~712MB of data to be written each second! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see what the total data would be: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second stream would double the size, and so on for any more streams you add. Additionally the calculator isn't applicable to users using FFMPEG to encode to video.
 
 **How to add a normal stream**:<br>
 `mirv_streams add normal <name>` <br>
