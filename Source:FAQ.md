@@ -17,7 +17,7 @@ The following programs are known to cause problems with HLAE:
 - Faceit Client (anti-cheat)
 - ESEA Client (anti-cheat)
 
-Please try to add an exception for HLAE / temporarily disable or uninstall the Anti Cheat.
+Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
 # Common in-game issues
 
