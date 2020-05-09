@@ -17,13 +17,15 @@
 
 # About
 
-One of the hooks of HLAE is AfxHookSource, which is targeted at Source (1) engine (mainly CS:GO) movie making. The supported Source engine games are listed on this page, however you can try for your game too and tell us the results.
+One of the hooks for HLAE is AfxHookSource, which is targeted at Source (1) engine (mainly CS:GO) movie making. The supported Source engine games are listed on this page, however you can try any Source engine game not listed too and tell us the results.
 
 # Download and Installation
 
-There are two ways to install HLAE: the first method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract it somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install anything, and you can safely delete the folder whenever you no longer intend to use HLAE. A downside is that you will need to manually download and extract ffmpeg if you want to use that feature.
+## Via Installer (recommended)
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method also installs FFMPEG for you. To update an existing HLAE installation, simply run the latest HLAE_setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
 
-The second method is to [download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run an installer and actually install the software. This will fix potential issues related to uncommon characters in the file paths, if you are using a foreign language. This method also installs ffmpeg for you. For updates, you simply run the HLAE_setup.exe (from the latest version) and install it in the same place as your current HLAE version to update it. Settings won't be overwritten.
+## Portable Installation
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract FFMPEG if they want to use that feature.
 
 # Features
 
@@ -47,8 +49,8 @@ The command reference / list for AfxHookSource.
 
 ## Launching Counter-Strike: Global Offensive
 
-This is also available as YouTube tutorial by proutounz:<br />
-[![thumbnail](https://img.youtube.com/vi/NvOxxii8J88/default.jpg)https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)
+This is also available as a YouTube tutorial by proutounz: [https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)<br />
+[![thumbnail](https://img.youtube.com/vi/NvOxxii8J88/mqdefault.jpg)](https://youtu.be/NvOxxii8J88)
 
 Start HLAE.exe.
 
@@ -141,7 +143,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-**It is not known if -insecure is enough, SO DO NOT JOIN ANY SERVERS, also might be a good idea to turn off the Battle Eye client or even un-install it first.**
+**It is not known if -insecure is enough, SO DO NOT JOIN ANY SERVERS, also might be a good idea to turn off the Battle Eye client or even uninstall it first.**
 
 ## Launching Left 4 Dead 2
 
