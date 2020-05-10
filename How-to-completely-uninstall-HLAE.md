@@ -42,9 +42,9 @@ More info about the variable can be found here: http://blog.counter-strike.net/i
 
 ---- ---- ---- ----
 
-PS: I don't think you will, but in case you decide to use HLAE again somewhen:
-Use the Movie Making Config Parent folder checkbox and related Browse folder button in the File -> Launch CS:GO dialogue and don't use Custom Loader instead.
+P.S: In case you decide to use HLAE again:
+Use the Movie Making Config Parent folder checkbox and related Browse folder button in the File -> Launch CS:GO dialogue and don't use the Custom Loader.
 This way you can set a folder where the game will store and read the configuration folder (cfg) from / to when using HLAE. Also you can put your movie making config files there.
 That way you won't mess up your config when viewing a demo with HLAE [some demos permanently change config settings, I filed a bug report with Valve software for that](https://github.com/ValveSoftware/csgo-osx-linux/issues/401), it's the same with TF2, but seems they won't fix it) and also won't mess up your config with the movie making config.
 For more info see:
-https://github.com/advancedfx/advancedfx/wiki/AfxHookSource#loading-counter-strike-global-offensive
+https://github.com/advancedfx/advancedfx/wiki/AfxHookSource#launching-counter-strike-global-offensive
