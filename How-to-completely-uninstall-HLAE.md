@@ -1,6 +1,12 @@
-## Uninstalling HLAE
+# Uninstalling HLAE
 
-**HLAE is uninstalled by deleting it's files** (if you extracted it into an empty folder you can delete that folder).
+## Setup version
+
+Uninstall it as you would a regular program, through the control panel of your OS.
+
+## Zip version
+
+Delete the contents of the files that were extracted (if you extracted it into an empty folder you can delete that folder).
 
 ## Uninstalling your movie making config
 
