@@ -14,6 +14,7 @@
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Garry's Mod](#launching-garrys-mod)
+* [Uninstalling HLAE](#Uninstalling-HLAE)
 
 # About
 
@@ -174,3 +175,5 @@ Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
+
+# [[Uninstalling HLAE|How-to-completely-uninstall-HLAE]]
