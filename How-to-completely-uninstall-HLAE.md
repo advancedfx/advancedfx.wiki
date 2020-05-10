@@ -6,7 +6,7 @@ Uninstall it as you would a regular program, through the control panel of your O
 
 ## Zip version
 
-Delete the contents of the files that were extracted (if you extracted it into an empty folder you can delete that folder).
+Delete the files that were extracted (if you extracted them into an empty folder you can delete that folder).
 
 ## Uninstalling your movie making config
 
