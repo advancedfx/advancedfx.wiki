@@ -64,6 +64,14 @@ Prints all points in the path (if point has been already passed, id, time, posit
 
 Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt> (See [[Printing points in the path|Source:mirv_campath#Printing points in the path]] below).
 
+# Saving a path
+
+<tt>mirv_campath save _&lt;filename&gt;_</tt>
+
+Saves a campath to file _&lt;filename&gt;_ in XML format.
+
+If no file path is specified, the file we be saved to where the game .exe file is located.
+
 # Loading a path
 
 <tt>mirv_campath load _&lt;filename&gt;_</tt>
@@ -75,14 +83,6 @@ If no file path is specified, the file we be loaded from where the game .exe fil
 Currently the path needs to be enabled again after loading it:
 
 <tt>mirv_campath enabled 1</tt>
-
-# Saving a path
-
-<tt>mirv_campath save _&lt;filename&gt;_</tt>
-
-Saves a campath to file _&lt;filename&gt;_ in XML format.
-
-If no file path is specified, the file we be saved to where the game .exe file is located.
 
 # Path editing tools
 
