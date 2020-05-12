@@ -43,7 +43,7 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 * Counter-Strike: Global Offensice
 * Modifications similar to the Source SDK 2013, i.e. Counter-Strike: Source
 
-## System requirements
+## System requirements for drawing the path
 
 * PixelShader version 2.0 must be supported
 * VertexShader version 2.0 must be supported
