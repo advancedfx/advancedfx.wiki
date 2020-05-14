@@ -2,11 +2,12 @@
 
 ## Table of content
 
-* [Supported Games](#Source:mirv_agr)
-* [What does it do?](#Source:mirv_agr)
-* [Commands](#Source:mirv_agr)
-* [Import](#Source:mirv_agr)
-* [Example (CSGO)](#Source:mirv_agr)
+* [Supported Games](#Supported-Games])
+* [What does it do?](#what-does-it-do)
+* [Things you should know](#things-you-should-know)
+* [Commands](#Commands)
+* [Import](#Import)
+* [Example (CSGO)](#example-csgo)
   * Choose your commands
   * Recording
   * Decompiling Models
@@ -14,8 +15,8 @@
   * Export
   * Import and Export w/ Darkhandrob's CSGO-AGR-Import-Export-FBX script 
   * Importing maps in Blender
-* [Related tutorials](#Source:mirv_agr)
-* [See also](#Source:mirv_agr)
+* [Related tutorials](#related-tutorials)
+* [See also](#see-also)
 
 # Supported Games
 
