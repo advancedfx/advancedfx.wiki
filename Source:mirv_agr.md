@@ -145,7 +145,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
   * `Scale invisible to zero` (*recordInvisible 1* will be hidden if it's not supposed to be, e.g. Running Players after death)
   * `Skip Physic Meshes` (Skips collision boxes, so you don't have to remove them manually and leads to faster import time)
   * `Bones (skeleton) only` (This will decrease the time to import. I recommend to you use it, if you plan to export your AGR to another program like UE4, Maya or C4D)
-  * `Model instancing` (Instances Models instead of reimporting the same models again)
+  * `Model instancing` (Instances Models instead of reimporting the same models again. Recommended to disable for beginners if you want to work  with it out side of blender. If you like to use it use and export it's recommended to use (#4.1.1 Export to e.g. Unreal Engine 4))
   * `Keyframe interpolation` (Changes the interpolation, which can result into a significantly import time decrease, but also possible animation errors. Needs more testing)
 * 6: Double click the AGR file or hit `Import` to import the AGR file.
 * 7: Enjoy your AGR.
@@ -155,7 +155,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 
 ![](https://user-images.githubusercontent.com/30211694/71773950-8bfced80-2f66-11ea-9ab2-717e866e9df5.png)
 
-### 5.1 Export to e.g. Unreal Engine 4
+### 4.1.1 Export to e.g. Unreal Engine 4
 *1: Select the armature of one character, weapon or grenade,
 *2: Export with <tt>Selected Objects</tt>,
 
