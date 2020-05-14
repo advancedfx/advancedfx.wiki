@@ -2,19 +2,19 @@
 
 ## Table of content
 
-* [Supported Games](#Supported-Games])
+* [Supported Games](#Supported-Games)
 * [What does it do?](#what-does-it-do)
 * [Things you should know](#things-you-should-know)
 * [Commands](#Commands)
 * [Import](#Import)
 * [Example (CSGO)](#example-csgo)
-  * Choose your commands
-  * Recording
-  * Decompiling Models
-  * Setting up Blender and importing AGR
-  * Export
-  * Import and Export w/ Darkhandrob's CSGO-AGR-Import-Export-FBX script 
-  * Importing maps in Blender
+  * [Choose your commands](#1-choose-your-commands)
+  * [Recording](#2-recording)
+  * [Decompiling Models](#3-decompiling-models)
+  * [Setting up Blender and importing AGR](#4-setting-up-blender-and-importing-agr)
+  * [Export](#41-export)
+  * [Import and Export w/ Darkhandrob's CSGO-AGR-Import-Export-FBX script](#51-export-to-eg-unreal-engine-4)
+  * [Importing maps in Blender](#5-importing-maps-in-blender)
 * [Related tutorials](#related-tutorials)
 * [See also](#see-also)
 
