@@ -1,6 +1,6 @@
 # Mirv_AGR
 
-## Table of content
+## Table of contents
 
 * [Supported Games](#Supported-Games)
 * [What does it do?](#what-does-it-do)
