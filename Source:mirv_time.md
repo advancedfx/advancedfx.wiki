@@ -1,4 +1,5 @@
 Allows stopping the time without affecting campaths or other HLAE features that rely on demo time.
+**Not recommended for beginners**.
 
 ## Commands
 
