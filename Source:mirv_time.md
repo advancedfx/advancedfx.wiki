@@ -1,5 +1,7 @@
 Allows stopping the time without affecting campaths or other HLAE features that rely on demo time.
 
+## Commands
+
 `mirv_time mode` currently supports `curTime` (default behaviour, pauses when demo is paused) and `resumePaused` (resumes when paused).
 
 `mirv_time pausedTime` Print / set currently used paused time (added to curTime).
