@@ -8,7 +8,7 @@ Allows stopping the time without affecting campaths or other HLAE features that 
 
 **Be aware that time travel may have side effects**: examples are stateful features like mirv_aim and some mirv_calcs.
 
-**Tip**: You can use `mirv_cmd add` to schedule the pausing un-pausing (and mirv_cmd save / load to save / load it to / from an XML file), one should also combine it with setting `mirv_time pausedTime` e.g. to 0.
+**Tip**: You can use `mirv_cmd add` to schedule the pausing / un-pausing (and mirv_cmd save / load to save / load it to / from an XML file), one should also combine it with setting `mirv_time pausedTime` e.g. to 0.
 
 # See also
 
