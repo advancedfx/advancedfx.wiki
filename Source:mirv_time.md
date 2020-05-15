@@ -1,7 +1,8 @@
 Added paused time features / mirv_time, which most HLAE features (e.g. campaths) try to support as good as possible):
-mirv_time mode: currently supports curTime (old behavior, pauses when demo is paused) and resumePaused (resumes when paused).
 
-mirv_time pausedTime: Print / set currently used paused time (added to curTime).
+`mirv_time mode` currently supports `curTime` (old behaviour, pauses when demo is paused) and `resumePaused` (resumes when paused).
+
+`mirv_time pausedTime` Print / set currently used paused time (added to curTime).
 
 Be aware that time travel has side effects: examples are stateful features like mirv_aim and some mirv_calcs.
 
