@@ -75,9 +75,9 @@ The idea is to look at the distance from the camera to the entity origin, which 
 
 You will notice that there are more players in the game than we saw with the other method. This is because we are using a GOTV demo. With the info form <tt>voice_show_mute</tt> above , we can conclude what is what:
 
-* #1 is probalby the entity for the GOTV viewer (you), the reason it's so far away is because the net origin is not updated (only the view origin is), the view origin is actually pretty close to your camera.
+* #1 is probably the entity for the GOTV viewer (you), the reason it's so far away is because the net origin is not updated (only the view origin is), the view origin is actually pretty close to your camera.
 * #2 is the GOTV observer / camera man / autodirector
-* #3 is an real observer
+* #3 is a real observer
 
 Again write down the number of the entity you found this way, it's the index (left-most number).
 
@@ -121,7 +121,7 @@ If you want the camera re-aiming to be smoother, just disable snapTo:
 
 Don't forget to end mirv_input camera mode ;)
 
-**Note:** You can change / control the aiming system based on current (game) time through it's commands using [[mirv_cmd|Source:mirv_cmd]] / [Valve's demoui PlayCommands](https://developer.valvesoftware.com/wiki/Demo_Recording_Tools#Demo_editor).
+**Note:** You can change / control the aiming system based on current (game) time through its commands using [[mirv_cmd|Source:mirv_cmd]] / [Valve's demoui PlayCommands](https://developer.valvesoftware.com/wiki/Demo_Recording_Tools#Demo_editor).
 
 # See also
 
