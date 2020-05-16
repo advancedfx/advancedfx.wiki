@@ -47,10 +47,10 @@ For POV demos we recommend to execute the following commands:<br />
 
 Access to input mode configuration.
 
-* **<tt>mirv_input cfg msens</tt>** : Get current mouse sensitivity.
-* **<tt>mirv_input cfg msens _&lt;dValue&gt;_</tt>** : Set mouse sensitivity to floating point value _&lt;dValue&gt;_.
-* **<tt>mirv_input cfg ksens</tt>** : Get current keyboard sensitivity.
-* **<tt>mirv_input cfg ksens _&lt;dValue&gt;_</tt>** : Set keyboard sensitivity to floating point value _&lt;dValue&gt;_.
+* **<tt>mirv_input cfg msens</tt>** : Get current mouse sensitivity
+* **<tt>mirv_input cfg msens _&lt;dValue&gt;_</tt>** : Set mouse sensitivity to floating point value _&lt;dValue&gt;_
+* **<tt>mirv_input cfg ksens</tt>** : Get current keyboard sensitivity
+* **<tt>mirv_input cfg ksens _&lt;dValue&gt;_</tt>** : Set keyboard sensitivity to floating point value _&lt;dValue&gt;_
 
 There are many more fine grained options than those listed above, just enter only <tt>mirv_input cfg</tt> into console in order to list them.
 
