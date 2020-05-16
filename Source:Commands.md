@@ -1,4 +1,4 @@
-This category lists most of the [[AfxHookSource]] console commands.
+This category lists most of the [[AfxHookSource]] (HLAE) console commands.
 
 # Command list
 
