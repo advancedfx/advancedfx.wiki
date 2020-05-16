@@ -6,7 +6,7 @@ This command allows to set the Field Of View in degrees, where the argument eith
 
 The field of view value will be picked up by the campath features ([[mirv_campath|Source:mirv_campath]]). However for technical reasons it will be ignored by the camera import / export features ([[mirv_camexport|Source:mirv_camexport]] / [[mirv_camimport|Source:mirv_camimport]]).
 
-Except if you want your FOV to be overridden, be sure to set the <tt>mirv_fov default</tt> before replaying a [[mirv_campath|Source:mirv_campath]], since the camera settings are applied and overriden in the following order:
+Unless you want your FOV to be overridden, be sure to set the <tt>mirv_fov default</tt> before replaying a [[mirv_campath|Source:mirv_campath]], since the camera settings are applied and overridden in the following order:
 
 1. mirv_campath
 2. mirv_camimport
@@ -15,7 +15,7 @@ Except if you want your FOV to be overridden, be sure to set the <tt>mirv_fov de
 
 # Useful related sub-commands
 
-You usually also want to enter <tt>mirv_fov handleZoom enabled 1</tt> which will make mirv_fov not override the zoomed fov for i.e. AWP in CS:GO.
+You usually also want to enter <tt>mirv_fov handleZoom enabled 1</tt> which will make mirv_fov not override the zoomed fov for the scoped weapons in CS:GO.
 
 For other games than CS:GO you might need to adjust the threshold (if their un-zoomed FOV is less than 90 degrees), enter <tt>mirv_fov handleZoom</tt> into console to get further help.
 
