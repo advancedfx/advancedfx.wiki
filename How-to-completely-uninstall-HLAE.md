@@ -41,6 +41,12 @@ _**[1]** Note: this will wipe out all CS:GO related userdata, so if you use mult
 Only if USRLOCALCSGO environment variable is set: Clear out the cfg folder / files in the folder specified by the USRLOCALCSGO environment variable.
 More info about the variable can be found here: http://blog.counter-strike.net/index.php/2015/12/13325/
 
+## Removing stored HLAE settings
+
+Open the file explorer and type `%AppData%` in the file path, you should see a HLAE folder there with an .xml file in it. The full path should be something like: `C:\Users\<username>\AppData\Roaming\HLAE`
+
+The file inside that folder stores the HLAE launch settings for Source and/or GoldSrc-based games depending on which game(s) you have injected HLAE into. Delete the folder if you wish.
+
 ---- ---- ---- ----
 
 **P.S**: In case you decide to use HLAE again:<br>
