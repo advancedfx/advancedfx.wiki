@@ -2,7 +2,7 @@ This command allows blocking game sounds from being played, using wildcards.
 
 If you want to block all sounds except specific sounds, use the game's own snd_filter cvar instead (for example snd_filter &quot;player\\vo\\&quot; will block all sounds except those containing that string, which should be radio voice) (Can be combined with mirv_snd_filter.).
 
-Also check out Valve's other commands (found i.e. by [olosd3](https://twitter.com/olosd3)):
+Also check out Valve's other commands (found by [olosd3](https://twitter.com/olosd3)):
 ```
 developer 1
 snd_soundmixer_list_mixers
@@ -18,7 +18,7 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Finding sounds to block
 
-Enter <tt>mirv_snd_filter debug 1</tt> into console to enable printing of all sounds starting to play in console. You can turn the spam off again using Enter <tt>mirv_snd_filter debug 0</tt>.
+Enter <tt>mirv_snd_filter debug 1</tt> into console to enable printing of all sounds starting to play in console. You can turn the spam off again using <tt>mirv_snd_filter debug 0</tt>.
 
 # Block specific sounds
 
@@ -38,7 +38,7 @@ Enter <tt>mirv_snd_filter print</tt> into console.
 
 # Remove a specific block
 
-You can obtain the _&lt;index&gt;_ using <tt>mirv_snd_filter print</tt>. Then you can delete it using <tt>mirv_snd_filter remove _&lt;index&gt;_</tt>, of course replace _&lt;index&gt;_ with the index value.
+You can obtain the _&lt;index&gt;_ using <tt>mirv_snd_filter print</tt>. Then you can delete it using <tt>mirv_snd_filter remove _&lt;index&gt;_</tt>, of course replacing _&lt;index&gt;_ with the index value.
 
 # Clear all blocks
 
