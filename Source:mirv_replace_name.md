@@ -1,4 +1,4 @@
-This command allows to replace name in death notices and bottom bar, however won't replace GOTV player bars on left/right side of the screen.
+This command allows to replace names in the death notices and bottom bar, however it won't replace GOTV player bars on left/right side of the screen.
 
 # Supported games
 
