@@ -62,19 +62,19 @@ Removes the keyframe with the number _&lt;id&gt;_, which you can get from <tt>mi
 
 <tt>mirv_campath clear</tt> // removes **all** keyframes
 
-# Saving a path
+# Saving a campath to a local file
 
 <tt>mirv_campath save _&lt;filename&gt;_</tt>
 
-Saves a campath to file _&lt;filename&gt;_ in XML format.
+Saves the campath to file _&lt;filename&gt;_ in XML format, if specified. The information in this file will basically be the same info as `mirv_campath print` and you should be able to open it with Notepad or similar software.
 
 If no file path is specified, the file will be saved to where the game .exe file is located.
 
-# Loading a path
+# Loading a campath from a local file
 
 <tt>mirv_campath load _&lt;filename&gt;_</tt>
 
-Loads a campath from file _&lt;filename&gt;_ which has to be in the XML format like saved from <tt>mirv_campath save</tt> (See [[Saving a path|Source:mirv_campath#Saving a path]] above.). For the format have a look at the file and the comments in it from a saved file.
+Loads a campath from file _&lt;filename&gt;_ which was saved from <tt>mirv_campath save</tt> (See [[Saving a path|Source:mirv_campath#Saving a campath to a local file]] above).
 
 If no file path is specified, the file will be loaded from where the game .exe file is located.
 
