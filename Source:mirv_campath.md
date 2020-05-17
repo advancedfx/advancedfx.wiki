@@ -1,7 +1,7 @@
 This command allows to make campaths easily.
 
 **Table of Contents**
-* [Demo type specific requirements](#demo-type-specific-requirements)
+* **Demo type specific requirements**
   * [GOTV](#gotv)
   * [POV](#pov-in-eye-demos)
 * [Adding camera keyframes](#add-camera-keyframes-to-the-path)
