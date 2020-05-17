@@ -4,7 +4,7 @@ This command allows to make campaths easily.
 
 ## GOTV
 
-None, switch to free camera mode is recommended.
+None, switching to free camera mode is recommended.
 
 ## POV (in-eye) demos
 
