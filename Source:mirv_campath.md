@@ -157,13 +157,13 @@ a. `demo_gototick <tick>` // enter a tick that takes place before the first keyf
 b. `mirv_skip time -x` // _x_ will be how many seconds to go back in time
 10. Once you have gone back far enough in time, the campath should play when you play the demo and it reaches the tick/time of the campath keyframes.
 
-## #2:
+## #2: mirv_input camera, pausing in between keyframes
 
-_**Coming Soon!**_ (mirv_input camera, pausing in between)
+_**Coming Soon!**_
 
-## #3:
+## #3: Saving, editing and loading a campath from a file
 
-_**Coming Soon!**_ (saving, editing and loading a campath from a file)
+_**Coming Soon!**_
 
 ## #4: Campath with only 2 keyframes
 
