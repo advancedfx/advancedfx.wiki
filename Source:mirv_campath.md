@@ -113,6 +113,9 @@ When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_c
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
 # Example Workflows
+
+With the knowledge we have learned from the commands above, listed below are some workflow examples on how the process of making a campath could be done.
+
 ## Example #1
 
 TBA (mirv_input camera, pausing in between)
