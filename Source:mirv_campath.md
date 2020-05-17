@@ -1,7 +1,7 @@
 This command allows to make campaths easily.
 
 **Table of Contents**
-* **Demo type specific requirements**
+* [Demo type specific requirements](#demo-type-specific-requirements)
   * [GOTV](#gotv)
   * [POV](#pov-in-eye-demos)
 * [Adding camera keyframes](#add-camera-keyframes-to-the-path)
@@ -14,7 +14,7 @@ This command allows to make campaths easily.
 * [Removing keyframes](#removing-keyframes)
 * [Saving a campath to a local file](#saving-a-path-to-a-local-file)
 * [Loading a campath from a local file](#loading-a-path-from-a-local-file)
-* **Path editing tools**
+* [Path editing tools](#path-editing-tools)
   * [Setting a new time](#setting-the-path-to-start-at-a-new-time)
   * [Scaling the duration](#scaling-the-duration-of-the-path)
   * [Further editing tools](#further-editing-tools)
