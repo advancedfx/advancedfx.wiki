@@ -98,7 +98,7 @@ Sets a new duration for the path in seconds using the floating point value _&lt;
 
 ## Further editing tools
 
-There are further editing tools available (i.e. edit position / fov / angles of all or selected keyframes etc).
+There are further editing tools available (edit position / fov / angles of all or selected keyframes etc).
 
 To get a list and help for those enter <tt>mirv_campath edit</tt> into the console.
 
