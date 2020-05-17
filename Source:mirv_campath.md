@@ -19,7 +19,7 @@ This command allows to make campaths easily.
   * [Scaling the duration](#scaling-the-duration-of-the-path)
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
-* Example workflows
+* [Example workflows](#example-workflows)
   * Example #1
   * Example #2
   * Example #3
