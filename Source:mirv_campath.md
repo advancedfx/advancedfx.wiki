@@ -60,7 +60,7 @@ Prints all information you need to know about the campath keyframes (such as; ke
 
 Removes the keyframe with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt>
 
-<tt>mirv_campath clear</tt> // removes **all** keyframes
+<tt>mirv_campath clear</tt> // removes **all** keyframes, unless you have [selected](#keyframe-selection-tools) a keyframe(s)
 
 # Saving a path to a local file
 
