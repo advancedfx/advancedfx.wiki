@@ -118,15 +118,15 @@ With the knowledge we have learned from the commands above, listed below are som
 
 ## Example #1
 
-TBA (mirv_input camera, pausing in between)
+_**Coming Soon!**_ (adding keyframes in slowed demo time)
 
 ## Example #2
 
-TBA (adding keyframes in slowed demo time)
+_**Coming Soon!**_ (mirv_input camera, pausing in between)
 
 ## Example #3
 
-TBA (saving, editing and loading a campath from a file)
+_**Coming Soon!**_ (saving, editing and loading a campath from a file)
 
 # See also
 
