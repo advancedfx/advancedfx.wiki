@@ -14,15 +14,15 @@ This command allows to make campaths easily.
 * [Removing keyframes](#removing-keyframes)
 * [Saving a campath to a local file](#saving-a-path-to-a-local-file)
 * [Loading a campath from a local file](#loading-a-path-from-a-local-file)
-* Path editing tools
+* **Path editing tools**
   * [Setting a new time](#setting-the-path-to-start-at-a-new-time)
   * [Scaling the duration](#scaling-the-duration-of-the-path)
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
 * [Example workflows](#example-workflows)
-  * Example #1: TBA
-  * Example #2: TBA
-  * Example #3: TBA
+  * **Example #1**: TBA
+  * **Example #2**: TBA
+  * **Example #3**: TBA
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
