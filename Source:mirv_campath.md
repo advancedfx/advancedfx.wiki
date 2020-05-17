@@ -94,7 +94,7 @@ Offsets the whole current path to start at the current time.
 
 <tt>mirv_campath edit duration _&lt;dValue&gt;_</tt>
 
-Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several keyframes land on the same time, the value of the last point will be used (no interpolation is done).
+Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several keyframes land on the same time, the value of the last keyframe will be used (no interpolation is done).
 
 ## Further editing tools
 
@@ -108,7 +108,7 @@ Keyframes can be selected with <tt>mirv_campath select</tt>
 
 Please enter it without further options in the console to list all available sub-commands and a few handy examples in the console.
 
-When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will only be applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
+When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will only be applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes, no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
 
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
