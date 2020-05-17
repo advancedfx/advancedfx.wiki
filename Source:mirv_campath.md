@@ -23,6 +23,7 @@ This command allows to make campaths easily.
   * [Example #1: Adding keyframes in slowed demo time](#example-1-adding-keyframes-in-slowed-demo-time)
   * Example #2: TBA
   * Example #3: TBA
+  * Example #4: TBA
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
