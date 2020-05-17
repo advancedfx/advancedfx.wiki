@@ -74,7 +74,7 @@ If no file path is specified, the file will be saved to where the game .exe file
 
 <tt>mirv_campath load _&lt;filename&gt;_</tt>
 
-Loads a campath from file _&lt;filename&gt;_ which was saved from <tt>mirv_campath save</tt> (See [[Saving a path|Source:mirv_campath#Saving a campath to a local file]] above).
+Loads a campath from file _&lt;filename&gt;_ which was saved from <tt>mirv_campath save</tt> (See [[Saving a path to a local file|Source:mirv_campath#Saving a campath to a local file]] above).
 
 If no file path is specified, the file will be loaded from where the game .exe file is located.
 
