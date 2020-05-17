@@ -4,13 +4,14 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
 * [Supported games](#supported-games)
 * [Current limitations](#current-limitations)
 * [Things you should know](#things-you-should-know)
-* [Example: Adding a normal stream](#1-adding-a-normal-stream)
-* [Example: Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit)
-* [Example: Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it)
-* [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record)
-* [Stop previewing a stream](#5-stop-previewing-a-stream)
-* [A more complete example](#6-a-more-complete-example)
-* [Recording](#recording-example)
+* **Examples**
+  * [Adding a normal stream](#1-adding-a-normal-stream)
+  * [Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit)
+  * [Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it)
+  * [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record)
+  * [Stop previewing a stream](#5-stop-previewing-a-stream)
+  * [A more complete example](#6-a-more-complete-example)
+  * [Recording](#recording-example)
 * [Related tutorials](#related-tutorials)
 
 ### Advanced section
