@@ -20,10 +20,10 @@ This command allows to make campaths easily.
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
 * [Workflow examples](#workflow-examples)
-  * [Example #1: Adding keyframes in slowed demo time](#example-1-adding-keyframes-in-slowed-demo-time)
-  * Example #2: TBA
-  * Example #3: TBA
-  * Example #4: TBA
+  * #1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
+  * #2: TBA
+  * #3: TBA
+  * #4: TBA
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
@@ -142,7 +142,7 @@ Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_cam
 
 With the knowledge we have learned from the commands above, listed below are some workflow examples on how the process of making a campath could be done.
 
-## Example #1: Adding keyframes in slowed demo time
+## #1: Adding keyframes in slowed demo time
 
 1. Fly to a location (and time) where you want the campath to start
 2. Set the demo speed to 0.25x (to follow the action more easily)
