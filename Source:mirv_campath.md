@@ -144,7 +144,7 @@ With the knowledge we have learned from the commands above, listed below are som
 ## Example #1: Adding keyframes in slowed demo time
 
 1. Fly to a location (and time) where you want the campath to start
-2. Set the demo speed to 0.25x
+2. Set the demo speed to 0.25x (to follow the action more easily)
 3. `mirv_campath add` (or use a key bind for that command)
 4. As the demo plays slowly, fly the camera to another nearby location and do `mirv_campath add`
 5. Repeat the previous step (4) until you have added at least 4 campath keyframes
@@ -156,13 +156,17 @@ a. `demo_gototick <tick>` // enter a tick that takes place before the first keyf
 b. `mirv_skip time -x` // _x_ will be how many seconds to go back in time
 10. Once you have gone back far enough in time, the campath should play when you play the demo and it reaches the tick/time of the campath keyframes.
 
-## Example #2
+## Example #2:
 
 _**Coming Soon!**_ (mirv_input camera, pausing in between)
 
-## Example #3
+## Example #3:
 
 _**Coming Soon!**_ (saving, editing and loading a campath from a file)
+
+## Example #4: Campath with only 2 keyframes
+
+_**Coming Soon!**_
 
 # Related wiki pages
 
