@@ -23,7 +23,7 @@ This command allows to make campaths easily.
   * Example #1
   * Example #2
   * Example #3
-* Related wiki pages
+* [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
 
@@ -155,5 +155,5 @@ _**Coming Soon!**_ (saving, editing and loading a campath from a file)
 
 # Related wiki pages
 
-* [[Source:Commands]]
+* [[Source:mirv_input]]
 * [[Source:Order of camera overrides]]
