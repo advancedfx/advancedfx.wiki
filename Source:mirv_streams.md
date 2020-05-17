@@ -230,6 +230,7 @@ Please avoid cascading samplers for now, since that will probably cause problems
 # Related tutorials
 
 * [[Source:Smoother-Demos]]
+* [[Your first recording in CS:GO]]
 * [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
 * [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming
 * [[Tutorial: CS:GO Separate HUD Stream]]
