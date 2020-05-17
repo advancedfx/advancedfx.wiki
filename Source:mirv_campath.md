@@ -19,7 +19,7 @@ This command allows to make campaths easily.
   * [Scaling the duration](#scaling-the-duration-of-the-path)
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
-* [Example workflows](#example-workflows)
+* [Workflow examples](#workflow-examples)
   * Example #1: TBA
   * Example #2: TBA
   * Example #3: TBA
@@ -137,7 +137,7 @@ When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_c
 
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
-# Example Workflows
+# Workflow examples
 
 With the knowledge we have learned from the commands above, listed below are some workflow examples on how the process of making a campath could be done.
 
