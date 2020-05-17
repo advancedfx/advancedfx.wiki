@@ -11,13 +11,13 @@ None, switching to free camera mode is recommended.
 For POV demos you should switch to thirdperson mode and enable <tt>mirv_input camera</tt> mode as described  here:<br />
 [[mirv_input - Third person camera|Source:mirv_input#third-person-camera]]
 
-# Add camera points to the path
+# Add camera keyframes to the path
 
 <tt>mirv_campath add</tt>
 
 Adds the current time and view to the path. If you happen to exactly hit a time already set in the path, then it will be overwritten.
 
-Currently you need to add at least 4 points before you can enable the camera path.
+Currently you need to add at least 4 keyframes before you can enable the camera path.
 
 # Enable the current path
 
@@ -25,7 +25,7 @@ Currently you need to add at least 4 points before you can enable the camera pat
 
 If you enter 1 the path is enabled (or enter 0 to disable).
 
-Currently you need to add at least 4 points before you can enable the camera path.
+Currently you need to add at least 4 keyframes before you can enable the camera path.
 
 # Draw the current path on screen
 
@@ -40,7 +40,7 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 
 ## Supported modifications for mirv_campath draw
 
-* Counter-Strike: Global Offensice
+* Counter-Strike: Global Offensive
 * Modifications similar to the Source SDK 2013, i.e. Counter-Strike: Source
 
 ## System requirements for drawing the path
@@ -48,21 +48,19 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 * PixelShader version 2.0 must be supported
 * VertexShader version 2.0 must be supported
 
-# Clearing all points in the path
-
-<tt>mirv_campath clear</tt>
-
-# Printing points in the path
+# Printing info about the path
 
 <tt>mirv_campath print</tt>
 
-Prints all points in the path (if point has been already passed, id, time, position and rotation) and current time.
+Prints all information you need to know about the campath keyframes (such as; keyframe id, time, position, rotation, fov etc) and the current demo time you are at.
 
-# Removing a point
+# Removing keyframes
 
 <tt>mirv_campath remove _&lt;id&gt;_</tt>
 
-Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt> (See [[Printing points in the path|Source:mirv_campath#Printing points in the path]] below).
+Removes the keyframe with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt>
+
+<tt>mirv_campath clear</tt> // removes **all** keyframes
 
 # Saving a path
 
@@ -70,7 +68,7 @@ Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_camp
 
 Saves a campath to file _&lt;filename&gt;_ in XML format.
 
-If no file path is specified, the file we be saved to where the game .exe file is located.
+If no file path is specified, the file will be saved to where the game .exe file is located.
 
 # Loading a path
 
@@ -78,7 +76,7 @@ If no file path is specified, the file we be saved to where the game .exe file i
 
 Loads a campath from file _&lt;filename&gt;_ which has to be in the XML format like saved from <tt>mirv_campath save</tt> (See [[Saving a path|Source:mirv_campath#Saving a path]] above.). For the format have a look at the file and the comments in it from a saved file.
 
-If no file path is specified, the file we be loaded from where the game .exe file is located.
+If no file path is specified, the file will be loaded from where the game .exe file is located.
 
 Currently the path needs to be enabled again after loading it:
 
@@ -96,7 +94,7 @@ Offsets the whole current path to start at the current time.
 
 <tt>mirv_campath edit duration _&lt;dValue&gt;_</tt>
 
-Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
+Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several keyframes land on the same time, the value of the last point will be used (no interpolation is done).
 
 ## Further editing tools
 
@@ -110,7 +108,7 @@ Keyframes can be selected with <tt>mirv_campath select</tt>
 
 Please enter it without further options in the console to list all available sub-commands and a few handy examples in the console.
 
-When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will be only applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
+When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will only be applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
 
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
