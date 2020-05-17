@@ -50,7 +50,7 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 
 # Clearing all points in the path
 
-<zz>mirv_campath clear</tt>
+<tt>mirv_campath clear</tt>
 
 # Printing points in the path
 
