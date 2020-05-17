@@ -98,7 +98,7 @@ Sets a new duration for the path in seconds using the floating point value _&lt;
 
 ## Further editing tools
 
-There are further editing tools available (i.e. edit position / fov / angles of all or selected keyframes or rotate that path).
+There are further editing tools available (i.e. edit position / fov / angles of all or selected keyframes etc).
 
 To get a list and help for those enter <tt>mirv_campath edit</tt> into the console.
 
@@ -111,6 +111,19 @@ Please enter it without further options in the console to list all available sub
 When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will only be applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
 
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
+
+# Example Workflows
+## Example #1
+
+TBA (mirv_input camera, pausing in between)
+
+## Example #2
+
+TBA (adding keyframes in slowed demo time)
+
+## Example #3
+
+TBA (saving, editing and loading a campath from a file)
 
 # See also
 
