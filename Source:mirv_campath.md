@@ -1,24 +1,24 @@
 This command allows to make campaths easily.
 
 **Table of Contents**
-* Demo type specific requirements
-  * GOTV
-  * POV
-* Adding camera keyframes
-* Enabling the campath
-* Draw the campath on screen
-  * Changing the visuals
-  * Supported modifications
-  * System requirements
-* Printing info about the campath
-* Removing keyframes
-* Saving a campath to a local file
-* Loading a campath from a local file
+* [Demo type specific requirements](#demo-type-specific-requirements)
+  * [GOTV](#gotv)
+  * [POV](#pov-in-eye-demos)
+* [Adding camera keyframes](#add-camera-keyframes-to-the-path)
+* [Enabling the campath](#enable-the-current-path)
+* [Draw the campath on screen](#draw-the-current-path-on-screen)
+  * [Changing the visuals](#change-the-visualization-of-the-campath-keyframes)
+  * [Supported modifications](#supported-modifications-for-mirv_campath-draw)
+  * [System requirements](#system-requirements-for-drawing-the-path)
+* [Printing info about the campath](#printing-info-about-the-path)
+* [Removing keyframes](#removing-keyframes)
+* [Saving a campath to a local file](#saving-a-path-to-a-local-file)
+* [Loading a campath from a local file](#loading-a-path-from-a-local-file)
 * Path editing tools
-  * Setting a new time
-  * Scaling the duration
-  * Further editing tools
-* Selecting keyframes
+  * [Setting a new time](#setting-the-path-to-start-at-a-new-time)
+  * [Scaling the duration](#scaling-the-duration-of-the-path)
+  * [Further editing tools](#further-editing-tools)
+* [Selecting keyframes](#keyframe-selection-tools)
 * Example workflows
   * Example #1
   * Example #2
