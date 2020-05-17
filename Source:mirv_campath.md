@@ -1,5 +1,30 @@
 This command allows to make campaths easily.
 
+**Table of Contents**
+* Demo type specific requirements
+  * GOTV
+  * POV
+* Adding camera keyframes
+* Enabling the campath
+* Draw the campath on screen
+  * Changing the visuals
+  * Supported modifications
+  * System requirements
+* Printing info about the campath
+* Removing keyframes
+* Saving a campath to a local file
+* Loading a campath from a local file
+* Path editing tools
+  * Setting a new time
+  * Scaling the duration
+  * Further editing tools
+* Selecting keyframes
+* Example workflows
+  * Example #1
+  * Example #2
+  * Example #3
+* Related wiki pages
+
 # Demo type specific requirements
 
 ## GOTV
@@ -128,7 +153,7 @@ _**Coming Soon!**_ (mirv_input camera, pausing in between)
 
 _**Coming Soon!**_ (saving, editing and loading a campath from a file)
 
-# See also
+# Related wiki pages
 
 * [[Source:Commands]]
 * [[Source:Order of camera overrides]]
