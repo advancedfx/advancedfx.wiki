@@ -1,4 +1,4 @@
-Currently it is computed in this order (last one is applied last / wins)
+Currently it is computed in this priority order:
 1) <tt>[[mirv_cam|Source:mirv_cam]] source</tt>
 2) <tt>[[mirv_campath|Source:mirv_campath]]</tt>
 3) <tt>[[mirv_camimport|Source:mirv_camimport]]</tt>
