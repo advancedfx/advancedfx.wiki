@@ -20,9 +20,9 @@ This command allows to make campaths easily.
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
 * [Example workflows](#example-workflows)
-  * **Example #1**: TBA
-  * **Example #2**: TBA
-  * **Example #3**: TBA
+  * Example #1: TBA
+  * Example #2: TBA
+  * Example #3: TBA
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
