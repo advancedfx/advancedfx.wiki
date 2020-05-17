@@ -5,9 +5,9 @@ Requires HLAE 2.90.1 or newer.
 ```
 // viewmodel only stream:
 mirv_streams add baseFx viewModel
-// mirv_streams edit viewModel actionFilter addEx "shader=WeaponDecal_dx9" "action=noDraw" // uncomment to hide stickers
-// mirv_streams edit viewModel actionFilter addEx "name=models/weapons/stattrack/\*" "action=noDraw" // uncomment to hide stattrack
-// mirv_streams edit viewModel actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw" // uncomment to hide name tags
+// uncomment to hide stickers // mirv_streams edit viewModel actionFilter addEx "shader=WeaponDecal_dx9" "action=noDraw"
+// uncomment to hide stattrack // mirv_streams edit viewModel actionFilter addEx "name=models/weapons/stattrack/\*" "action=noDraw"
+// uncomment to hide name tags // mirv_streams edit viewModel actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw"
 mirv_streams edit viewModel actionFilter addEx "className=predicted_viewmodel" "action=draw"
 mirv_streams edit viewModel actionFilter addEx "name=vgui_\*" "action=draw"
 mirv_streams edit viewModel actionFilter addEx "name=dev/glow_\*" "action=noDraw"
