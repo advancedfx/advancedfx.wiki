@@ -168,7 +168,7 @@ _and you can only move around while the console is closed_
 5. Fly to a location where you want the campath to start and do `mirv_campath add`
 6. `mirv_skip time 1.5` // to go forwards in time by 1.5 seconds
 7. Fly to another nearby location and do `mirv_campath add`
-8. Repeat steps 6 + 7 until you have placed at least >=4 keyframes
+8. Repeat steps 6 + 7 until you have added at least 4 keyframes
 9. `mirv_campath print` to make sure you have added >=4 keyframes
 10. Exit the camera mode by either pressing `ESC` or typing `mirv_input end`
 11. `mirv_campath enabled 1` to activate the campath
