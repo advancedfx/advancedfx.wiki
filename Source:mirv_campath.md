@@ -159,8 +159,8 @@ b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
 
 ## #2: Using mirv_input camera in a paused demo
 
-1. Go to a time where you want the campath to start
-2. Go into the free camera mode if you haven't already
+1. Go into the free camera mode if you haven't already
+2. Go to a time where you want the campath to start
 3. Pause the demo
 4. `mirv_input camera` // to be able to fly around while the demo is paused<br>
 _Note that some of your binds may not work while in this mode_<br>
