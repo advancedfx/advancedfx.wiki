@@ -16,7 +16,9 @@ The file inside that folder stores the HLAE launch settings for the game(s) you 
 
 ## Uninstalling your movie making config
 
-**Your problem is probably not HLAE related but to the config files or launch options of your game** (you might have used and installed a movie making config, that is still installed):
+_This section only applies to users who did **not** use the movie making cfg parent folder feature._
+
+Your problem is probably not HLAE related but to the config files or launch options of your game (you might have used and installed a movie making config, that is still installed):
 
 ### 1) Fix launch options
 
