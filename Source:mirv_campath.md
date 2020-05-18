@@ -21,7 +21,7 @@ This command allows to make campaths easily.
 * [Selecting keyframes](#keyframe-selection-tools)
 * [Workflow examples](#workflow-examples)
   * [#1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
-  * #2: TBA
+  * [#2: Using mirv_input camera in a paused demo](#2-using-mirv_input-camera-in-a-paused-demo)
   * #3: TBA
   * #4: TBA
 * [Related wiki pages](#related-wiki-pages)
@@ -154,12 +154,27 @@ With the knowledge we have learned from the commands above, listed below are som
 8. `mirv_campath enabled 1` // to activate the campath
 9. Now you need to go back in time, which there are several ways to do:<br>
 a. `demo_gototick <tick>` // enter a tick that takes place before the first keyframe<br>
-b. `mirv_skip time -x` // _x_ will be how many seconds to go back in time
-10. Once you have gone back far enough in time, the campath should start when you play the demo and it reaches the tick/time of the first campath keyframe.
+b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
+10. Once you have gone back far enough in time, the campath should start when you play the demo and it reaches the tick/time of the first campath keyframe
 
-## #2: Using mirv_input camera and pausing between keyframes
+## #2: Using mirv_input camera in a paused demo
 
-_Coming Soon!_
+1. Go to a time where you want the campath to start
+2. Go into the free camera mode if you haven't already
+3. Pause the demo
+4. `mirv_input camera` to be able to fly around while the demo is paused<br>
+_Note that some of your binds may not work while in this mode_<br>
+_and you can only move around while the console is closed_
+5. Fly to a location where you want the campath to start and do `mirv_campath add`
+6. `mirv_skip time 1.5` // to go forwards in time by 1.5 seconds
+7. `mirv_campath add` and repeat steps 6 + 7 until you have placed at least >=4 keyframes
+8. `mirv_campath print` to make sure you have added >=4 keyframes
+9. Exit the camera mode by either pressing `ESC` or typing `mirv_input end`
+10. `mirv_campath enabled 1` to activate the campath
+11. Now you need to go back in time, use one of these commands:<br>
+a. `demo_gototick <tick>` // enter a tick that takes place before the campath<br>
+b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
+12. The campath should start once you play the demo and it reaches the tick/time of the first campath keyframe
 
 ## #3: Saving, editing and loading a campath from a file
 
