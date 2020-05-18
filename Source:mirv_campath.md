@@ -171,7 +171,7 @@ _and you can only move around while the console is closed_
 8. Repeat steps 6 + 7 until you have added at least 4 keyframes
 9. `mirv_campath print` to make sure you have added >=4 keyframes
 10. Exit the camera mode by either pressing `ESC` or typing `mirv_input end`
-11. `mirv_campath enabled 1` to activate the campath
+11. `mirv_campath enabled 1` // to activate the campath
 12. Now you need to go back in time, use one of these commands:<br>
 a. `demo_gototick <tick>` // enter a tick that takes place before the campath<br>
 b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
