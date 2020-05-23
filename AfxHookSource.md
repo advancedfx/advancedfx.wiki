@@ -14,6 +14,7 @@
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Garry's Mod](#launching-garrys-mod)
+* [Launching Momentum Mod](#launching-momentum-mod)
 * [Uninstalling HLAE](#Uninstalling-HLAE)
 
 # About
@@ -170,6 +171,21 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game garrysmod</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching Momentum Mod
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Momentum Mod</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game momentum</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
