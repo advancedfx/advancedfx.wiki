@@ -12,7 +12,7 @@ This guide will go through the process of making your first basic recording in C
 
 ## HLAE launch settings for CS:GO
 
-1. Start HLAE
+1. Start HLAE.exe
 2. File -> Launch CS:GO
 3. Browse to the location of the CS:GO executable (csgo.exe)
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
