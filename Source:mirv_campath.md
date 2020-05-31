@@ -183,16 +183,16 @@ _Coming Soon!_
 
 ## #4: Campath with only 2 keyframes
 
-1. Fly to a location (and time) where you want the campath to start
+1. Fly to a location (and time) where you want the campath to _start_
 2. `mirv_campath add`
-3. Fly to another location (and time) where you want the campath to end
+3. Fly to another location (and different time) where you want the campath to _end_
 4. `mirv_campath add`
 5. `mirv_campath print` to make sure you added both keyframes
-6. `mirv_campath edit interp position linear` // changes the interpolation to linear
-7. `mirv_campath edit interp rotation sLinear`
-8. `mirv_campath edit interp fov linear`
-9. `mirv_campath enabled 1`
-10. Go back in time before the first keyframe and play the demo
+6. `mirv_campath edit interp position linear` // changes the interpolation to linear<br>
+`mirv_campath edit interp rotation sLinear`<br>
+`mirv_campath edit interp fov linear`
+7. `mirv_campath enabled 1`
+8. Go back in time before the first keyframe and play the demo
 
 # Related wiki pages
 
