@@ -10,16 +10,21 @@ Only Counter-Strike: Global Offensive is supported.
 
 ## mirv_snd_timescale _&lt;fValue&gt;_
 
-Forces the sound system to use the floating point value _&lt;fValue&gt;_ as time scale.
+Forces the sound system to use the floating point value _&lt;fValue&gt;_ as time scale. Note that this command will ignore the demo speed, unlike host_timescale.
 
-Example:<br />
-<tt>mirv_snd_timescale 1.0</tt>
+Example 1:<br>
+<tt>mirv_snd_timescale 1.0</tt> // plays the sound in normal speed
+
+Example 2:<br>
+<tt>mirv_snd_timescale 0.5</tt> // plays the sound in half (50%) speed
+
+Example 3:<br>
+<tt>mirv_snd_timescale 2</tt> // plays the sound in twice the speed
 
 # mirv_snd_timescale default
 
 Makes the sound system use the default behaviour (so it will depend on host_timescale again):
 
-Example:<br />
 <tt>mirv_snd_timescale default</tt>
 
 # See also
