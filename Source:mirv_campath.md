@@ -188,9 +188,9 @@ _Coming Soon!_
 3. Fly to another location (and different time) where you want the campath to _end_
 4. `mirv_campath add`
 5. `mirv_campath print` to make sure you added both keyframes
-6. `mirv_campath edit interp position linear` // changes the interpolation to linear<br>
+6. `mirv_campath edit interp position linear`<br>
 `mirv_campath edit interp rotation sLinear`<br>
-`mirv_campath edit interp fov linear`
+`mirv_campath edit interp fov linear` // these commands change the interpolation to linear
 7. `mirv_campath enabled 1`
 8. Go back in time before the first keyframe and play the demo
 
