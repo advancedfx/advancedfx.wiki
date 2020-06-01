@@ -17,7 +17,7 @@ Example:<br />
 
 # mirv_snd_timescale default
 
-Makes the sound system to use the default behaviour again (so it will depend on host_timescale again):
+Makes the sound system use the default behaviour (so it will depend on host_timescale again):
 
 Example:<br />
 <tt>mirv_snd_timescale default</tt>
