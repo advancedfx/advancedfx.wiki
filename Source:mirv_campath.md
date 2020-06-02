@@ -140,7 +140,7 @@ Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_cam
 
 # Workflow examples
 
-With the knowledge we have learned from the commands above, listed below are some workflow examples on how the process of making a campath could be done.
+With what we have learned from the commands above, listed below are some example workflows using the campath feature.
 
 ## #1: Adding keyframes in slowed demo time
 
@@ -155,7 +155,7 @@ With the knowledge we have learned from the commands above, listed below are som
 9. Now you need to go back in time, which there are several ways to do:<br>
 a. `demo_gototick <tick>` // enter a tick that takes place before the first keyframe<br>
 b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
-10. Once you have gone back far enough in time, the campath should start when you play the demo and it reaches the tick/time of the first campath keyframe
+10. Once you have gone back far enough in time, the campath will start when you play the demo and it reaches the tick/time of the first campath keyframe
 
 ## #2: Using mirv_input camera in a paused demo
 
@@ -175,13 +175,13 @@ _and you can only move around while the console is closed_
 12. Now you need to go back in time, use one of these commands:<br>
 a. `demo_gototick <tick>` // enter a tick that takes place before the campath<br>
 b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
-13. The campath should start once you play the demo and it reaches the tick/time of the first campath keyframe
+13. The campath will start once you play the demo and it reaches the tick/time of the first campath keyframe
 
 ## #3: Saving, editing and loading a campath from a file
 
 _Coming Soon!_
 
-## #4: Campath with only 2 keyframes
+## #4: Campath with only 2 keyframes (requires linear interpolation)
 
 1. Fly to a location (and time) where you want the campath to _start_
 2. `mirv_campath add`
