@@ -23,7 +23,7 @@ This command allows to make campaths easily.
   * [#1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
   * [#2: Using mirv_input camera in a paused demo](#2-using-mirv_input-camera-in-a-paused-demo)
   * #3: TBA
-  * [#4: Campath with only 2 keyframes](#4-campath-with-only-2-keyframes)
+  * [#4: Campath with only 2 keyframes](#4-campath-with-only-2-keyframes-requires-linear-interpolation)
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
