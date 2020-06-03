@@ -23,7 +23,7 @@ This command allows to make campaths easily.
   * [#1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
   * [#2: Using mirv_input camera in a paused demo](#2-using-mirv_input-camera-in-a-paused-demo)
   * [#3: Campath with only 2 keyframes](#3-campath-with-only-2-keyframes-requires-linear-interpolation)
-  * #4: TBA
+  * [#4: Saving, editing and loading a campath from a file](#4-saving-editing-and-loading-a-campath-from-a-file)
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
@@ -199,7 +199,7 @@ b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
   _and you can make changes directly to the file, rather than editing them in-game with commands_
 4. Save when you have made changes to the file
 5. Go in-game and load the file: `mirv_campath load name.xml`
-6. mirv_campath enabled 1
+6. `mirv_campath enabled 1`
 7. Go back in time before the first keyframe and play the demo
 
 # Related wiki pages
