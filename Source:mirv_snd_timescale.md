@@ -19,7 +19,7 @@ Example 2:<br>
 <tt>mirv_snd_timescale 0.5</tt> // plays the sound in half (50%) speed
 
 Example 3:<br>
-<tt>mirv_snd_timescale 2</tt> // plays the sound in twice the speed
+<tt>mirv_snd_timescale 2</tt> // plays the sound in twice the normal speed
 
 # mirv_snd_timescale default
 
