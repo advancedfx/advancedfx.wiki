@@ -22,8 +22,8 @@ This command allows to make campaths easily.
 * [Workflow examples](#workflow-examples)
   * [#1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
   * [#2: Using mirv_input camera in a paused demo](#2-using-mirv_input-camera-in-a-paused-demo)
-  * #3: TBA
-  * [#4: Campath with only 2 keyframes](#4-campath-with-only-2-keyframes-requires-linear-interpolation)
+  * [#3: Campath with only 2 keyframes](#3-campath-with-only-2-keyframes-requires-linear-interpolation)
+  * #4: TBA
 * [Related wiki pages](#related-wiki-pages)
 
 # Demo type specific requirements
@@ -177,11 +177,7 @@ a. `demo_gototick <tick>` // enter a tick that takes place before the campath<br
 b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
 13. The campath will start once you play the demo and it reaches the tick/time of the first campath keyframe
 
-## #3: Saving, editing and loading a campath from a file
-
-_Coming Soon!_
-
-## #4: Campath with only 2 keyframes (requires linear interpolation)
+## #3: Campath with only 2 keyframes (requires linear interpolation)
 
 1. Fly to a location (and time) where you want the campath to _start_
 2. `mirv_campath add`
@@ -193,6 +189,10 @@ _Coming Soon!_
 `mirv_campath edit interp fov linear` // these commands change the interpolation to linear
 7. `mirv_campath enabled 1`
 8. Go back in time before the first keyframe and play the demo
+
+## #4: Saving, editing and loading a campath from a file
+
+_Coming Soon!_
 
 # Related wiki pages
 
