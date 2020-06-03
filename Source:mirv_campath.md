@@ -192,7 +192,15 @@ b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
 
 ## #4: Saving, editing and loading a campath from a file
 
-_Coming Soon!_
+1. Create a campath, either with your own method or using one of the examples above
+2. `mirv_campath save name.xml` // the file will be created in the game .exe folder
+3. `Alt`+`Tab` from the game and open the file with Notepad++ (recommended) or similar software<br>
+  _Inside the file the information will be similar to_ `mirv_campath print`<br>
+  _and you can make changes directly to the file, rather than editing them in-game with commands_
+4. Save when you have made changes to the file
+5. Go in-game and load the file: `mirv_campath load name.xml`
+6. mirv_campath enabled 1
+7. Go back in time before the first keyframe and play the demo
 
 # Related wiki pages
 
