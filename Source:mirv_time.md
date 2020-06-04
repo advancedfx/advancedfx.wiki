@@ -1,8 +1,35 @@
+## mirv_time drive
+
+This drives the host_framerate when it's not 0 or the demo_timescale otherwise (so it will work in demos live and when recording).
+
+### mirv_time at specifc speed
+
+```
+mirv_time drive <fValue>
+```
+
+Value should greater than 0, otherwise it will force it that way. Replace `<fValue>` with the value you want. Example: `mirv_time drive 0.5`
+
+### mirv_time drive restore game speed
+
+```
+mirv_time drive default
+```
+
+### Driving mirv_time with <tt>[[mirv_cmd|Source:mirv_cmd]]</tt> curves
+
+```
+// Example config for driving time with mirv_cmd curves:
+mirv_cmd clear
+mirv_cmd addCurves tick 1000 4000 - interp=cubic space=abs 1000 1 1300 2 1600 0.5 1900 2 2100 0.5 2500 2 2800 1 3100 2 3400 0.5 3700 2 4000 1 - interp=linear 0 0 1 100 -- "mirv_time drive {0}; echo {1}% finished: driving: {0}"
+mirv_cmd addAtTick 4000 "mirv_time drive default"
+```
+
+## Other mirv_time commands
+
 **_Not recommended for beginners!_**
 
 Allows stopping the time without affecting campaths or other HLAE features that rely on demo time.
-
-## Commands
 
 `mirv_time mode` currently supports `curTime` (default behaviour, pauses when demo is paused) and `resumePaused` (resumes when paused).
 
