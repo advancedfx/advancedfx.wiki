@@ -64,7 +64,7 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 
 <tt>mirv_campath draw keyCam 0|1</tt> (default 1)
 
-<tt>mirv_campath draw keyIndex 0-100</tt> // draws the id of each keyframe, a higher value will increase the size. 0 to disable it.
+`mirv_campath draw keyIndex <value>` // draws the id of each keyframe, a higher value will increase the size. 0 to disable it.
 
 ## Supported modifications for mirv_campath draw
 
