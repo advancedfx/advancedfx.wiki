@@ -166,4 +166,4 @@ mirv_streams preview norm
 
 ## [[CS:GO Changing X-Ray color]]
 
-## [[Specator smooth]]
+## [[Tutorial: Spectator smooth]]
