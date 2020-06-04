@@ -90,3 +90,7 @@ You can use these for handleAttachment to let the camera focus on that specific 
 # Example config
 
 - priusfx_20190125T1132Z.zip: https://drive.google.com/open?id=14frey2ImG5TxnK5q1Ct2mAnH7B_pO7Yh
+
+# See also
+
+- [[Tutorial: Spectator smooth]]
