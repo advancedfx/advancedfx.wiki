@@ -29,4 +29,3 @@ Newly added features, changes and examples from changelogs need to be added:
 ```  
 You also need to `update Panorama_HUD_playerid_overhead_ct*` / `Panorama_HUD_playerid_overhead_t*` in `C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\resource\csgo_english.txt` or the language that applies.
 - https://github.com/advancedfx/advancedfx/releases/tag/v2.96.0
-- https://github.com/advancedfx/advancedfx/releases/tag/v2.97.0
