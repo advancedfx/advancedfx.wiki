@@ -13,4 +13,3 @@ This is a list of things that are still missing from documentation:
 Newly added features, changes and examples from changelogs need to be added:
 
 * https://github.com/advancedfx/advancedfx/releases/tag/v2.73.0
-* https://github.com/advancedfx/advancedfx/releases/tag/v2.74.0
