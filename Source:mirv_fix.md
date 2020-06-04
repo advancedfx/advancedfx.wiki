@@ -31,6 +31,8 @@ See [[Smoother Demos|Source:Smoother Demos]]
 
 Allows to turn off (0) the white glow for the currently spectated player in spectator xray, which is on by default (1).
 
+See also: [[CS:GO Changing X Ray color]]
+
 # See also
 
 * [[Source:Commands]]
