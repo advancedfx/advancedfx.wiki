@@ -1,4 +1,4 @@
-Currently it is applied in this order of priority:
+By default it is applied in this order of priority:
 1) <tt>[[mirv_cam|Source:mirv_cam]] source</tt>
 2) <tt>[[mirv_campath|Source:mirv_campath]]</tt>
 3) <tt>[[mirv_camimport|Source:mirv_camimport]]</tt>
@@ -9,5 +9,8 @@ Currently it is applied in this order of priority:
 8) <tt>[[mirv_cam|Source:mirv_cam|]] offset</tt>
 9) <tt>[[mirv_cam|Source:mirv_cam]] fov</tt>
 
+Note: The order can be changed using <tt>[[mirv_input|Source:mirv_input]] order</tt>.
+
 # See also
 - [[Source:Commands]]
+- [[Tutorial: Spectator smooth]]
