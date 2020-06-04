@@ -58,8 +58,13 @@ There are many more fine grained options than those listed above, just enter onl
 
 Ends current input mode(s).
 
+## `mirv_input order`
+
+Allows to change order in which camera input of HLAE is applied.
+
 # See also
 
+* See also: [[Tutorial: Spectator smooth]]
 * [[Source:Commands]]
 * [[mirv_campath|Source:mirv_campath]]
 * [[Source:Order of camera overrides]]
