@@ -155,3 +155,11 @@ r_disable_distance_fade_on_big_props_thresh 0
 mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_gray action=noDraw
 mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw
 ```
+
+## Hide endgame scoreboard
+
+```
+mirv_streams add normal norm
+mirv_streams edit norm drawHud 0
+mirv_streams preview norm
+```
