@@ -10,6 +10,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
   * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
+  * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
 * [HLAE command list](#sourcecommands)
 * [Tutorials](#tutorials)
 
@@ -43,6 +44,10 @@ If `mirv_fov` is set to a value, it will override the campath fov values. Enter 
 ## How to record the viewmodel only on a matte stream?
 
 See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
+
+## How to do a static gun camera?
+
+You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
 
 # [[Source:Commands]]
 
