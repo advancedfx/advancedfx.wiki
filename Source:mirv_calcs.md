@@ -1,4 +1,4 @@
-This command provides expressions, that can be combined with mirv_cam and mirv_aim to be able to create some unique camera tricks. This system is quite complex and is targetted at advanced users.
+This command provides expressions, that can be combined with mirv_cam and mirv_aim to be able to create some unique camera tricks. This system is quite complex and is targeted at advanced users.
 
 # Supported Games
 
