@@ -7,7 +7,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
 * **Errors and problems**
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
-  * [fov_cs_debug is bugged with scopes?](#fov_cs_debug-is-bugged-with-scopes)
+  * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
 * [HLAE command list](#sourcecommands)
 * [Tutorials](#tutorials)
@@ -31,7 +31,7 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 # Frequently Asked Questions
 
-## fov_cs_debug is bugged with scopes?
+## Is fov_cs_debug bugged with scopes?
 
 Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
 
