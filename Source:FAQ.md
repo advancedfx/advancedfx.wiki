@@ -1,10 +1,20 @@
 # [[General FAQ|FAQ]]
 
-This FAQ is Source (i.e. Counter-Strike: Global-Offensive) specific, the general [[FAQ can be found here|FAQ]].
+This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general [[FAQ can be found here|FAQ]].
+
+**Table of Contents**
+* [New user](#new-user)
+* **Errors and problems**
+  * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
+* **Frequently Asked Questions**
+  * [fov_cs_debug is bugged with scopes?](#fov_cs_debug-is-bugged-with-scopes)
+  * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
+* [HLAE command list](#sourcecommands)
+* [Tutorials](#tutorials)
 
 # New user
 
-If you are new to AfxHookSource we recommend starting here: [[AfxHookSource]]
+If you are new to AfxHookSource we recommend starting here:<br> [[AfxHookSource]]
 
 # Errors and problems
 
@@ -19,10 +29,15 @@ The following programs are known to cause problems with HLAE:
 
 Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
-# Common in-game issues
+# Frequently Asked Questions
 
-**Q**: `fov_cs_debug` is bugged with scopes?<br>
-**A**: Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+## fov_cs_debug is bugged with scopes?
+
+Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+
+## Why doesn't the fov changes on my campaths?
+
+If `mirv_fov` is set to a value, it will override the campath fov values. Reset it by entering `mirv_fov default` before playing the campath.
 
 # [[Source:Commands]]
 
