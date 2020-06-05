@@ -1,10 +1,22 @@
-# Getting help
-
-In case nothing helps, you can contact us on Discord or Github: https://www.advancedfx.org/support/
+**Table of Contents**
+* **General problems**
+  * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
+  * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
+  * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
+* **Frequently Asked Questions**
+  * [How to install/uninstall HLAE?](#how-to-install--uninstall-hlae)
+  * [Does it work on Windows Vista/7?](#does-it-work-on-windows-vista--windows-7)
+* **Game (engine) specific problems**
+  * [Source](#source-engine)
+  * [GoldSrc](#goldsrc-engine)
+* **Tips**
+  * [Avoid getting game updates during movie production](#avoid-getting-game-updates-during-movie-production)
+  * [Fixing broken .NET installations](#fixing-broken-net-installations)
+* [Getting help if nothing on this page helps](#getting-help)
 
 # General problems
 
-## Error when starting hlae.exe
+## Error when starting HLAE.exe
 
 Make sure you extracted _all_ files and folders from the latest HLAE download.
 
@@ -26,24 +38,31 @@ The following programs are known to cause problems with HLAE:
 
 Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
 
+# Frequently Asked Questions
+
+## How to install / uninstall HLAE?
+
+See the [[AfxHookSource|AfxHookSource]] table of contents for guidance.
+
+## Does it work on Windows Vista / Windows 7?
+
+Yes, both 32bit and 64bit OS versions. Just make sure to run HLAE and Steam with the same user account and access rights!
+
 # Game (engine) specific problems
 
 ## [[Source engine|Source:FAQ]]
 
-For Source engine games (i.e. Counter-Strike: Global-Offensive) see [[Source:FAQ]].
+For Source engine games (i.e. Counter-Strike: Global-Offensive) see [[Source:FAQ]]
 
 ## [[GoldSrc engine|GoldSrc:FAQ]]
 
-For GoldSrc engine games (i.e. Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FAQ]].
-
-# Questions
-
-## Does it work on Windows Vista / Windows 7?
-
-Yes both, 32bit and 64bit OS versions:
-Just make sure to run HLAE and Steam with the same user account and access rights!
+For GoldSrc engine games (i.e. Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FAQ]]
 
 # Tips
+
+## Avoid getting game updates during movie production
+
+Since the offline mode seems to be broken in CS:GO as well, for movie production the only option is to set it to "Only update this game when I launch it" in the Updates tab in game properties and only launch using HLAE, since it should not trigger updates when launched from HLAE instead of Steam.
 
 ## Fixing broken .NET installations
 
@@ -52,6 +71,6 @@ Just make sure to run HLAE and Steam with the same user account and access right
 1. Use Aaron Stebner's  [.NET cleanup tool](http://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx) to remove the installation.
 2. The .NET framework is a system component, you need to first remove and then add it again (after reboot) from <tt>System Control -&gt; Programs and Functions (Software) -&gt; Windows components / features / functions</tt>.
 
-## Avoid getting updates during movie production
+# Getting help
 
-Since Offline-mode seems to be broken too in CS:GO by now, for movie production the only option is to set it to "Only update this game when I launch it" in Updates tab in game properties and only launch using HLAE, since it should not trigger updates when launched from HLAE instead of Steam.
+In case nothing of this helps, you can contact us on Discord or Github:<br> https://www.advancedfx.org/support/
