@@ -1,6 +1,6 @@
 **Beginner's section**
-* Your first recording in CS:GO
-* Smoother demos
+* [Your first recording in CS:GO](#Your-first-recording-in-csgo)
+* [Smoother demos](#Smoother-demos)
 * _Work in progress!_
 
 **Advanced section**
