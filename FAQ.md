@@ -6,6 +6,7 @@
 * **Frequently Asked Questions**
   * [How to install/uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does it work on Windows Vista/7?](#does-it-work-on-windows-vista--windows-7)
+  * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
 * **Game (engine) specific problems**
   * [Source](#source-engine)
   * [GoldSrc](#goldsrc-engine)
@@ -48,6 +49,10 @@ See the [[AfxHookSource|AfxHookSource]] table of contents for guidance.
 
 Yes, both 32bit and 64bit OS versions. Just make sure to run HLAE and Steam with the same user account and access rights!
 
+## Can HLAE get me VAC banned?
+
+HLAE will force `-insecure` when launching, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
+
 # Game (engine) specific problems
 
 ## [[Source engine|Source:FAQ]]
@@ -62,7 +67,7 @@ For GoldSrc engine games (i.e. Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FA
 
 ## Avoid getting game updates during movie production
 
-Since the offline mode seems to be broken in CS:GO as well, for movie production the only option is to set it to "Only update this game when I launch it" in the Updates tab in game properties and only launch using HLAE, since it should not trigger updates when launched from HLAE instead of Steam.
+Since the offline mode seems to be broken in CS:GO as well, for movie production the only option is to set it to _"Only update this game when I launch it"_ in the Updates tab in the game properties and only launch using HLAE, since it should not trigger updates when launched from HLAE instead of Steam.
 
 ## Fixing broken .NET installations
 
