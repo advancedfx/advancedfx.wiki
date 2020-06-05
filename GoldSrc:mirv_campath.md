@@ -34,18 +34,6 @@ Prints all points in the path (if point has been already passed, id, time, posit
 
 Removes point with the number _&lt;id&gt;_, which you can get from <tt>mirv_campath print</tt> (See _Printing points in the path_ above).
 
-# Loading a path
-
-<tt>mirv_campath load _&lt;filename&gt;_</tt>
-
-Loads a campath from file _&lt;filename&gt;_ which has to be in the XML format like saved from <tt>mirv_campath save</tt> (See _Saving a path_ bellow.). For the format have a look at the file and the comments in it from a saved file.
-
-If no file path is specified, the file we be loaded from where the game .exe file is located.
-
-Currently the path needs to be enabled again after loading it:
-
-<tt>mirv_campath enable 1</tt>
-
 # Saving a path
 
 <tt>mirv_campath save _&lt;filename&gt;_</tt>
@@ -53,6 +41,18 @@ Currently the path needs to be enabled again after loading it:
 Saves a campath to file _&lt;filename&gt;_ in XML format.
 
 If no file path is specified, the file we be saved to where the game .exe file is located.
+
+# Loading a path
+
+<tt>mirv_campath load _&lt;filename&gt;_</tt>
+
+Loads a campath from file _&lt;filename&gt;_ which has to be in the XML format like saved from <tt>mirv_campath save</tt> (see _Saving a path_ above). For the format have a look at the file and the comments in it from a saved file.
+
+If no file path is specified, the file we be loaded from where the game .exe file is located.
+
+Currently the path needs to be enabled again after loading it:
+
+<tt>mirv_campath enable 1</tt>
 
 # Path editing tools
 
