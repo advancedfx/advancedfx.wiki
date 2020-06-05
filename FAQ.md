@@ -48,7 +48,9 @@ See the [[AfxHookSource|AfxHookSource]] table of contents for guidance.
 
 ## Does it work on Windows Vista / Windows 7?
 
-Yes, both 32bit and 64bit OS versions. Just make sure to run HLAE and Steam with the same user account and access rights!
+Yes, both 32bit and 64bit versions. Just make sure to run HLAE and Steam with the same user account and access rights!
+
+Windows XP is the most recent OS that is no longer supported, however older versions of HLAE could still work on XP.
 
 ## Can HLAE get me VAC banned?
 
