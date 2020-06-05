@@ -7,6 +7,7 @@
   * [How to install/uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does it work on Windows Vista/7?](#does-it-work-on-windows-vista--windows-7)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
+  * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
 * **Game (engine) specific problems**
   * [Source](#source-engine)
   * [GoldSrc](#goldsrc-engine)
@@ -52,6 +53,10 @@ Yes, both 32bit and 64bit OS versions. Just make sure to run HLAE and Steam with
 ## Can HLAE get me VAC banned?
 
 HLAE will force `-insecure` when launching, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
+
+## Do I have to keep HLAE updated?
+
+That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update could break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
 
 # Game (engine) specific problems
 
