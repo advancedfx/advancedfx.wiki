@@ -78,8 +78,8 @@ Since the offline mode seems to be broken in CS:GO as well, for movie production
 
 ### Windows 7 / Vista
 
-1. Use Aaron Stebner's  [.NET cleanup tool](http://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx) to remove the installation.
-2. The .NET framework is a system component, you need to first remove and then add it again (after reboot) from <tt>System Control -&gt; Programs and Functions (Software) -&gt; Windows components / features / functions</tt>.
+1. Use Aaron Stebner's  [.NET cleanup tool](https://docs.microsoft.com/en-gb/archive/blogs/astebner/net-framework-cleanup-tool-users-guide) to remove the installation
+2. The .NET framework is a system component, you need to first remove and then add it again (after reboot) from <tt>System Control -&gt; Programs and Functions (Software) -&gt; Windows components / features / functions</tt>
 
 # Getting help
 
