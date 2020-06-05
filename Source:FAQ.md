@@ -9,6 +9,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
 * **Frequently Asked Questions**
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
+  * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
 * [HLAE command list](#sourcecommands)
 * [Tutorials](#tutorials)
 
@@ -38,6 +39,10 @@ Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to 
 ## Why doesn't the fov changes on my campaths?
 
 If `mirv_fov` is set to a value, it will override the campath fov values. Enter `mirv_fov default` to reset it and then play the campath.
+
+## How to record the viewmodel only on a matte stream?
+
+See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 
 # [[Source:Commands]]
 
