@@ -37,7 +37,7 @@ Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to 
 
 ## Why doesn't the fov changes on my campaths?
 
-If `mirv_fov` is set to a value, it will override the campath fov values. Reset it by entering `mirv_fov default` before playing the campath.
+If `mirv_fov` is set to a value, it will override the campath fov values. Enter `mirv_fov default` to reset it and then play the campath.
 
 # [[Source:Commands]]
 
