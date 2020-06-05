@@ -203,7 +203,7 @@ b. `mirv_skip time -x` // _x_ is how many seconds to go back in time
 5. Go in-game and load the file: `mirv_campath load name.xml`
 6. `mirv_campath enabled 1` // only needs to be typed once if you stay in-game
 7. Go to a time just before the first keyframe and play the demo
-8. (Optional) Repeat the process starting from step 3 to make further changes.
+8. (Optional) Repeat the process starting from step 3 to make further changes
 
 # Related wiki pages
 
