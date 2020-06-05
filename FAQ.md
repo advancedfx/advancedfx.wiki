@@ -54,7 +54,7 @@ Windows XP is the most recent OS that is no longer supported, however older vers
 
 ## Can HLAE get me VAC banned?
 
-HLAE will force `-insecure` when launching, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
+HLAE will force `-insecure` when launching a game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
 
 ## Do I have to keep HLAE updated?
 
