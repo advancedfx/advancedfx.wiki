@@ -1,5 +1,5 @@
 In CS:GO the game scales the FOV based on the screen aspect ratio (like in the Alien Swarm SDK).
-Bellow is the formula and example values.
+Below is the formula and example values.
 
 ## Formula:
 
