@@ -39,16 +39,22 @@ r_disable_distance_fade_on_big_props 1
 r_disable_distance_fade_on_big_props_thresh 0
 ```
 
-## Remove graffiti with mirv_streams
+## Remove graffiti
 
 ```
-mirv_streams edit <streamName> actionFilter add "decals/playerlogo\*" noDraw
+mirv_streams edit streamName actionFilter add "decals/playerlogo\*" noDraw
 ```
 
-## Remove nametags with mirv_streams
+## Remove nametags
 
 ```
-mirv_streams edit <streamName> actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw"
+mirv_streams edit streamName actionFilter addEx "name=models/weapons/uid/\*" "action=noDraw"
+```
+
+## Remove black smoke from molotovs:
+```
+mirv_streams edit streamName actionFilter addEx name=particle/particle_flares/particle_flare_gray action=noDraw
+mirv_streams edit streamName actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw
 ```
 
 ## Wallhack config (CS:GO)
@@ -99,6 +105,10 @@ Simple guide about how to record your own GOTV demo.
 
 Guide on how to properly uninstall HLAE and reset game settings.
 
+## [[CS:GO POV weapon only stream]]
+
+How to make a matte stream with only the viewmodel.
+
 ## [How to use FFMPEG+HLAE to record with ready-to-use config](https://github.com/advancedfx/advancedfx/wiki/How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted)
 
 This tutorial is based on a ffmpeg.cfg along with some tested presets written by Purp1e.
@@ -117,6 +127,8 @@ English Version: [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1
 
 Shows how to edit the HUD (changing fonts, colours etc).
 
+## [[CS:GO Changing X-Ray color]]
+
 ## Camexport / Camimport Video Tutorials
 
 Note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead.
@@ -128,8 +140,6 @@ http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
 ### German
 
 http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
-
-## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
 
 ## mirv_streams picker tool - Hiding materials, entities and special effects
 
@@ -163,14 +173,6 @@ https://www.youtube.com/watch?v=4LVBlvzurcc
 By fuze<br>
 https://www.youtube.com/watch?v=WeWXWMgp-CA
 
-## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
-
-## [[How to change demos from day to night as of early 2017]]
-
-## [[CS:GO POV weapon only stream]]
-
-How to make a matte stream with only the viewmodel.
-
 ## CS:GO ReShade with HLAE
 
 [CS:GO Editing Tutorials #44 - ReShade Setup with HLAE (2018)  
@@ -179,14 +181,12 @@ Tutorial by https://twitter.com/AlanGamingHD
 
 ## Blood removal config
 
-- https://twitter.com/MolenTV/status/1134400694335791105
+https://twitter.com/MolenTV/status/1134400694335791105
 
-## Remove black smoke from molotovs:
-```
-mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_gray action=noDraw
-mirv_streams edit stream_name actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw
-```
-
-## [[CS:GO Changing X-Ray color]]
+## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
 
 ## [[Tutorial: Spectator smooth]]
+
+## [[How to change demos from day to night as of early 2017]]
+
+## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
