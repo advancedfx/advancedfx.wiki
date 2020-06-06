@@ -34,7 +34,6 @@ Output: resultFov = 124.58707264740344327903880684516°
 
 Input: fovDegrees = 120°, engineAspectRatio = 16/9
 Output: resultFov = 133.1735511072589240879687950147°
-Top
 
 ## Other
 
