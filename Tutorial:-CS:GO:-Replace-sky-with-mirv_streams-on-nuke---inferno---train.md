@@ -76,4 +76,4 @@ If you knew that problem, you could have made skyBoxTexturesAction temporarily "
 
 ## See also
 
-* [mirv_streams - picker - Hiding materials / entites and special effects](https://github.com/advancedfx/advancedfx/wiki/Tutorials#mirv_streams---picker---hiding-materials--entites-and-special-effects)
+* [mirv_streams picker tool - Hiding materials, entities and more](https://github.com/advancedfx/advancedfx/wiki/Tutorials#mirv_streams-picker-tool---hiding-materials-entities-and-more)
