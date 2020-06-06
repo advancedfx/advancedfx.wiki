@@ -89,7 +89,7 @@ See <tt>[[mirv_fix oldDuckFix|Source:mirv_fix#mirv_fix-oldduckfix]]</tt>
 ## How to fix CS:GO bomb plant brightness
 
 1) Load the demo.
-2) Use mat_force_tonemap_scale and try values between 1.0 to 2.0 (i.e. 1.0 or 1.1 or whatever you like).
+2) Use `mat_force_tonemap_scale` and try values between 1.0 to 2.0.
 
 (This also fixes the brightness change / overbright when skipping through the demo.)
 
@@ -113,16 +113,6 @@ How to make a matte stream with only the viewmodel.
 
 This tutorial is based on a ffmpeg.cfg along with some tested presets written by Purp1e.
 
-Video tutorial: https://b23.tv/av56424646 [English subtitle available]
-
-Blog: https://purp1e.top/hlae-ffmpeg/ 
-
-Download: [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/master/ffmpeg.cfg)
-
-English Version: [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v1.2/en/ffmpeg.cfg) (still in v1.2)
-
-> Help translate cfg preset? Click [Here](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/issues)
-
 ## [[How to change Panorama UI]]
 
 Shows how to edit the HUD (changing fonts, colours etc).
@@ -141,7 +131,7 @@ http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
 
 http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
-## mirv_streams picker tool - Hiding materials, entities and special effects
+## mirv_streams picker tool - Hiding materials, entities and more
 
 ### New tutorial
 
