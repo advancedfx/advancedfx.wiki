@@ -4,6 +4,7 @@
 * _Work in progress!_
 
 **Advanced section**
+* [(CS:GO) POV weapon only stream](#csgo-pov-weapon-only-stream)
 * _Work in progress!_
 
 ## [[Your first recording in CS:GO]]
@@ -109,6 +110,10 @@ Guide on how to properly uninstall HLAE and reset game settings.
 
 How to make a matte stream with only the viewmodel.
 
+## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
+
+How to change the sky with HLAE, as well as hiding the clouds.
+
 ## [How to use FFMPEG+HLAE to record with ready-to-use config](https://github.com/advancedfx/advancedfx/wiki/How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted)
 
 This tutorial is based on a ffmpeg.cfg along with some tested presets written by Purp1e.
@@ -121,7 +126,7 @@ Shows how to edit the HUD (changing fonts, colours etc).
 
 ## Camexport / Camimport Video Tutorials
 
-Note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead.
+These features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead.
 
 ### English
 
@@ -151,7 +156,10 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 
 How to separate the HUD from the game footage and composite it again in AE/Vegas.
 
-## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
+## CS:GO ReShade with HLAE
+
+ReShade Setup with HLAE (2018) by Alan Gaming  
+[https://youtu.be/phRX0uZmdu4](https://youtu.be/phRX0uZmdu4)
 
 ## Recording streams and depth effects in After Effects
 
@@ -162,12 +170,6 @@ https://www.youtube.com/watch?v=4LVBlvzurcc
 
 By fuze<br>
 https://www.youtube.com/watch?v=WeWXWMgp-CA
-
-## CS:GO ReShade with HLAE
-
-[CS:GO Editing Tutorials #44 - ReShade Setup with HLAE (2018)  
-https://youtu.be/phRX0uZmdu4](https://youtu.be/phRX0uZmdu4)  
-Tutorial by https://twitter.com/AlanGamingHD
 
 ## Blood removal config
 
