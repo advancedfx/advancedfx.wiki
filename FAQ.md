@@ -25,9 +25,9 @@ Make sure you extracted _all_ files and folders from the latest HLAE download.
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
 
 * Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
-* Make sure that you have extracted all files from the download into a folder you like (i.e. on your Desktop).
-* start the game without HLAE once so that Steam has a chance to update the files, then try with HLAE again
-* make sure you are not signed in any BETA: First right click the game in Steam library, select Properties and check the BETAS tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you have to sign out of the BETA(s).
+* _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
+* Start the game without HLAE once so that Steam has a chance to update the files, then try with HLAE again
+* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you have to sign out of the beta(s)
 
 ## Image injection failed / Launch failed
 
