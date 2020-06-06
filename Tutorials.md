@@ -115,9 +115,11 @@ English Version: [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1
 
 ## [[How to change Panorama UI]]
 
+Shows how to edit the HUD (changing fonts, colours etc).
+
 ## Camexport / Camimport Video Tutorials
 
-Please note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
+Note that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead.
 
 ### English
 
@@ -129,7 +131,7 @@ http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
 ## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
 
-## mirv_streams - picker - Hiding materials / entites and special effects
+## mirv_streams picker tool - Hiding materials, entities and special effects
 
 ### New tutorial
 
@@ -147,13 +149,18 @@ https://youtu.be/aLxHUIOpGcU](https://youtu.be/aLxHUIOpGcU)
 
 ## [[Tutorial: CS:GO Separate HUD Stream]]
 
+How to separate the HUD from the game footage and composite it again in AE/Vegas.
+
 ## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
 
-## Tutorials by fuze
+## Using depth maps in AE
 
-1. Using depth maps  
+By fuze
 https://www.youtube.com/watch?v=WeWXWMgp-CA
-2. Recording streams and depth effects in AAE
+
+## Recording streams and depth effects in After Effects
+
+By fuze
 https://www.youtube.com/watch?v=4LVBlvzurcc
 
 ## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
