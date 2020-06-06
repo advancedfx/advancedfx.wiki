@@ -10,7 +10,7 @@ How to separate the HUD from game footage and composite it again.
 * ENG: https://youtu.be/fpySV41IvY8
 * RU: https://youtu.be/09WXbbr9hbA
 
-### Seperate HUD Config:
+### Separate HUD Config:
 
 ```
 mirv_streams add normal main
@@ -38,7 +38,7 @@ vegas - Output in Sony Vegas.
 aeMain - The composition with bg stream, which you probably mainly will want to edit and add effects.
 aeGame - Output in Adobe After Effects.
 
-Forumlae:
+Formulae:
 Don't forget that we are in _clamped_ RGB space, so you need to take extra care when manipulating the formulae!
 
 game = a * hud + (1-a) * bg
@@ -64,7 +64,7 @@ It is possible to have streams that either have the scope or the death notificat
 
 Try this:
 ```
-mirv_cvar_unhide_all // required, since r_drawsacleform is hidden
+mirv_cvar_unhide_all // required, since r_drawscaleform is hidden
 mat_queue_mode 0 // required, since won't work with multi threading
 cl_draw_only_deathnotices 1
 
