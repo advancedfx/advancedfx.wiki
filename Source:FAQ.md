@@ -51,4 +51,8 @@ You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 o
 
 # [[Source:Commands]]
 
+A list of commands unique to HLAE.
+
 # [[Tutorials]]
+
+A list of tutorials of varying difficulties.
