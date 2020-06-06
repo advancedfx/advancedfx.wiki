@@ -8,6 +8,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
+  * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
   * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
   * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
@@ -36,6 +37,10 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 ## Is fov_cs_debug bugged with scopes?
 
 Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+
+## How to make a campath?
+
+See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow examples|Source:mirv_campath#workflow-examples]] listed there.)
 
 ## Why doesn't the fov changes on my campaths?
 
