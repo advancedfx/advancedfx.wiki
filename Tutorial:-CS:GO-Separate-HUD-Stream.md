@@ -1,4 +1,4 @@
-How to separate the HUD from game footage and composite it again.
+How to separate the HUD from the game footage and composite it again.
 
 ## Video Tutorials
 
