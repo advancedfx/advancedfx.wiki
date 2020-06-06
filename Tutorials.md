@@ -153,21 +153,23 @@ How to separate the HUD from the game footage and composite it again in AE/Vegas
 
 ## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
 
-## Using depth maps in AE
-
-By fuze
-https://www.youtube.com/watch?v=WeWXWMgp-CA
-
 ## Recording streams and depth effects in After Effects
 
-By fuze
+By fuze<br>
 https://www.youtube.com/watch?v=4LVBlvzurcc
+
+## Using depth maps in AE
+
+By fuze<br>
+https://www.youtube.com/watch?v=WeWXWMgp-CA
 
 ## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
 
 ## [[How to change demos from day to night as of early 2017]]
 
 ## [[CS:GO POV weapon only stream]]
+
+How to make a matte stream with only the viewmodel.
 
 ## CS:GO ReShade with HLAE
 
