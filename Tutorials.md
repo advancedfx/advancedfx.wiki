@@ -7,6 +7,7 @@
 * [Remove nametags](#remove-nametags)
 * [Remove black smoke from molotovs](#remove-black-smoke-from-molotovs)
 * [Wallhack config](#wallhack-config-csgo)
+* [Blood removal config](#blood-removal-config)
 * [(CS:GO) Remove x-ray and caster camera / x-ray control](#csgo-remove-xray-and-caster-camera--xray-control)
 * [Hide endgame scoreboard](#hide-endgame-scoreboard)
 * [Fix crouch height in old CS:GO demos](#fix-crouch-height-in-old-csgo-demos)
@@ -26,7 +27,6 @@
 * [(CS:GO) ReShade with HLAE](#csgo-reshade-with-hlae)
 * [Recording streams and depth effects in After Effects](#recording-streams-and-depth-effects-in-after-effects)
 * [Using depth maps in After Effects](#using-depth-maps-in-ae)
-* [Blood removal config](#blood-removal-config)
 * [(SFM) How to import models, cameras, maps and attach custom models to players](#sfm-how-to-import-models-cameras-maps-and-attach-custom-models-to-players)
 * [Spectactor smooth](#tutorial-spectator-smooth)
 * [(CS:GO) Changing x-ray colour](#csgo-changing-x-ray-color)
@@ -87,6 +87,10 @@ mirv_streams edit streamName actionFilter addEx name=particle/particle_flares/pa
 ## Wallhack config (CS:GO)
 
 For CS:GO you can enable wallhack by using `exec afx/wh` in console and following the instructions printed in the console. Works best with GOTV demos.
+
+## Blood removal config
+
+https://twitter.com/MolenTV/status/1134400694335791105
 
 ## (CS:GO) Remove xray and caster camera / xray control:
 
@@ -194,10 +198,6 @@ https://www.youtube.com/watch?v=4LVBlvzurcc
 
 By fuze<br>
 https://www.youtube.com/watch?v=WeWXWMgp-CA
-
-## Blood removal config
-
-https://twitter.com/MolenTV/status/1134400694335791105
 
 ## [[SFM: How to import models, cameras, maps, and attach custom models to players]]
 
