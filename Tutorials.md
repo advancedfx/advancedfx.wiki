@@ -1,7 +1,19 @@
 **Beginner's section**
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
 * [Smoother demos](#Smoother-demos)
-* _Work in progress!_
+* [(CS:GO) Flash removal](#csgo-flash-removal)
+* [(CS:GO) Disable distance fading of props](#csgo-disable-distance-fading-of-props)
+* [Remove graffiti](#remove-graffiti)
+* [Remove nametags](#remove-nametags)
+* [Remove black smoke from molotovs](#remove-black-smoke-from-molotovs)
+* [Wallhack config](#wallhack-config-csgo)
+* [(CS:GO) Remove x-ray and caster camera / x-ray control](#csgo-remove-xray-and-caster-camera--xray-control)
+* [Hide endgame scoreboard](#hide-endgame-scoreboard)
+* [Fix crouch height in old CS:GO demos](#fix-crouch-height-in-old-csgo-demos)
+* [Fix CS:GO bomb plant brightness](#how-to-fix-csgo-bomb-plant-brightness)
+* [Fix CS:GO bomb plant spec lag / spin](#fix-csgo-bomb-plant-spec-lagspin-in-128-tick-gotv-demos)
+* [How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
+* [How to completely uninstall HLAE](#how-to-completely-uninstall-hlae)
 
 **Advanced section**
 * [(CS:GO) POV weapon only stream](#csgo-pov-weapon-only-stream)
