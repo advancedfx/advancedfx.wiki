@@ -6,9 +6,7 @@ This is useful in example used in the [[Smoother Demos|Source:Smoother Demos]] g
 
 Only Counter-Strike: Global Offensive is supported.
 
-# mirv_snd_timescale
-
-## mirv_snd_timescale _&lt;fValue&gt;_
+# mirv_snd_timescale _&lt;fValue&gt;_
 
 Forces the sound system to use the floating point value _&lt;fValue&gt;_ as time scale. Note that this command will ignore the demo speed, unlike host_timescale.
 
