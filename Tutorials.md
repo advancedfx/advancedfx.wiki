@@ -1,4 +1,4 @@
-**Beginner's section**
+### Beginner's section
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
 * [Smoother demos](#Smoother-demos)
 * [(CS:GO) Flash removal](#csgo-flash-removal)
@@ -16,7 +16,7 @@
 * [How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
 * [How to completely uninstall HLAE](#how-to-completely-uninstall-hlae)
 
-**Advanced section**
+### Advanced section
 * [(CS:GO) POV weapon only stream](#csgo-pov-weapon-only-stream)
 * [(CS:GO) Replace the sky](#tutorial-csgo-replace-sky-with-mirv_streams-on-nuke--inferno--train)
 * [How to use FFMPEG in HLAE](#how-to-use-ffmpeghlae-to-record-with-ready-to-use-config)
