@@ -27,7 +27,7 @@ Make sure you extracted _all_ files and folders from the latest HLAE download.
 * Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
 * _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
 * Start the game without HLAE once so that Steam has a chance to update the files, then try launching with HLAE again
-* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you have to sign out of the beta(s)
+* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
 
 ## Image injection failed / Launch failed
 
