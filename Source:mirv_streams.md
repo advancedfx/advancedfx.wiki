@@ -121,7 +121,7 @@ Here is a complete example how to record the streams set up above:
 First let's set the record name to _test_rec_ (default is _untitled_):<br />
 <tt>mirv_streams record name test_rec</tt>
 
-**Hint:** Alternatively you can set a full folderpath i.e. <tt>mirv_streams record name &quot;d:\myFolderPath&quot;</tt>
+**Hint:** Alternatively you can set a full folder path: <tt>mirv_streams record name &quot;D:\myFolderPath&quot;</tt>
 
 Now let's record:<br />
 <tt>host_framerate 60; host_timescale 0; [[mirv_snd_timescale|Source:mirv_snd_timescale]] 1; mirv_streams record start</tt>
