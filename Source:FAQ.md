@@ -7,6 +7,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
 * **Errors and problems**
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
+  * [Why can't I exec afx\wh or afx\updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
   * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
@@ -33,6 +34,11 @@ The following programs are known to cause problems with HLAE:
 Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
 # Frequently Asked Questions
+
+## Why can't I exec afx\wh or afx\updateWorkaround?
+
+1. [zip version] Make sure there are no special characters in the file path
+2. Make sure you use the latest HLAE version
 
 ## Is fov_cs_debug bugged with scopes?
 
