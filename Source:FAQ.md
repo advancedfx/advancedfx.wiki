@@ -8,6 +8,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
   * [Why can't I exec afx\wh or afx\updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
+  * [Why is my matte stream black?](#why-is-my-matte-stream-black)
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
   * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
@@ -39,6 +40,10 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 1. _[zip version]_ Make sure there are no special characters in the file path to HLAE
 2. Make sure you use the latest HLAE version
+
+## Why is my matte stream black?
+
+See the question / answer above (special characters in the file path)
 
 ## Is fov_cs_debug bugged with scopes?
 
