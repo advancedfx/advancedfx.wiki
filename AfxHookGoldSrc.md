@@ -38,7 +38,6 @@ Frequently asked questions and answers, tips and tricks can be found in the [[FA
 * **[[Tracking|GoldSrc:Tracking]] :** The tracking system allows you to automatically aim your camera on players and other objects.
 * **[[Zooming|GoldSrc:Zooming]] :** Covers various commands to get the action focused.
 * **[[Sampling System|GoldSrc:Sampling System]] :** Description of the sampling system.
-* **[[Links#Tutorials]] :** Links to tutorials in various languages.
 
 # Advanced Guides
 
@@ -54,7 +53,7 @@ Overview with short descriptions of the many available console commands. Since t
 
 * **[[HLTV border removal|GoldSrc:HLTV border removal]]**
 * **[[Demo Tools|GoldSrc:Demo Tools]]**<br />Describes the available demo (.dem) file tools (i.e. DemoCleanUp and DemoFix).
-* **[[Render Settings|GoldSrc:Render Settings]]**<br />Description of the launcher dialog's rendering settings. This can be helpful in case the captured images are broken or incomplete.
+* **[[Render Settings|GoldSrc:Render Settings]]**<br />Description of the launcher rendering settings. This can be helpful in case the captured images are broken or incomplete.
 * **[[DemoEdit|GoldSrc:DemoEdit]]**<br />(Not related to HLAE) Description of Valve's Demo Edit tool that allows to create Camera Paths.
 
 ## Tools by other developers:
