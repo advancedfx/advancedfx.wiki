@@ -37,7 +37,7 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 ## Why can't I exec afx\wh or afx\updateWorkaround?
 
-1. [zip version] Make sure there are no special characters in the file path
+1. _[zip version]_ Make sure there are no special characters in the file path
 2. Make sure you use the latest HLAE version
 
 ## Is fov_cs_debug bugged with scopes?
