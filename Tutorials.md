@@ -1,19 +1,19 @@
 ### Beginner's section
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
-* [Smoother demos](#Smoother-demos)
+* [(CS:GO) Smoother demos](#Smoother-demos)
 * [(CS:GO) Flash removal](#csgo-flash-removal)
 * [(CS:GO) Disable distance fading of props](#csgo-disable-distance-fading-of-props)
-* [Remove graffiti](#remove-graffiti)
-* [Remove nametags](#remove-nametags)
-* [Remove black smoke from molotovs](#remove-black-smoke-from-molotovs)
-* [Wallhack config](#wallhack-config-csgo)
-* [Blood removal config](#blood-removal-config)
+* [(CS:GO) Remove graffiti](#remove-graffiti)
+* [(CS:GO) Remove nametags](#remove-nametags)
+* [(CS:GO) Remove black smoke from molotovs](#remove-black-smoke-from-molotovs)
+* [(CS:GO) Wallhack config](#wallhack-config-csgo)
+* [(CS:GO) Blood removal config](#blood-removal-config)
 * [(CS:GO) Remove x-ray and caster camera / x-ray control](#csgo-remove-xray-and-caster-camera--xray-control)
-* [Hide endgame scoreboard](#hide-endgame-scoreboard)
+* [(CS:GO) Hide endgame scoreboard](#hide-endgame-scoreboard)
 * [Fix crouch height in old CS:GO demos](#fix-crouch-height-in-old-csgo-demos)
 * [Fix CS:GO bomb plant brightness](#how-to-fix-csgo-bomb-plant-brightness)
 * [Fix CS:GO bomb plant spec lag / spin](#fix-csgo-bomb-plant-spec-lagspin-in-128-tick-gotv-demos)
-* [How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
+* [(CS:GO) How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
 * [How to completely uninstall HLAE](#how-to-completely-uninstall-hlae)
 
 ### Advanced section
@@ -41,7 +41,7 @@ Basic guide aimed at beginners, on how to use HLAE to record your first stream.
 
 A few commands and methods to use to reduce lag in demos.
 
-## (CS:GO) Flash Removal
+## Flash Removal
 
 ```
 mirv_cvar_unhide_all
@@ -58,7 +58,7 @@ If you want to bind them to a key use this:
 
 Pressing the key will toggle flashes off/on.
 
-## (CS:GO) Disable distance fading of props
+## Disable distance fading of props
 
 ```
 sv_cheats 1
@@ -84,7 +84,7 @@ mirv_streams edit streamName actionFilter addEx name=particle/particle_flares/pa
 mirv_streams edit streamName actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw
 ```
 
-## Wallhack config (CS:GO)
+## Wallhack config
 
 For CS:GO you can enable wallhack by using `exec afx/wh` in console and following the instructions printed in the console. Works best with GOTV demos.
 
@@ -92,7 +92,7 @@ For CS:GO you can enable wallhack by using `exec afx/wh` in console and followin
 
 https://twitter.com/MolenTV/status/1134400694335791105
 
-## (CS:GO) Remove xray and caster camera / xray control:
+## Remove xray and caster camera / xray control:
 
 ```
 mirv_cvar_unhide_all
