@@ -35,7 +35,7 @@
 
 ## [[Your first recording in CS:GO]]
 
-Basic (text) guide aimed at beginners.
+Basic guide aimed at beginners, on how to use HLAE to record your first stream.
 
 ## [[Smoother demos|Source:Smoother Demos]]
 
