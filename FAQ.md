@@ -4,8 +4,8 @@
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
-  * [How to install/uninstall HLAE?](#how-to-install--uninstall-hlae)
-  * [Does it work on Windows Vista/7?](#does-it-work-on-windows-vista--windows-7)
+  * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
+  * [Does it work on Windows Vista / 7?](#does-it-work-on-windows-vista--windows-7)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
 * **Game (engine) specific problems**
