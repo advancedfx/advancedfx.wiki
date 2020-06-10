@@ -2,7 +2,6 @@
 
 **Table of Contents**
 * [About](#about)
-* [Download and Installation](#download-and-installation)
 * [Features](#features)
 * [Command list](#commands)
 * [Tutorials](#tutorials)
@@ -20,14 +19,6 @@
 # About
 
 One of the hooks for HLAE is AfxHookSource, which is targeted at Source (1) engine (mainly CS:GO) movie making. The supported Source engine games are listed on this page, however you can try any Source engine game not listed too and tell us the results.
-
-# Download and Installation
-
-## Via Installer (recommended)
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method also installs FFMPEG for you. To update an existing HLAE installation, simply run the latest HLAE_setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
-
-## Portable Installation
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract FFMPEG if they want to use that feature.
 
 # Features
 
