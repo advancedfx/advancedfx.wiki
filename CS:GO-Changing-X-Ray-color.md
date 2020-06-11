@@ -19,6 +19,8 @@ mirv_streams edit blast actionFilter add "dev/glow_color" blastGlow
 mirv_streams preview blast
 
 mirv_fix selectedPlayerGlow 0 // disable glowing of selected player.
+
+glow_outline_width 3 // It's recommended to lower glow_outline_width from 6 to 3.
 ```
 
 ## Edit Panorama UI / other game files
