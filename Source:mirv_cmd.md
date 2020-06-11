@@ -13,7 +13,7 @@ mirv_cmd save "test.xml"
 mirv_cmd load "test.xml"
 ```
 
-Files are stored relative to csgo.exe folder.
+Files are stored relative to the game .exe folder.
 
 ## Animated commands / command curves
 
