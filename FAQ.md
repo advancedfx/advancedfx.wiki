@@ -1,13 +1,13 @@
 **Table of Contents**
-* **General problems**
-  * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
-  * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
-  * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does it work on Windows Vista / 7?](#does-it-work-on-windows-vista--windows-7)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
+* **General problems**
+  * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
+  * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
+  * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
   * [Source](#source-engine)
   * [GoldSrc](#goldsrc-engine)
@@ -16,35 +16,11 @@
   * [Fixing broken .NET installations](#fixing-broken-net-installations)
 * [Getting help if nothing on this page helps](#getting-help)
 
-# General problems
-
-## Error when starting HLAE.exe
-
-Make sure you extracted _all_ files and folders from the latest HLAE download.
-
-## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
-
-* Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
-* _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
-* Start the game without HLAE once so that Steam has a chance to update the files, then try launching with HLAE again
-* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
-
-## Image injection failed / Launch failed
-
-This is usually caused by anti-cheats or sometimes anti-virus software.
-
-The following programs are known to cause problems with HLAE:
-- ChallengeMe.gg anti-cheat client
-- Faceit anti-cheat
-- Comodo Cloud anti-virus
-
-Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
-
 # Frequently Asked Questions
 
 ## How to install / uninstall HLAE?
 
-Two methods to install:
+There are two methods to install:
 
 1. **Via installer (recommended)**<br>
 [Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method also installs FFMPEG for you. To update an existing HLAE installation, simply run the latest HLAE_setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
@@ -69,6 +45,30 @@ HLAE will force `-insecure` when launching a game, which prevents you from joini
 ## Do I have to keep HLAE updated?
 
 That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update could break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
+
+# General problems
+
+## Error when starting HLAE.exe
+
+Make sure you extracted _all_ files and folders from the latest HLAE download.
+
+## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
+
+* Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
+* _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
+* Start the game without HLAE once so that Steam has a chance to update the files, then try launching with HLAE again
+* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
+
+## Image injection failed / Launch failed
+
+This is usually caused by anti-cheats or sometimes anti-virus software.
+
+The following programs are known to cause problems with HLAE:
+- ChallengeMe.gg anti-cheat client
+- Faceit anti-cheat
+- Comodo Cloud anti-virus
+
+Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
 
 # Game (engine) specific problems
 
