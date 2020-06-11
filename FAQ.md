@@ -50,7 +50,7 @@ That depends. If your current version is working as intended, and you don't need
 
 ## Error when starting HLAE.exe
 
-Make sure you extracted _all_ files and folders from the latest HLAE download.
+_[zip version]_ Make sure you extracted _all_ files and folders from the latest HLAE download.
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
 
