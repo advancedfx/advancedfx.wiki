@@ -20,6 +20,9 @@ When the level/map has changed write `tv_record [nameofdemo]` in the developer c
 *(The .dem GOTV demo file will be stored in your default csgo directory)*
 
 ## 6.
+It's recommended to do a round restart if you only intend to record one round:<br>
+`mp_restartgame 1`
+
 You can now do whatever you want until you're done with the actions that you wanted to record.
 
 ## 7.
