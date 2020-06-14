@@ -1,6 +1,6 @@
 # [[General FAQ|FAQ]]
 
-This FAQ is Source Engine (i.e. Counter-Strike: Global Offensive) specific, the general [[FAQ can be found here|FAQ]].
+This FAQ is Source Engine (i.e. CS:GO) specific, the general [[FAQ can be found here|FAQ]].
 
 **Table of Contents**
 * [New user](#new-user)
