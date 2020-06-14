@@ -1,6 +1,6 @@
 # [[General FAQ|FAQ]]
 
-This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general [[FAQ can be found here|FAQ]].
+This FAQ is Source Engine (i.e. Counter-Strike: Global Offensive) specific, the general [[FAQ can be found here|FAQ]].
 
 **Table of Contents**
 * [New user](#new-user)
@@ -19,7 +19,7 @@ This FAQ is Source (i.e. Counter-Strike: Global Offensive) specific, the general
 
 # New user
 
-If you are new to AfxHookSource we recommend starting here:<br> [[AfxHookSource]]
+If you are new to HLAE or the AfxHookSource hook, we recommend starting here:<br> [[AfxHookSource]]
 
 # Errors and problems
 
@@ -67,8 +67,8 @@ You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 o
 
 # [[Source:Commands]]
 
-A list of commands unique to HLAE.
+A list of commands unique to the AfxHookSource hook.
 
 # [[Tutorials]]
 
-A list of tutorials of varying difficulties.
+A list of tutorials covering various workflows.
