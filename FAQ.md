@@ -44,13 +44,13 @@ HLAE will force `-insecure` when launching a game, which prevents you from joini
 
 ## Do I have to keep HLAE updated?
 
-That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update could break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
+That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update can break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
 
 # General problems
 
 ## Error when starting HLAE.exe
 
-_[zip version]_ Make sure you extracted _all_ files and folders from the latest HLAE download.
+If you are using the portable/zip version of HLAE, make sure to extract the entire contents of the archive and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
 
@@ -58,6 +58,7 @@ _[zip version]_ Make sure you extracted _all_ files and folders from the latest 
 * _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
 * Start the game without HLAE once so that Steam has a chance to update the files, then try launching with HLAE again
 * Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
+* Verify that your CS:GO installation is not corrupted by clicking _Verify Integrity of Game Files_ under the _Local Files_ tab of the games properties.
 
 ## Image injection failed / Launch failed
 
@@ -95,4 +96,4 @@ Since the offline mode seems to be broken in CS:GO as well, for movie production
 
 # Getting help
 
-In case nothing of this helps, you can contact us on Discord or Github:<br> https://www.advancedfx.org/support/
+In case nothing of this helps, you can contact us on Discord or GitHub:<br> https://www.advancedfx.org/support/
