@@ -96,4 +96,4 @@ Since the offline mode seems to be broken in CS:GO as well, for movie production
 
 # Getting help
 
-In case nothing of this helps, you can contact us on Discord or GitHub:<br> https://www.advancedfx.org/support/
+In case none of this helps, you can contact us on Discord or GitHub:<br> https://www.advancedfx.org/support/
