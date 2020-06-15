@@ -236,16 +236,16 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 `attachCommands [...]`<br>
 `detachCommands [...]`<br>
-`drawHud [...]`<br>
-`drawViewModel [...]`<br>
-`forceBuildingCubeMaps [...]`<br>
-`captureType [...]`<br>
-`doBloomAndToneMapping [...]`<br>
-`doDepthOfField [...]`
+`drawHud -1|0|1`<br>
+`drawViewModel -1|0|1`<br>
+`forceBuildingCubeMaps 0|1`<br>
+`captureType normal|depth24|depth24ZIP|depthF|depthFZIP`<br>
+`doBloomAndToneMapping default|0|1`<br>
+`doDepthOfField default|0|1`
 
 **Record properties**
 
-`record [...]`<br>
+`record 0|1`<br>
 `settings [...]`
 
 **BaseFx properties** (these apply to all streams **except** normal streams!)
