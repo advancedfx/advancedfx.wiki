@@ -252,38 +252,40 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 `picker [...]`<br>
 `actionFilter [...]`<br>
-`clientEffectTexturesAction [...]`<br>
-`worldTexturesAction [...]`<br>
-`skyBoxTexturesAction [...]`<br>
-`staticPropTexturesAction [...]`<br>
-`cableAction [...]`<br>
-`playerModelsAction [...]`<br>
-`weaponModelsAction [...]`<br>
-`statTrakAction [...]`<br>
-`shellModelsAction [...]`<br>
-`otherModelsAction [...]`<br>
-`decalTexturesAction [...]`<br>
-`effectsAction [...]`<br>
-`shellParticleAction [...]`<br>
-`otherParticleAction [...]`<br>
-`stickerAction [...]`<br>
-`errorMaterialAction [...]`<br>
-`otherAction [...]`<br>
-`writeZAction [...]`<br>
+`clientEffectTexturesAction <actionName>`<br>
+`worldTexturesAction <actionName>`<br>
+`skyBoxTexturesAction <actionName>`<br>
+`staticPropTexturesAction <actionName>`<br>
+`cableAction <actionName>`<br>
+`playerModelsAction <actionName>`<br>
+`weaponModelsAction <actionName>`<br>
+`statTrakAction <actionName>`<br>
+`shellModelsAction <actionName>`<br>
+`otherModelsAction <actionName>`<br>
+`decalTexturesAction <actionName>`<br>
+`effectsAction <actionName>`<br>
+`shellParticleAction <actionName>`<br>
+`otherParticleAction <actionName>`<br>
+`stickerAction <actionName>`<br>
+`errorMaterialAction <actionName>`<br>
+`otherAction <actionName>`<br>
+`writeZAction <actionName>`<br>
 `devAction [...]` // Readonly<br>
 `otherEngineAction [...]` // Readonly<br>
 `otherSpecialAction [...]` // Readonly<br>
-`clear [...]`<br>
-`clearBeforeHud [...]`<br>
-`vguiAction [...]`<br>
-`depthVal [...]`<br>
-`depthValMax [...]`<br>
-`drawZ [...]`<br>
-`drawZMode [...]`<br>
-`smokeOverlayAlphaFactor [...]`<br>
-`shouldForceNoVisOverride [...]`<br>
-`debugPrint [...]`<br>
+`clear 0|1`<br>
+`clearBeforeHud none|black|white`<br>
+`vguiAction <actionName>`<br>
+`depthVal <fValue>`<br>
+`depthValMax <fValue>`<br>
+`drawZ none|gray|rgb`<br>
+`drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
+`smokeOverlayAlphaFactor <fValue>`<br>
+`shouldForceNoVisOverride 0|1`<br>
+`debugPrint 0|1`<br>
 `invalidateMap`
+
+`<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mirv_streams actions`
 
 # Related tutorials
 
