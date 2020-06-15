@@ -19,6 +19,7 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
 * [Quick viewmodel matte](#quick-viewmodel-matte)
 * [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video)
 * [Sampling system](#sampling-system)
+* [Stream properties reference list](#stream-properties-reference-list)
 * [Related tutorials](#related-tutorials)
 
 # Supported Games
@@ -226,6 +227,63 @@ host_framerate 1200; mirv_streams record start
 mirv_streams record end; host_framerate 0
 ```
 Please avoid cascading samplers for now, since that will probably cause problems, since HLAE will refuse to allocate more than 3 image buffers at the same time and just lock up waiting for a buffer to get available.
+
+# Stream properties reference list
+
+These are all the stream properties that can be edited with `mirv_streams edit <streamName>`
+
+**RenderView properties**
+
+`attachCommands [...]`<br>
+`detachCommands [...]`<br>
+`drawHud [...]`<br>
+`drawViewModel [...]`<br>
+`forceBuildingCubeMaps [...]`<br>
+`captureType [...]`<br>
+`doBloomAndToneMapping [...]`<br>
+`doDepthOfField [...]`
+
+**Record properties**
+
+`record [...]`<br>
+`settings [...]`
+
+**BaseFx properties** (these apply to all streams **except** normal streams!)
+
+`picker [...]`<br>
+`actionFilter [...]`<br>
+`clientEffectTexturesAction [...]`<br>
+`worldTexturesAction [...]`<br>
+`skyBoxTexturesAction [...]`<br>
+`staticPropTexturesAction [...]`<br>
+`cableAction [...]`<br>
+`playerModelsAction [...]`<br>
+`weaponModelsAction [...]`<br>
+`statTrakAction [...]`<br>
+`shellModelsAction [...]`<br>
+`otherModelsAction [...]`<br>
+`decalTexturesAction [...]`<br>
+`effectsAction [...]`<br>
+`shellParticleAction [...]`<br>
+`otherParticleAction [...]`<br>
+`stickerAction [...]`<br>
+`errorMaterialAction [...]`<br>
+`otherAction [...]`<br>
+`writeZAction [...]`<br>
+`devAction [...]` // Readonly<br>
+`otherEngineAction [...]` // Readonly<br>
+`otherSpecialAction [...]` // Readonly<br>
+`clear [...]`<br>
+`clearBeforeHud [...]`<br>
+`vguiAction [...]`<br>
+`depthVal [...]`<br>
+`depthValMax [...]`<br>
+`drawZ [...]`<br>
+`drawZMode [...]`<br>
+`smokeOverlayAlphaFactor [...]`<br>
+`shouldForceNoVisOverride [...]`<br>
+`debugPrint [...]`<br>
+`invalidateMap`
 
 # Related tutorials
 
