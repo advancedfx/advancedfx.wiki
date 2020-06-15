@@ -41,7 +41,7 @@ bind "h" "localplayer"
 
 Some info can be found in the [HLAE 2.51.0 (2018-07-07T12:44Z) changelog here](https://github.com/advancedfx/advancedfx/releases/tag/v2.51.0).
 
-1) `mirv_deathmsg fake attackerId=4 victimId=5 weapon=ak47 headshot=1` // will make a death notice for the player with userID 4 killing the player with userId 5 with an headshot from ak47, will only work if one death message has been shown already.
+1) `mirv_deathmsg fake attackerId=4 victimId=5 weapon=ak47 headshot=1` // will make a death notice for the player with userID 4 killing the player with userId 5 with a headshot from ak47, will only work if one death message has been shown already.
 2) `mirv_deathmsg localPlayer xTrace` // sets the current POV player as localPlayer by their XUID.
 3) `mirv_deathmsg lifeTime 100.5` // sets the next default death notice life time to 100.5 seconds, to clear notices set `mirv_deathmsg lifeTime default` (or even 0) and jump back to i.e. round start.
 4) `mirv_deathmsg lifeTimeMod 1.0` // sets the next default death notice life time multiplier for local player time 1.
