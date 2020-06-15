@@ -230,7 +230,7 @@ Please avoid cascading samplers for now, since that will probably cause problems
 
 # Stream properties reference list
 
-These are all the stream properties that can be edited with `mirv_streams edit <streamName>`
+These are all the stream properties that can be edited with `mirv_streams edit <streamName>` including their possible values / parameters.
 
 **RenderView properties**
 
@@ -250,8 +250,10 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 **BaseFx properties** (these apply to all streams **except** normal streams!)
 
-`picker [...]`<br>
-`actionFilter [...]`<br>
+Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mirv_streams actions`
+
+`picker [...]` // accesses the picker tool, see [related tutorials below](#related-tutorials)<br>
+`actionFilter [...]` // somewhat related to the picker tool<br>
 `clientEffectTexturesAction <actionName>`<br>
 `worldTexturesAction <actionName>`<br>
 `skyBoxTexturesAction <actionName>`<br>
@@ -284,8 +286,6 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 `shouldForceNoVisOverride 0|1`<br>
 `debugPrint 0|1`<br>
 `invalidateMap`
-
-`<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mirv_streams actions`
 
 # Related tutorials
 
