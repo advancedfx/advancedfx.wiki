@@ -157,7 +157,8 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * 2: Go to: Object -> Relations -> Make single user -> Object & data
 ![MakeSingleUser](https://user-images.githubusercontent.com/30211694/85177810-2c2ca180-b27d-11ea-80d3-07ce4fa36f41.png)
 * 3: Export with the recommended settings
-![](https://user-images.githubusercontent.com/30211694/71773950-8bfced80-2f66-11ea-9ab2-717e866e9df5.png)
+
+![Export](https://user-images.githubusercontent.com/30211694/71773950-8bfced80-2f66-11ea-9ab2-717e866e9df5.png)
 
 ### 4.1.1 Export to e.g. Unreal Engine 4
 * 1: Select the armature of one character, weapon or grenade,
