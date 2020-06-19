@@ -10,10 +10,4 @@ Download from the official page: https://www.advancedfx.org/download/
 
 # [[History|HLAE History]]
 
-# Team
-
-The team description can be found in the [readme.txt](https://github.com/ripieces/advancedfx/blob/master/resources/readme.txt).
-
-# Credits
-
-The credits can be found in the [readme.txt](https://github.com/ripieces/advancedfx/blob/master/resources/readme.txt).
+# [Credits](https://www.advancedfx.org/credits)
