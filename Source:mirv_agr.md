@@ -153,15 +153,19 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 ## 4.1 Export
 * For the export of your AGR to other 3D programs you need following settings:
 
+* 1: Select everything (Shortcut: CTRL + A)
+* 2: Go to: Object -> Relations -> Make single user -> Object & data
+![MakeSingleUser](https://user-images.githubusercontent.com/30211694/85177810-2c2ca180-b27d-11ea-80d3-07ce4fa36f41.png)
+* 3: Export with the recommended settings
 ![](https://user-images.githubusercontent.com/30211694/71773950-8bfced80-2f66-11ea-9ab2-717e866e9df5.png)
 
 ### 4.1.1 Export to e.g. Unreal Engine 4
-*1: Select the armature of one character, weapon or grenade,
-*2: Export with <tt>Selected Objects</tt>,
+* 1: Select the armature of one character, weapon or grenade,
+* 2: Export with <tt>Selected Objects</tt>,
 
 ![Export settings](https://user-images.githubusercontent.com/30211694/81882774-d71db180-9593-11ea-818c-7231943cc87b.png)
 
-*3: Repeat step 1 and 2, til you are done with every single character, weapon or grenade.
+* 3: Repeat step 1 and 2, til you are done with every single character, weapon or grenade.
 
 
 ## 4.2 Import and Export w/ [Darkhandrob's CSGO-AGR-Import-Export-FBX script](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX)
