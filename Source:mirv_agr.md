@@ -75,7 +75,7 @@ Please choose the right script versions here:
 Requires Blender 2.8 or later:
 - [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/)
 - [Blender Source Tools 3.0.3](http://steamreview.org/BlenderSourceTools)
-- [Blender Source Tools 3.1.0 Test version](https://github.com/Devostated/BlenderSourceTools/releases/tag/AGR) - Disables collection creation for cleaner project files.
+- [Blender Source Tools 3.1.0 Test version](https://github.com/Devostated/BlenderSourceTools/releases/) - Disables collection creation for cleaner project files.
 
 # Example (CSGO)
 
