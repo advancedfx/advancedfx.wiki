@@ -18,7 +18,7 @@ Forces the sound system to use the floating point value _&lt;fValue&gt;_ as time
 
 <tt>mirv_snd_timescale 2</tt> // plays the sound in twice the normal speed
 
-<tt>mirv_snd_timescale 0</tt> // mutes the audio (if host_timescale is also set to 0)
+<tt>mirv_snd_timescale 0</tt> // mutes the audio
 
 # mirv_snd_timescale default
 
