@@ -1,9 +1,10 @@
 **Table of Contents**
 * **Frequently Asked Questions**
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
-  * [Does it work on Windows Vista / 7?](#does-it-work-on-windows-vista--windows-7)
+  * [Does HLAE work on Windows Vista / 7?](#does-HLAE-work-on-windows-vista--windows-7)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
+  * [What is FFMPEG?](#what-is-ffmpeg)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
@@ -32,7 +33,7 @@ There are two methods to install:
 
 See this guide: [[How-to-completely-uninstall-HLAE]]
 
-## Does it work on Windows Vista / Windows 7?
+## Does HLAE work on Windows Vista / Windows 7?
 
 Yes, both 32bit and 64bit versions. Just make sure to run HLAE and Steam with the same user account and access rights!
 
@@ -45,6 +46,10 @@ HLAE will force `-insecure` when launching a game, which prevents you from joini
 ## Do I have to keep HLAE updated?
 
 That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update can break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
+
+## What is FFMPEG?
+
+https://ffmpeg.org/about.html - combined with HLAE, it lets you record straight to video files instead of the classic method of recording raw image sequences.
 
 # General problems
 
