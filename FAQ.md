@@ -49,7 +49,7 @@ That depends. If your current version is working as intended, and you don't need
 
 ## What is FFMPEG?
 
-https://ffmpeg.org/about.html - combined with HLAE, it lets you record straight to video files instead of the classic method of recording raw image sequences.
+https://ffmpeg.org/about.html - combined with HLAE, it lets you record straight to customizable video files instead of the classic method of recording raw image sequences. Currently it's limited to CS:GO only.
 
 # General problems
 
