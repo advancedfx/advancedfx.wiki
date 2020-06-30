@@ -192,10 +192,14 @@ mirv_streams edit vmm depthValMax 15 // note shells ejected are further away, be
 
 # FFMPEG image stream encoding (to video):
 
-First follow the instructions in `ffmpeg/readme.advancedfx.txt` (in HLAE folder) to install FFMPEG for HLAE.
+### How to install FFMPEG
 
+_[zip version]_ Follow the instructions in `ffmpeg/readme.advancedfx.txt` in the HLAE folder.
+
+_[Setup/installer version]_ The HLAE installer has an option to install ffmpeg for you.
+
+### Example usage
 ```
-// Example usage:
 host_framerate 120
 mirv_streams add normal norm
 mirv_streams edit norm settings afxFfmpegYuv420p
@@ -208,13 +212,13 @@ mirv_streams record end
 
 Hint: You can add custom profiles / see the other default profiles by using the mirv_streams settings command.
 
-Notice: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can only handle the latter.
+Note: Many video programs and browsers can not decode the depth streams, because they are "monochromatic rgb". Also **we recommend afxFfmpeg over afxFfmpegYuv420p, both are lossy**, but the former has better color quality, while many programs and browsers can only handle the latter.
 
 
 # Sampling System
 There is a default 30 down-sampler setting named afxSampler30 in afxSettings. If you want to change settings (e.g. output fps, please add a new sampler using `mirv_streams settings add [...]` and edit that one.
 
-Example usage:
+### Example usage
 ```
 mirv_streams settings edit afxSampler30 settings afxClassic // if you have FFMPEG installed for HLAE, you can use one of those settings (e.g. afxFfmpegYuv420p) instead of afxClassic
 mirv_streams settings edit afxDefault settings afxSampler30
