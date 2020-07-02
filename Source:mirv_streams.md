@@ -196,7 +196,7 @@ mirv_streams edit vmm depthValMax 15 // note shells ejected are further away, be
 
 _[zip version]_ Follow the instructions in `ffmpeg/readme.advancedfx.txt` in the HLAE folder.
 
-_[Setup/installer version]_ The HLAE installer has an option to install ffmpeg for you.
+_[Setup version]_ The HLAE installer has an option to install ffmpeg for you.
 
 ### Example usage
 ```
