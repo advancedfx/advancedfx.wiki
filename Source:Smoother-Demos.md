@@ -1,6 +1,6 @@
 # Smoother Demos
 
-**Requires HLAE 2.25 or newer!**
+**Disclaimer**: _This tutorial is aimed at CS:GO and may not work for other Source-based games._
 
 ## 1.
 
