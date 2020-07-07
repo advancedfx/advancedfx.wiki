@@ -1,6 +1,6 @@
-# Smoother Demos
+**This tutorial is aimed at CS:GO and will not work for other games.**
 
-**Disclaimer**: _This tutorial is aimed at CS:GO and may not work for other Source-based games._
+# Smoother Demos in CS:GO
 
 ## 1.
 
