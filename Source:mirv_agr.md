@@ -153,7 +153,7 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 ## 4.1 Export
 * For the export of your AGR to other 3D programs you need following settings:
 
-* 1: Select everything (Shortcut: CTRL + A)
+* 1: Select everything (Shortcut: A)
 * 2: Go to: Object -> Relations -> Make single user -> Object & data
 ![MakeSingleUser](https://user-images.githubusercontent.com/30211694/85177810-2c2ca180-b27d-11ea-80d3-07ce4fa36f41.png)
 * 3: Export with the recommended settings
