@@ -8,12 +8,12 @@ Sets the fov scaling. Default is alienSwarm (which CS:GO uses).
 
 # forceViewOverride
 
-`mirv_cfg forceViewOverride 0|1`
+`mirv_cfg forceViewOverride 0|1` // 1 is default
 
 If to force the view override onto the local player, can fix a few bugs (CS:GO only).
 
 # viewOverrideReset
 
-`mirv_cfg viewOverrideReset 0|1`
+`mirv_cfg viewOverrideReset 0|1` // 1 is default
 
 If to reset roll to 0 and fov to 90 (unscaled) after ending a view override (CS:GO only).
