@@ -2,7 +2,6 @@ This is a list of things that are still missing from documentation:
 
 ## Commands
 
-* [[mirv_camio|Source:mirv_camio]]
 * [[mirv_cfg|Source:mirv_cfg]]
 * [[mirv_exec|Source:mirv_exec]]
 * [[mirv_pgl|Source:mirv_pgl]]
