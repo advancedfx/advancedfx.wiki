@@ -4,7 +4,7 @@ Plug-ins for these can be found here: https://www.advancedfx.org/download/#tools
 
 # Supported Games
 
-All source games supported by AfxHookSource.
+All Source games supported by AfxHookSource.
 
 # Exporting camera data
 
