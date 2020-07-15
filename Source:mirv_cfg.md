@@ -1,4 +1,4 @@
-[Description needed?]
+Gives access to fov scaling and view settings.
 
 # fovScaling
 
