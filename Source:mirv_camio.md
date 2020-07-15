@@ -16,8 +16,7 @@ All Source games supported by AfxHookSource.
 
 `mirv_camio import start <fileName>`
 
-`mirv_camio import end` // recommended to type even after the imported camera data has ended
-
+`mirv_camio import end` // stop / finish importing
 # See also
 
 * [[Source:mirv_camexport]]
