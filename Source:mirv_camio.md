@@ -1,4 +1,4 @@
-This command can import and export camera motion data (.cam files) to be used from / by third-party software such as Blender, After Effects and Cinema 4D.
+This command can import and export camera motion data (.cam files) to be used from / to third-party software such as Blender, After Effects and Cinema 4D.
 
 Plug-ins for these can be found here: https://www.advancedfx.org/download/#tools-hlae-camio
 
