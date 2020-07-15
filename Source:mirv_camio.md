@@ -1,4 +1,4 @@
-This command can import and export camera motion data (.cam files) to be used from / by third-party software such as Blender, After Effects etc.
+This command can import and export camera motion data (.cam files) to be used from / by third-party software such as Blender, After Effects and Cinema 4D.
 
 Plug-ins for these can be found here: https://www.advancedfx.org/download/#tools-hlae-camio
 
@@ -19,7 +19,7 @@ All Source games supported by AfxHookSource.
 `mirv_camio import end` // stop / finish importing
 # See also
 
-* [[Source:mirv_camexport]]
-* [[Source:mirv_camimport]]
-* [[Source:mirv_campath]]
+* [[mirv_camexport|Source:mirv_camexport]]
+* [[mirv_camimport|Source:mirv_camimport]]
+* [[mirv_campath|Source:mirv_campath]]
 * [[mirv_cfg|Source:mirv_cfg]] fovScaling
