@@ -4,7 +4,7 @@ Gives access to fov scaling and view settings.
 
 `mirv_cfg fovScaling default|none|alienSwarm`
 
-Sets the fov scaling. Default is alienSwarm (which CS:GO uses).
+Sets the fov scaling. Value `default` tries to detect the game when possible (will e.g. equal alienSwarm for CS:GO, while it can be different for other games).
 
 # forceViewOverride
 
