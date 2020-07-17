@@ -249,7 +249,7 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 **Record properties**
 
-`record 0|1`<br>
+`record 0|1` // whether to record the stream or not<br>
 `settings [...]`
 
 **BaseFx properties** (these apply to all streams **except** normal streams!)
