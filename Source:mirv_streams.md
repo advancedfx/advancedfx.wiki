@@ -234,7 +234,7 @@ Please avoid cascading samplers for now, since that will probably cause problems
 
 # Stream properties reference list
 
-These are all the stream properties that can be edited with `mirv_streams edit <streamName>` including their possible values / parameters.
+These are all the stream properties that can be edited with `mirv_streams edit <streamName>` including their possible values / parameters. A value of `-1` or `default` uses the default engine setting.
 
 **RenderView properties**
 
@@ -249,15 +249,15 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 **Record properties**
 
-`record 0|1` // whether to record the stream or not<br>
+`record 0|1` // _whether to record the stream or not_<br>
 `settings [...]`
 
 **BaseFx properties** (these apply to all streams **except** normal streams!)
 
 Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mirv_streams actions`
 
-`picker [...]` // accesses the picker tool, see [related tutorials below](#related-tutorials)<br>
-`actionFilter [...]` // somewhat related to the picker tool<br>
+`picker [...]` // _accesses the picker tool, see [related tutorials below](#related-tutorials)_<br>
+`actionFilter [...]` // _somewhat related to the picker tool_<br>
 `clientEffectTexturesAction <actionName>`<br>
 `worldTexturesAction <actionName>`<br>
 `skyBoxTexturesAction <actionName>`<br>
@@ -282,11 +282,11 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `clear 0|1`<br>
 `clearBeforeHud none|black|white`<br>
 `vguiAction <actionName>`<br>
-`depthVal <fValue>`<br>
-`depthValMax <fValue>`<br>
+`depthVal <fValue>` // _the minimum distance the depth will draw_<br>
+`depthValMax <fValue>` // _the maximum distance the depth will draw_<br>
 `drawZ none|gray|rgb`<br>
 `drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
-`smokeOverlayAlphaFactor <fValue>`<br>
+`smokeOverlayAlphaFactor <fValue>` // _multiplier of the smoke overlay effect (not the smoke itself)_<br>
 `shouldForceNoVisOverride 0|1`<br>
 `debugPrint 0|1`<br>
 `invalidateMap`
