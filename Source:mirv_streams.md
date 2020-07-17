@@ -282,8 +282,8 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `clear 0|1`<br>
 `clearBeforeHud none|black|white`<br>
 `vguiAction <actionName>`<br>
-`depthVal <fValue>` // _the minimum distance the depth will draw_<br>
-`depthValMax <fValue>` // _the maximum distance the depth will draw_<br>
+`depthVal <fValue>` // _adjusts the distance the depth will draw_<br>
+`depthValMax <fValue>` // _adjusts the distance the depth will draw_<br>
 `drawZ none|gray|rgb`<br>
 `drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
 `smokeOverlayAlphaFactor <fValue>` // _multiplier of the smoke overlay effect (not the smoke itself)_<br>
