@@ -250,7 +250,7 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 **Record properties**
 
 `record 0|1` // _whether to record the stream or not_<br>
-`settings [...]`
+`settings [...]` // _output settings, whether to record ffmpeg, sampling or an image sequence_
 
 **BaseFx properties** (these apply to all streams **except** normal streams!)
 
@@ -287,9 +287,9 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `drawZ none|gray|rgb`<br>
 `drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
 `smokeOverlayAlphaFactor <fValue>` // _multiplier of the smoke overlay effect (not the smoke itself)_<br>
-`shouldForceNoVisOverride 0|1`<br>
-`debugPrint 0|1`<br>
-`invalidateMap`
+`shouldForceNoVisOverride 0|1` // _overrides the engine visibility check which is useful for wallhack_<br>
+`debugPrint 0|1` // _prints debug info in the console_<br>
+`invalidateMap` // _invalidates the material map_
 
 # Related tutorials
 
