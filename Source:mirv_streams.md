@@ -138,7 +138,7 @@ If everything went well, you should now have the recorded image files and audio 
 
 _The actual accuracy is about 23 bits maximum. Depending on your graphics card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
-Then depth value of the OpenEXR files will be between the stream's depthVal and depthValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in 12/16 = 0.75 inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), the the distance is depthValMax or above.
+Then depth value of the OpenEXR files will be between the stream's depthVal and depthValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in 12/16 = 0.75 inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), then the distance is depthValMax or above.
 
 There are two methods to get high precision depth / OpenEXR support:
 
@@ -162,13 +162,13 @@ Enter the following lines into console:<br />
 
 If you want to have the OpenEXR files with ZIP compression (probably slower), then use <tt>depthFZIP</tt> instead of <tt>depthF</tt>.
 
-### OpenEXR depth stream - The oldschool way
+### OpenEXR depth stream - The old school way
 
 **This option is not available at the moment, due to the February 17th CS:GO update!**
 
 **Please note:**
 * When using this method *you need to disable any anti aliasing*, because that would cause unwanted artefacts with the colour coded depth information!
-* This oldschool method doesn't support alpha blending of depth values, it instead does a binary alpha test and either renders or discards the incoming pixels based on that.
+* This old school method doesn't support alpha blending of depth values, it instead does a binary alpha test and either renders or discards the incoming pixels based on that.
 
 First we tell HLAE to add a depth stream:<br />
 <tt>mirv_streams add depth mydepth24</tt><br />
@@ -282,8 +282,8 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `clear 0|1`<br>
 `clearBeforeHud none|black|white`<br>
 `vguiAction <actionName>`<br>
-`depthVal <fValue>` // _adjusts the distance the depth will draw_<br>
-`depthValMax <fValue>` // _adjusts the distance the depth will draw_<br>
+`depthVal <fValue>` // _adjusts the distance of the depth_<br>
+`depthValMax <fValue>` // _adjusts the distance of the depth_<br>
 `drawZ none|gray|rgb`<br>
 `drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
 `smokeOverlayAlphaFactor <fValue>` // _multiplier of the smoke overlay effect (not the smoke itself)_<br>
