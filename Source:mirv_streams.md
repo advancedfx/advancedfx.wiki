@@ -238,8 +238,8 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 
 **RenderView properties**
 
-`attachCommands [...]`<br>
-`detachCommands [...]`<br>
+`attachCommands [...]` // _commands executed before the stream is rendered, some may only work with `mat_queue_mode 0`_<br>
+`detachCommands [...]` // _commands executed after the stream is rendered_<br>
 `drawHud -1|0|1`<br>
 `drawViewModel -1|0|1`<br>
 `forceBuildingCubeMaps 0|1`<br>
