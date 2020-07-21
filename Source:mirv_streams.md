@@ -284,8 +284,8 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `vguiAction <actionName>`<br>
 `depthVal <fValue>` // _adjusts the distance of the depth_<br>
 `depthValMax <fValue>` // _adjusts the distance of the depth_<br>
-`drawZ none|gray|rgb`<br>
-`drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE`<br>
+`drawZ none|gray|rgb` // _use a special shader to draw the Z-(depth) buffer (does not support the HUD)_<br>
+`drawZMode inverse|linear|logE|pyramidalLinear|pyramidalLogE` // _mode to use for drawZ_<br>
 `smokeOverlayAlphaFactor <fValue>` // _multiplier of the smoke overlay effect (not the smoke itself)_<br>
 `shouldForceNoVisOverride 0|1` // _overrides the engine visibility check which is useful for wallhack_<br>
 `debugPrint 0|1` // _prints debug info in the console_<br>
