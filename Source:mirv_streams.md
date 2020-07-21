@@ -276,9 +276,9 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `errorMaterialAction <actionName>`<br>
 `otherAction <actionName>`<br>
 `writeZAction <actionName>`<br>
-`devAction [...]` // Readonly<br>
-`otherEngineAction [...]` // Readonly<br>
-`otherSpecialAction [...]` // Readonly<br>
+`devAction [...]` // _Readonly_<br>
+`otherEngineAction [...]` // _Readonly_<br>
+`otherSpecialAction [...]` // _Readonly_<br>
 `clear 0|1`<br>
 `clearBeforeHud none|black|white`<br>
 `vguiAction <actionName>`<br>
