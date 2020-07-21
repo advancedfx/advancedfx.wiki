@@ -2,7 +2,6 @@ This is a list of things that are still missing from documentation:
 
 ## Commands
 
-* [[mirv_pgl|Source:mirv_pgl]]
 * real fov option should be documented: https://github.com/advancedfx/advancedfx/commit/63541222f3d34cf1630358ae7fcd553becb413e2
 
 ## Changelogs
