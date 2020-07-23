@@ -1,4 +1,4 @@
-This command is for listing the entities known to the engine when the command is issued.
+This command is for listing the entities known to the engine when the command is executed.
 
 # Supported Games
 
@@ -8,7 +8,7 @@ Only Counter-Strike: Global Offensive is supported.
 
 When entered the command prints a line for each entity known. The first line contains the information about what is printed in each line, currently this mostly is:
 
-<tt>index (distance): className::enitityName</tt>
+<tt>index (distance): className::entityName</tt>
 
 Where
 * <tt>index</tt> is the entity index in the engine, which for example can be used with [[mirv_aim|Source:mirv_aim]]
