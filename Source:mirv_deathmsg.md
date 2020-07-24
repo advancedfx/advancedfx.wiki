@@ -1,7 +1,7 @@
 This command allows to filter death notifications and to control the death notification display time.
 
 **Table of Contents**
-* [Supported games](#supported-games)
+* [Supported Games](#supported-games)
 * [Script by Chet Jong](#script-by-chet-jong)
 * **Examples**
   * [The display time of death notices](#the-display-time-of-death-notifications)
@@ -13,7 +13,7 @@ This command allows to filter death notifications and to control the death notif
   * [More examples](#more-examples)
 * [More options](#more-options)
 
-# Supported games
+# Supported Games
 
 Only Counter-Strike: Global Offensive is supported!
 
