@@ -6,4 +6,4 @@ Counter-Strike: Global Offensive
 
 # Usage
 
-`mirv_exec <sCommandName> "<arg1>" ... "<argN>"` // Pass arguments `<arg1>` to `<argN>` to command named `<sCommandName>`, use `{QUOTE}` for ", `{` for {, `}` for }
+`mirv_exec <sCommandName> "<arg1>" ... "<argN>"` // Pass arguments `<arg1>` to `<argN>` to command named `<sCommandName>`, use `{QUOTE}` for ", `\{` for {, `\}` for }
