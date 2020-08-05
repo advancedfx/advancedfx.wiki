@@ -26,7 +26,7 @@ mirv_streams preview viewModel
 
 If you don't need the map fog (most official maps don't have fog), you can use the fogui to work around that problem, add these to your config.
 
-Add this to your config **if you don't need stickery anyway**:
+Add this to your config **if you don't need stickers anyway**:
 
 ```
 // This settings need to be one after the demo is loaded, since some can change with demo:
@@ -36,7 +36,7 @@ fog_start 1
 fog_end 1
 fog_override 1
 fog_hdrcolorscale 1
-fog_maxdensity 1
+fog_maxdensity 1 // if models are semi-transparent, try setting this to 2 or higher
 mirv_streams add matteEntity myMatte
 mirv_streams edit myMatte attachCommands "fog_enable 1"
 mirv_streams edit myMatte detachCommands "fog_enable 0"
@@ -53,7 +53,7 @@ fog_start 1
 fog_end 1
 fog_override 1
 fog_hdrcolorscale 1
-fog_maxdensity 1
+fog_maxdensity 1 // if models are semi-transparent, try setting this to 2 or higher
 mirv_streams add matteEntity myMatte
 mirv_streams add matteEntity vmMask
 mirv_streams edit vmMask attachCommands "fog_enable 1"
