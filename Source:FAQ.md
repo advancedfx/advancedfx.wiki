@@ -7,6 +7,7 @@ This FAQ is Source Engine (i.e. CS:GO) specific, the general [[FAQ can be found 
 * **Errors and problems**
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
+  * [How to fix laggy demos?](#how-to-fix-laggy--stuttering-demos)
   * [Why can't I exec afx\wh or afx\updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
   * [Why is my matte stream black?](#why-is-my-matte-stream-black)
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
@@ -35,6 +36,10 @@ The following programs are known to cause problems with HLAE:
 Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
 # Frequently Asked Questions
+
+## How to fix laggy / stuttering demos?
+
+See the [[smoother demos|Source:Smoother-Demos]] guide.
 
 ## Why can't I exec afx\wh or afx\updateWorkaround?
 
