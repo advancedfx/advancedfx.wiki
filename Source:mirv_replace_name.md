@@ -4,15 +4,25 @@ This command allows to replace names in the death notices and bottom bar, howeve
 
 Counter-Strike: Global Offensive
 
-# This page needs to be updated
+# Examples
 
-The most recent info can be found in the [HLAE 2.51.0 (2018-07-07T12:44Z) changelog here](https://github.com/advancedfx/advancedfx/releases/tag/v2.51.0).
+The user ID and XUID can be found with `mirv_listentities isPlayer=1`
+
+1. `mirv_replace_name filter add <userID> Name`
+2. `mirv_replace_name filter add x<XUID> "New name"`
+
+Without knowing a player's id you can use one of these commands:
+
+3. `mirv_replace_name filter add trace Name` // traces and uses the user ID of the spectated (POV) player
+4. `mirv_replace_name filter add xTrace "New name"` // traces and uses the XUID of the spectated (POV) player
+
+Enter `mirv_replace_name filter` in the console to get more help.
 
 # Old method
 
-`mirv_replace_name <userID> Name` or `mirv_replace_name <userID> "Example name"` when using spaces in names.
+The user ID can be found with `mirv_listentities isPlayer=1`
 
-The user id can be found with `mirv_listentities isPlayer=1`
+`mirv_replace_name <userID> Name` or `mirv_replace_name <userID> "Example name"` when using spaces in names.
 
 # See also
 
