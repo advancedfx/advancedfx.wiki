@@ -10,6 +10,8 @@ Delete the files that were extracted (if you extracted them into an empty folder
 
 ## Removing stored HLAE settings
 
+_Aimed at those who use the zip version, as the uninstaller offers the option to delete this folder._
+
 Open the file explorer and type `%AppData%` in the file path, you should see a HLAE folder there with an .xml file in it. The full path should be something like: `C:\Users\<username>\AppData\Roaming\HLAE`
 
 The file inside that folder stores the HLAE launch settings for the game(s) you have injected HLAE into. Delete the folder if you wish.
