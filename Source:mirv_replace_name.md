@@ -9,12 +9,14 @@ Counter-Strike: Global Offensive
 The user ID and XUID can be found with `mirv_listentities isPlayer=1`
 
 1. `mirv_replace_name filter add <userID> Name`
-2. `mirv_replace_name filter add x<XUID> "New name"`
+2. `mirv_replace_name filter add x<XUID> "Example name"`
 
 Without knowing a player's id you can use one of these commands:
 
 3. `mirv_replace_name filter add trace Name` // traces and uses the user ID of the spectated (POV) player
-4. `mirv_replace_name filter add xTrace "New name"` // traces and uses the XUID of the spectated (POV) player
+4. `mirv_replace_name filter add xTrace "Example name"` // traces and uses the XUID of the spectated (POV) player
+
+Note that the XUID is tied to a player's Steam account while their user ID depends on the demo. 
 
 Enter `mirv_replace_name filter` in the console to get more help.
 
