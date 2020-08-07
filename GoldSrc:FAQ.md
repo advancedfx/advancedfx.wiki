@@ -1,6 +1,6 @@
 # [[General FAQ|FAQ]]
 
-This FAQ is GoldSrc (Half-Life 1, Counter-Strike 1.6, ...) specifc, the general [[FAQ can be found here|FAQ]].
+This FAQ is GoldSrc (Half-Life 1, Counter-Strike 1.6, ...) specific, the general [[FAQ can be found here|FAQ]].
 
 # New user
 
@@ -28,7 +28,7 @@ Console message: <tt>MDT WARNING: Could not install all OpenGL extensions. Some 
 You are probably using a non-standard graphic driver and or tool (i.e. Nhancer) which is probably forcing the wrong OpenGl version (3.0 is way to new for CS, you can check that using [[__mirv_info|GoldSrc:__mirv_info]])
 
 **Solution**:<br />
-* make sure you are not forcing any specific OpenGl verison, CS 1.6 won't profit from anything newer than 1.3 anyways
+* make sure you are not forcing any specific OpenGl version, CS 1.6 won't profit from anything newer than 1.3 anyway
 * make sure that OpenGl extensions are not disabled (both CS 1.6 and HLAE use some extensions i.e. for multi-texturing)
 * if nothing helps reinstall the official NVIDIA/ATI driver
 
@@ -48,7 +48,7 @@ First find out the sub folder for your mod, i.e.
 * **czero** for Condition-Zero
 * **ns** for Natural Selection
 
-Now select **Custom** from the modifcation drop-down of HLAE's launcher dialog, which will enable the box to the right of it. Enter the folder name into the newly enabled box.
+Now select **Custom** from the modification drop-down of HLAE's launcher window, which will enable the box to the right of it. Enter the folder name into the newly enabled box.
 
 Next you have to chose the correct hl.exe game file:
 It's the one which is located in the folder where you found your mod's folder.
@@ -99,7 +99,7 @@ or b) Watch a HLTV demo first.
 
 If I don't do this the demo will hang whether or not using HLAE. When doing a) or b) first I can watch it fine with and without HLAE.
 
-You can do a) with HLAE, it will ask when you join the server (CREATE SERVER) for security reasons, but since listenservers don't have VAC you can savely join it without getting banned (mean reply the HLAE dialog with Yes upon create server). Do not join an internet server though, this might get you VAC banned, use CREATE SERVER instead.
+You can do a) with HLAE, it will ask when you join the server (CREATE SERVER) for security reasons, but since listenservers don't have VAC you can safely join it without getting banned (mean reply the HLAE window with Yes upon create server). Do not join an internet server though, this might get you VAC banned, use CREATE SERVER instead.
 
 If you prefer b) you need an HLTV demo of course.
 
@@ -117,11 +117,11 @@ Another way is to use HLAE's hud separation feature ([[GoldSrc:mirv_movie_separa
 
 ## TFC: Removing the prematch text / changing player names:
 
-The easiest way without special tools / commands is probably using a hexeditor and replacing that text in the demo file with spaces.
+The easiest way without special tools / commands is probably using a hex editor and replacing that text in the demo file with spaces.
 
 Same goes for player names, as long as you don't change their length.
 
-I.e. XVI32 is a free hexeditor:
+I.e. XVI32 is a free hex editor:
 http://www.google.com/search?hl=en&q=XVI32
 
 For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc..
