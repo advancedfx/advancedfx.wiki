@@ -86,42 +86,38 @@ Please be aware that using DemoEdit may lead to decreased performance and crashe
 
 ## Game bug: CS 1.6 dynamic crosshair bug with viewdemo
 
-_This is not an HLAE bug and not related to the HLAE crosshair (cooldown) fix._
+_This is not a HLAE bug and not related to the HLAE crosshair (cooldown) fix._
 
 Please use the workaround described below (4).
-
 
 **CS 1.6 - crosshair bug for cl_dynamiccrosshair 1 in demo playback**
 
 This bug is most visible on pistols:
 
-1) If you don't play on a server before playing the demo the crosshair on pistols will be very huge. [Here is an example of how it looks (very obvious here)](https://www.youtube.com/watch?v=7iujfVm0Wmc).
-
-2) If you do, then in the demo the last dynamic state (depends on your walking / jumping before you disconnect from the server) will be used in the demo.
-
-3) In other words, despite cl_dynamiccrosshair 1 is supposed to represent the dynamic (movement based) state, it does only represent the last game state or if there is none the default state (maximum).
-
-4) Only **workaround is cl_dynamiccrosshair 0** for movie making / demo playback.
+1. If you don't play on a server before playing the demo the crosshair on pistols will be very huge. [Here is an example of how it looks (very obvious here)](https://www.youtube.com/watch?v=7iujfVm0Wmc).
+2. If you do, then in the demo the last dynamic state (depends on your walking / jumping before you disconnect from the server) will be used in the demo.
+3. In other words, despite cl_dynamiccrosshair 1 is supposed to represent the dynamic (movement based) state, it does only represent the last game state or if there is none the default state (maximum).
+4. Only **workaround is cl_dynamiccrosshair 0** for movie making / demo playback.
 
 
 The issue is tracked here: https://github.com/ValveSoftware/halflife/issues/1645
 
 ## TFC - Stuck on blackscreen
 
-This is not a HLAE bug, it's a known TFC bug:
-In order to play in-eye demos (viewdemo) properly you need to either
-a) Create a server first and play a few seconds
+This is not a HLAE bug, it's a known TFC bug:<br>
+In order to play in-eye demos (viewdemo) properly you need to either<br>
+a) Create a server first and play a few seconds<br>
 or b) Watch a HLTV demo first.
 
-If I don't do this the demo will hang whether or not using HLAE. When doing a) or b) first I can watch it fine with and without HLAE.
+If you don't do this the demo will hang whether or not when using HLAE. When doing a) or b) first you can watch it fine with and without HLAE.
 
 You can do a) with HLAE, it will ask when you join the server (CREATE SERVER) for security reasons, but since listenservers don't have VAC you can safely join it without getting banned (mean reply the HLAE window with Yes upon create server). Do not join an internet server though, this might get you VAC banned, use CREATE SERVER instead.
 
-If you prefer b) you need an HLTV demo of course.
+If you prefer b) you need a HLTV demo of course.
 
 ## TFC: How to remove hud_centerid text from screen
 
-One way is using a high value for hud_centerid since it's value is used to align it vertically (in number of lines from the center), i.e.
+One way is using a high value for hud_centerid since its value is used to align it vertically (in number of lines from the center), i.e.
 ```
 hud_centerid 100
 ```
