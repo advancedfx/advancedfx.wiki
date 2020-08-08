@@ -2,6 +2,22 @@
 
 This FAQ is GoldSrc (Half-Life 1, Counter-Strike 1.6, ...) specific, the general [[FAQ can be found here|FAQ]].
 
+**Table of Contents**
+* [New user](#new-user)
+* **Errors and problems**
+  * [Random crashes with viewdemo / demoedit](#random-crashes-with-viewdemo--demoedit)
+  * [Captured images messed up](#captured-images-messed-up)
+  * [MDT WARNING: Could not install all OpenGL extensions](#mdt-warning-could-not-install-all-opengl-extensions)
+  * [r_detailtextures missing](#r_detailtextures-missing)
+* **Frequently Asked Questions**
+  * [How do I use HLAE with mod X?](#how-do-i-use-hlae-with-mod-x)
+  * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
+  * [How to use DemoEdit with HLAE?](#how-to-use-demoedit-with-hlae)
+* [Game bug: CS 1.6 dynamic crosshair bug with viewdemo](#game-bug-cs-16-dynamic-crosshair-bug-with-viewdemo)
+* [TFC: Stuck on blackscreen](#tfc---stuck-on-blackscreen)
+* [TFC: How to remove hud_centerid text ](#tfc-how-to-remove-hud_centerid-text-from-screen)
+* [TFC: Removing the prematch text + changing player names](#tfc-removing-the-prematch-text--changing-player-names)
+
 # New user
 
 If you are new to AfxHookGoldSrc try to follow this tutorial first, it usually solves several questions and problems already: [[GoldSrc:First Steps]]
@@ -36,7 +52,7 @@ You are probably using a non-standard graphic driver and or tool (i.e. Nhancer) 
 
 This problem is not caused by HLAE, but a wrong OpenGl configuration, see _MDT WARNING: Could not install all OpenGL extensions_ above.
 
-# Questions
+# Frequently Asked Questions
 
 ## How do I use HLAE with mod X?
 
@@ -68,11 +84,11 @@ Instead we encourage you to use a genuine Steam version in [Offline Mode](https:
 Just add <tt>-demoedit</tt> to the space separated list of commands in the HLAE custom launch options. For more information on this Valve tool see [[GoldSrc:DemoEdit]].
 Please be aware that using DemoEdit may lead to decreased performance and crashes.
 
-## game bug: CS 1.6 dynamic crosshair bug for viewdemo
+## Game bug: CS 1.6 dynamic crosshair bug with viewdemo
 
-This is not an HLAE bug and not related to the HLAE crosshair (cooldown) fix.
+_This is not an HLAE bug and not related to the HLAE crosshair (cooldown) fix._
 
-Please use the workaround described bellow (4).
+Please use the workaround described below (4).
 
 
 **CS 1.6 - crosshair bug for cl_dynamiccrosshair 1 in demo playback**
@@ -124,4 +140,4 @@ Same goes for player names, as long as you don't change their length.
 I.e. XVI32 is a free hex editor:
 http://www.google.com/search?hl=en&q=XVI32
 
-For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc..
+For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc.
