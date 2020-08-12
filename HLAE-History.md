@@ -14,11 +14,11 @@ And then Valve kept changing things, so he had to keep rewriting the hacking/inj
 
 Version 1.0 and versions prior to that already had several of HLAE's current features: i.e. matte effects, depth images, wireframe effects, zooming and entity tracking.
 
-In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a fix that allows to use campaths in Team Fortress Classic too, which would have been limited to CS 1.6 / CS:CZ only otherwise. This fix was the successful result of an ongoing and exciting technical conversation between Mirvin_Monkey and ripieces, the author of the [campath tutorial](http://cm.cdhoom.com/?p=browse&action=tutorials&id=43) released in December 2006 / January 2007 - a tutorial that covered [Valve](http://valvesoftware.com)'s H-L 1 [[DemoEdit|GoldSrc:DemoEdit]] tool, which was mostly unknown to the movie making public until then.
+In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a fix that allows to use campaths in Team Fortress Classic too, which would have been limited to CS 1.6 / CS:CZ only otherwise. This fix was the successful result of an ongoing and exciting technical conversation between Mirvin_Monkey and ripieces (now known as dtugend), the author of the [campath tutorial](http://cm.cdhoom.com/?p=browse&action=tutorials&id=43) released in December 2006 / January 2007 - a tutorial that covered [Valve](http://valvesoftware.com)'s H-L 1 [[DemoEdit|GoldSrc:DemoEdit]] tool, which was mostly unknown to the movie making public until then.
 
 # Past 1.0
 
-This first collaboration between Mirvin_Monkey and ripieces was the key event for the ongoing maintenance and development of MDT, which is expressed in the submission of the full MDT 1.0 (1.0.57.0) source code to the code versioning system on the 28th of June 2007. 
+This first collaboration between Mirvin_Monkey and ripieces (dtugend) was the key event for the ongoing maintenance and development of MDT, which is expressed in the submission of the full MDT 1.0 (1.0.57.0) source code to the code versioning system on the 28th of June 2007. 
 
 This key event not only allowed to continue the MDT development (updates when MDT broke due to changes in the HL1 engine), but also to improve and extend existing features (i.e. logarithmic depthdump) and to add new exciting features (i.e. sound export).
 
