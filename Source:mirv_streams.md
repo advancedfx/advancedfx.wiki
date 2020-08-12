@@ -244,8 +244,8 @@ These are all the stream properties that can be edited with `mirv_streams edit <
 `drawViewModel -1|0|1`<br>
 `forceBuildingCubeMaps 0|1`<br>
 `captureType normal|depth24|depth24ZIP|depthF|depthFZIP`<br>
-`doBloomAndToneMapping default|0|1` // post-processing effects<br>
-`doDepthOfField default|0|1` // lens blur DoF based on the depth buffer, however it appears to be broken in CS:GO(?)
+`doBloomAndToneMapping default|0|1` // _post-processing effects_<br>
+`doDepthOfField default|0|1` // _lens blur DoF based on the depth buffer, however it appears to be broken in CS:GO(?)_
 
 **Record properties**
 
