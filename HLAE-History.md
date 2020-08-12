@@ -14,7 +14,7 @@ And then Valve kept changing things, so he had to keep rewriting the hacking/inj
 
 Version 1.0 and versions prior to that already had several of HLAE's current features: i.e. matte effects, depth images, wireframe effects, zooming and entity tracking.
 
-In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a fix that allows to use campaths in Team Fortress Classic too, which would have been limited to CS 1.6 / CS:CZ only otherwise. This fix was the successful result of an ongoing and exciting technical conversation between Mirvin_Monkey and ripieces (now known as dtugend), the author of the [campath tutorial](http://cm.cdhoom.com/?p=browse&action=tutorials&id=43) released in December 2006 / January 2007 - a tutorial that covered [Valve](http://valvesoftware.com)'s H-L 1 [[DemoEdit|GoldSrc:DemoEdit]] tool, which was mostly unknown to the movie making public until then.
+In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a fix that allows to use campaths in Team Fortress Classic too, which would have been limited to CS 1.6 / CS:CZ only otherwise. This fix was the successful result of an ongoing and exciting technical conversation between Mirvin_Monkey and ripieces (now known as dtugend), the author of the [campath tutorial](https://web.archive.org/web/20070104204609/cm.cdhoom.com/?p=browse&action=tutorials&id=43) released in December 2006 - a tutorial that covered [Valve](http://valvesoftware.com)'s H-L 1 [[DemoEdit|GoldSrc:DemoEdit]] tool, which was mostly unknown to the movie making public until then.
 
 # Past 1.0
 
