@@ -43,7 +43,7 @@ mirv_streams preview <streamName>
 sv_skyname <skyName>
 ```
 
-**Hint: if you want to hide the additional clouds too, use the mirv_streams picker as in the tutorial bellow to find the material name.**
+**Hint: if you want to hide the additional clouds too, use the mirv_streams picker as in the tutorial below to find the material name.**
 
 #### To hide clouds and mountains on cobblestone
 ```
