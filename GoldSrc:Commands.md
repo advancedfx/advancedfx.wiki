@@ -50,8 +50,8 @@ This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
 [[mirv_cstrike_smoke|GoldSrc:mirv_cstrike_smoke]]<br />
 [[mirv_deathmsg|GoldSrc:mirv_deathmsg]]<br />
 [[mirv_decalfilter|GoldSrc:mirv_decalfilter]]<br />
-[[mirv_depth_streams|GoldSrc:mirv_depth_exr]]<br />
-[[mirv_depth_exr|GoldSrc:mirv_depth_streams]]<br />
+[[mirv_depth_streams|GoldSrc:mirv_depth_streams]]<br />
+[[mirv_depth_exr|GoldSrc:mirv_depth_exr]]<br />
 [[mirv_disable_specmenu|GoldSrc:mirv_disable_specmenu]]<br />
 [[mirv_disableautodirector|GoldSrc:mirv_disableautodirector]]<br />
 [[mirv_draw_sv_hitboxes_enable|GoldSrc:mirv_draw_sv_hitboxes_enable]]<br />
