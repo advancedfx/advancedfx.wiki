@@ -20,7 +20,7 @@ When recording with [[mirv_streams|Source:mirv_streams]] this command is not req
 
 ## Recording voice audio separately of game audio
 
-Enter this into console to suppress voice audio in normal game audio while still being able to record voice separetly:<br />
+Enter this into console to suppress voice audio in normal game audio while still being able to record voice separately:<br />
 `sv_cheats 1; snd_setmixer voip vol 0` (The default vol is 0.7.)
 
 ## Naming of audio files
