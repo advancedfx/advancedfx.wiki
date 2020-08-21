@@ -1,4 +1,4 @@
-This command is for aiming the camera at a target (i.e. player or any other entity or a point on the map).
+This command is for aiming the camera at a target (i.e. a player or any other entity or a point on the map).
 
 # Supported Games
 
@@ -21,7 +21,6 @@ See [[Source:Order of camera overrides]].
 Just enter <tt>voice_show_mute</tt> into console to get a current player list:
 
 ```
-] voice_show_mute 
 Player#     Player Name
 -------     ----------------
   2         fnatic - Virtus.Pro 1:1
@@ -47,8 +46,7 @@ First we move the camera near the entity / player we want to aim at. For that we
 
 Then we use [[mirv_listentities|Source:mirv_listentities]] in order to get the entity index:
 
-```
-] mirv_listentities 
+``` 
 index (distance): className::enitityName playerName
 0 (1271.841004): class C_World:: [n/a]
 1 (1855.715709): class C_CSPlayer:: [n/a]
@@ -88,13 +86,13 @@ Now we got the number of the entity we want to aim at, in my case I picked 4, wh
 I tell mirv_aim to aim at that entity index:
 
 ```
-] mirv_aim entityIndex 4
+mirv_aim entityIndex 4
 ```
 
 Next I enable the aiming system:
 
 ```
-] mirv_aim active 1
+mirv_aim active 1
 ```
 
 By now the camera should already point at the player.
@@ -102,7 +100,7 @@ By now the camera should already point at the player.
 If you want to move around with the keyboard, then you need to enable <tt>[[mirv_input|Source:mirv_input]] camera</tt> mode:
 
 ```
-] mirv_input camera
+mirv_input camera
 ```
 
 Now you can move around using the keys (please look them up in the [[mirv_input|Source:mirv_input]] article) for forward, back, left, right, up, down.
@@ -110,13 +108,13 @@ Now you can move around using the keys (please look them up in the [[mirv_input|
 **If you want to tilt the camera**, you need to tell mirv_aim to use the up vector from the previous camera states (in our case mirv_input, but could be also from mirv_campath or the game itself):
 
 ```
-] mirv_aim up input
+mirv_aim up input
 ```
 
 If you want the camera re-aiming to be smoother, just disable snapTo:
 
 ```
-] mirv_aim snapTo 0
+mirv_aim snapTo 0
 ```
 
 Don't forget to end mirv_input camera mode ;)
