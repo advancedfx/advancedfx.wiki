@@ -10,6 +10,7 @@ This command allows to filter death notifications and to control the death notif
   * [Block everything except multiple players](#block-everything-except-specific-multiple-players)
   * [Block everything except multiple players + highlight (red border)](#block-everything-except-specific-multiple-players--highlight-red-border)
   * [Highlight multiple players without blocking](#highlight-red-border-only-specific-multiple-players-without-blocking)
+  * [Hiding icons](#hiding-icons)
   * [More examples](#more-examples)
 * [More options](#more-options)
 
@@ -77,6 +78,10 @@ mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
 mirv_deathmsg filter add attackerMatch=x<XUID> attackerIsLocal=1
 mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1
 ```
+
+## Hiding icons
+
+`mirv_deathmsg filter add noscope=0 thrusmoke=0 attackerblind=0` [...]
 
 ## More examples
 
