@@ -81,7 +81,9 @@ mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1
 
 ## Hiding icons
 
-`mirv_deathmsg filter add noscope=0 thrusmoke=0 attackerblind=0` [...]
+`mirv_deathmsg filter add noscope=0 thrusmoke=0 attackerblind=0`
+
+For a full list of options, enter `mirv_deathmsg filter add` in the console.
 
 ## More examples
 
