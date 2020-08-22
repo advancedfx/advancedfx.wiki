@@ -280,7 +280,7 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `otherEngineAction [...]` // _Readonly_<br>
 `otherSpecialAction [...]` // _Readonly_<br>
 `clear 0|1`<br>
-`clearBeforeHud none|black|white`<br>
+`clearBeforeHud none|black|white` // _renders the stream in the specified colour while keeping the HUD_<br>
 `vguiAction <actionName>`<br>
 `depthVal <fValue>` // _adjusts the distance of the depth_<br>
 `depthValMax <fValue>` // _adjusts the distance of the depth_<br>
