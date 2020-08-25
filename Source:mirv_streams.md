@@ -281,7 +281,7 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `otherSpecialAction [...]` // _Readonly_<br>
 `clear 0|1`<br>
 `clearBeforeHud none|black|white` // _renders the stream in the specified colour while keeping the HUD_<br>
-`vguiAction <actionName>`<br>
+`vguiAction <actionName>` // _affects the scope overlay and possibly other vgui elements_<br>
 `depthVal <fValue>` // _adjusts the distance of the depth_<br>
 `depthValMax <fValue>` // _adjusts the distance of the depth_<br>
 `drawZ none|gray|rgb` // _use a special shader to draw the Z-(depth) buffer (does not support the HUD)_<br>
