@@ -91,6 +91,7 @@ This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
 [[mirv_movie_clearscreen|GoldSrc:mirv_movie_clearscreen]]<br />
 [[mirv_movie_depthdump|GoldSrc:mirv_movie_depthdump]]<br />
 [[mirv_movie_export_sound|GoldSrc:mirv_movie_export_sound]]<br />
+[[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]]<br />
 [[mirv_movie_filename|GoldSrc:mirv_movie_filename]]<br />
 [[mirv_movie_fps|GoldSrc:mirv_movie_fps]]<br />
 [[mirv_movie_hidepanels|GoldSrc:mirv_movie_hidepanels]]<br />
