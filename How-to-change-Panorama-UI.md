@@ -15,16 +15,16 @@ _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but a
 
 1) Download latest HLAE (HLAE 2.52.6 or newer)
 2) Add `-panorama -afxDetourPanorama` to command line in HLAE launcher and **make sure you launch in windowed mode (not fullscreen)**.
-3) Launch CS:GO with HLAE and close.
-4) Open ~~HLAE's~~ "`%APPDATA%\HLAE`" folder, find `panorama.org.zip` and unpack it (use latest 7-zip: https://www.7-zip.org/ )
-5) Open panorama folder (i.e. ~~D:\HLAE\panorama~~ "%APPDATA%\HLAE\panorama"), select and copy everything.
-6) Go to CS:GO's panorama folder (i.e. C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama) and paste everything that you copied from HLAE's panorama folder.
-7) Delete eveything from ~~D:\HLAE\panorama~~ "%APPDATA%\HLAE\panorama", except panorama.cfg
-8) Go back to D:\HLAE\ and pack `panorama` folder with 7zip.  
+3) Launch CS:GO with HLAE and then exit the game.
+4) Open `%APPDATA%\HLAE` folder, find `panorama.org.zip` and unpack it (use latest 7-zip: https://www.7-zip.org/ )
+5) Open the panorama folder (`%APPDATA%\HLAE\panorama`) select and copy everything.
+6) Go to CS:GO's panorama folder (`...\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama`) and paste everything that you copied from HLAE's panorama folder.
+7) Delete everything from `%APPDATA%\HLAE\panorama` **except** panorama.cfg
+8) Go back to `%APPDATA%\HLAE\` and pack `panorama` folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
-Then put the path to HLAE, name your archive `%APPDATA%\HLAE\panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
-[![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)
-Click "OK".  
+Name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
+![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)<br>
+Click **OK**. The .zip file should now be in the `%APPDATA%\HLAE` folder.  
 9) Now open CS:GO with HLAE and load any demo for example.
 
 ~~10) Open console and execute `mirv_panorama_toggledebugger` command and debugger opens. You can close console now.~~ **No longer available as of CS:GO 10/23/2018 update.**
