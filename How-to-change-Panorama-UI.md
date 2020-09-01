@@ -20,7 +20,7 @@ _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but a
 5) Open the panorama folder (`%APPDATA%\HLAE\panorama`) select and copy everything.
 6) Go to CS:GO's panorama folder (`...\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\panorama`) and paste everything that you copied from HLAE's panorama folder.
 7) Delete everything from `%APPDATA%\HLAE\panorama` **except** panorama.cfg
-8) Go back to `%APPDATA%\HLAE\` and pack `panorama` folder with 7zip.  
+8) Go back to `%APPDATA%\HLAE` and pack `panorama` folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
 Name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
 ![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)<br>
