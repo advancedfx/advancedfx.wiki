@@ -34,7 +34,7 @@ mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
 
 ### nuke / inferno / train / cobblestone
 
-**To use a different sky on current version of nuke / inferno / train / cobblestone do this:***
+**To use a different sky on current version of nuke / inferno / train / cobblestone do this:**
 
 ```
 mirv_streams add baseFx <streamName>
