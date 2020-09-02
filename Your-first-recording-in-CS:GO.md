@@ -14,6 +14,9 @@ This guide will go through the process of making your first basic recording in C
 
 1. Start HLAE.exe
 2. `File` -> `Launch CS:GO`
+
+![HLAELaunchWindowV1](https://user-images.githubusercontent.com/40070135/91987482-65c66200-ed2e-11ea-8803-ba9e367c47bc.png)
+
 3. Browse to the location of the CS:GO executable (csgo.exe)
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
 4. **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
