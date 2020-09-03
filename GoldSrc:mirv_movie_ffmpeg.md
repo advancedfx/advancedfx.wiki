@@ -1,8 +1,8 @@
-### Installing FFMPEG
+## Installing FFMPEG
 
 See the readme.advancedfx.txt in the ffmpeg folder where HLAE is located.
 
-## Commands
+# Sub-Commands
 
 `mirv_movie_ffmpeg all|allColor|allMain|allWorld|allEntity|allDepth enabled 0|1` // Disables/enables FFMPEG for the given group of streams.
 
