@@ -1,6 +1,8 @@
 ## Installing FFMPEG
 
-See the readme.advancedfx.txt in the ffmpeg folder where HLAE is located. If you use the HLAE setup / installer, that will allow you to install ffmpeg automatically.
+_[HLAE zip version]_ See the readme.advancedfx.txt in the ffmpeg folder where HLAE was extracted.
+
+_[HLAE Setup version]_ If you use the HLAE installer, that will allow you to install ffmpeg automatically.
 
 # Sub-Commands
 
