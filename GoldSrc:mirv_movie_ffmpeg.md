@@ -4,7 +4,7 @@ _[zip version]_ See the readme.advancedfx.txt in the ffmpeg folder where HLAE wa
 
 _[Setup version]_ If you use the HLAE installer, that will allow you to install ffmpeg automatically.
 
-# Sub-Commands
+# Usage
 
 Disable/enable FFMPEG for a given group of streams:
 ```
