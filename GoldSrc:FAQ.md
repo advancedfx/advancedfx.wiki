@@ -140,3 +140,5 @@ http://www.google.com/search?hl=en&q=XVI32
 For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc.
 
 # [[Command list|GoldSrc:Commands]]
+
+List of all the HLAE commands used in GoldSrc.
