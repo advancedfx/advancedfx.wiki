@@ -23,15 +23,19 @@ For CS:GO only, allows to raise / set the FPS limit for physics (i.e. rag dolls,
 Syntax: <tt>mirv_fix physicsMaxFps _\<fValue\>_</tt>
 * **_\<fValue\>_**: Floating point or integer value to set as new limit (CS:GO's default is 9999 at the moment).
 
-# mirv_fix playerAnimState
+## mirv_fix playerAnimState
 
 See [[Smoother Demos|Source:Smoother Demos]]
 
-# mirv_fix selectedPlayerGlow 0|1
+## mirv_fix selectedPlayerGlow 0|1
 
 Allows to turn off (0) the white glow for the currently spectated player in spectator xray, which is on by default (1).
 
 See also: [[CS:GO Changing X Ray color]]
+
+# mirv_fix forcePostDataUpdateChanged
+
+This breaks e.g. the player model animations of the entity index set, but in-return makes things work in case the demo contains data about that entity, but the update is not triggered. This will help for checking some older demos for coach bug abuse in case where the replay / game would disagree with other detection tools that relay only on the network origin and angles otherwise: [[Example: Coach bug verification with mirv_calcs]]
 
 # See also
 
