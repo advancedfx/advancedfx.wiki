@@ -22,4 +22,5 @@ mirv_cam source calcVecAng playerCam; mirv_cam fov calc playerCam
 ```
 
 # See also
-- [[mirv_fix|Source:mirv_fix]] forcePostDataUpdateChanged
+* [[Source:Commands]]
+* [[mirv_fix|Source:mirv_fix]] forcePostDataUpdateChanged
