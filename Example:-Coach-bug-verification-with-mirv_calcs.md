@@ -20,3 +20,6 @@ mirv_cam source calcVecAngClear; mirv_cam fov calcClear
 // To activate enter this:
 mirv_cam source calcVecAng playerCam; mirv_cam fov calc playerCam
 ```
+
+# See also
+- [[mirv_fix|Source:mirv_fix]] forcePostDataUpdateChanged
