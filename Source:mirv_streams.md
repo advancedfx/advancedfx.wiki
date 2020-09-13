@@ -230,7 +230,6 @@ host_framerate 1200; mirv_streams record start
 // End recording:
 mirv_streams record end; host_framerate 0
 ```
-Please avoid cascading samplers for now, since that will probably cause problems, since HLAE will refuse to allocate more than 3 image buffers at the same time and just lock up waiting for a buffer to get available.
 
 # Stream properties reference list
 
