@@ -60,7 +60,7 @@ A few factors to consider:
 * A higher resolution will increase the time it takes to record
 * A higher frame rate will increase the time it takes to record
 * Multiple streams will increase the time it takes to record
-* Recording with FFMPEG can reduce the time it takes compared to recording an image sequence
+* Recording with FFMPEG can drastically reduce the time it takes compared to recording an image sequence
 * Recording to an SSD will generally be faster than a traditional HDD
 
 # General problems
