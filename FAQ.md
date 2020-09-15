@@ -5,6 +5,7 @@
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
   * [What is FFMPEG?](#what-is-ffmpeg)
+  * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-too-hook-i-see-no-message-in-the-console)
@@ -52,6 +53,15 @@ That depends. If your current version is working as intended, and you don't need
 FFMPEG is a video transcoding library used by HLAE for recording directly to video files. Without FFMPEG you will need to assemble the resulting images into a video file using external software such as VirtualDub.  Currently it's limited to CS:GO only. More info on how to use it in HLAE: [[mirv_streams|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] (there is also a [[tutorial|How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted]] for it).
 
 For more information about FFMPEG, see https://ffmpeg.org/about.html
+
+## Can I speed up the recording process?
+
+A few factors to consider:
+* A higher resolution will increase the time it takes to record
+* A higher frame rate will increase the time it takes to record
+* Multiple streams will increase the time it takes to record
+* Recording with FFMPEG can reduce the time it takes compared to recording an image sequence
+* Recording to an SSD will generally be faster than a traditional HDD
 
 # General problems
 
