@@ -11,3 +11,5 @@ Counter-Strike: Global Offensive
 To find the index number, load the demo and enter `mirv_listentities isPlayer=1` once the player has joined.
 
 **Note**: [[mirv_fix forcePostDataUpdateChanged|Source:mirv_fix#mirv_fix-forcepostdataupdatechanged]] can also be used with this.
+
+To disable set to 0 (default).
