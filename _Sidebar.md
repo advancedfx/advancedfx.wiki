@@ -1,4 +1,6 @@
-## **[[Home]]**
+# **[[Home]]**
+
+## **[[FAQ]]**
 
 ## **[[AfxHookSource]]**  
 (CS:GO, ...)
