@@ -1,0 +1,39 @@
+### 7-Zip  
+7-Zip is a file archiver with a high compression ratio.  
+https://www.7-zip.org/
+
+### Debian
+Debian is a free operating system (OS) for your computer. An operating system is the set of basic programs and utilities that make your computer run. 
+https://www.debian.org/
+
+### FileZilla
+Thee free FTP solution
+https://filezilla-project.org/
+
+### FireFox
+Browser
+https://www.mozilla.org/en-US/firefox/new/
+
+### Froxlor
+The lightweight server management software for your needs.
+https://froxlor.org/
+
+### Gentoo Linux
+Welcome to Gentoo, a highly flexible, source-based Linux distribution.
+https://www.gentoo.org/
+
+### LibreOffice
+LibreOffice is a free and powerful office suite, and a successor to OpenOffice.org (commonly known as OpenOffice).
+https://www.libreoffice.org/
+
+### Thunderbird
+Thunderbird is a free email application that’s easy to set up and customize - and it’s loaded with great features!
+https://www.thunderbird.net/en-US/
+
+### TorProject
+Download Tor Browser to experience real private browsing without tracking, surveillance, or censorship.
+https://www.torproject.org/
+
+### XMPlay
+audio player
+http://www.un4seen.com/xmplay.html
