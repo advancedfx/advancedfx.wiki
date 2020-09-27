@@ -42,6 +42,10 @@ https://www.gimp.org/
 The open source video transcoder
 https://handbrake.fr/
 
+### Inkscape
+A powerful, free design tool
+https://inkscape.org/
+
 ### LibreOffice
 LibreOffice is a free and powerful office suite, and a successor to OpenOffice.org (commonly known as OpenOffice).
 https://www.libreoffice.org/
