@@ -40,6 +40,10 @@ https://www.thunderbird.net/en-US/
 Download Tor Browser to experience real private browsing without tracking, surveillance, or censorship.
 https://www.torproject.org/
 
+### VLC
+VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
+https://www.videolan.org/
+
 ### XMPlay
 audio player
 http://www.un4seen.com/xmplay.html
