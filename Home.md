@@ -34,4 +34,4 @@ https://csgo-demos-manager.com/
 * **Nem's Tools**<br />
 http://nemesis.thewavelength.net/
 
-### [[Other Software]]
+### [[Other software]]
