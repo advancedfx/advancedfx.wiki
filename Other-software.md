@@ -1,4 +1,4 @@
-Links to other great software.
+Links to other great software. Preferable open source and free and safe to use (no adware / spyware / trojans etc). Since this is an Wiki trust no one though.
 
 ### Audacity
 Free, open source, cross-platform audio software
