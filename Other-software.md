@@ -1,6 +1,10 @@
 ### 7-Zip  
-7-Zip is a file archiver with a high compression ratio.  
+7-Zip is a file archiver with a high compression ratio.
 https://www.7-zip.org/
+
+### Blender
+Blender is the free and open source 3D creation suite.
+https://www.blender.org/
 
 ### Debian
 Debian is a free operating system (OS) for your computer. An operating system is the set of basic programs and utilities that make your computer run. 
