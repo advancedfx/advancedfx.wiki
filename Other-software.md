@@ -1,12 +1,14 @@
 Links to other great software. Preferably open source and free and safe to use (no adware / spyware / trojans etc). Since this is an Wiki trust no one though.
 
-### Audacity
-Free, open source, cross-platform audio software
-https://www.audacityteam.org/
+---
 
 ### 7-Zip  
 7-Zip is a file archiver with a high compression ratio.
 https://www.7-zip.org/
+
+### Audacity
+Free, open source, cross-platform audio software
+https://www.audacityteam.org/
 
 ### Blender
 Blender is the free and open source 3D creation suite.
