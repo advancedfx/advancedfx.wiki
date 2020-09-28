@@ -50,7 +50,7 @@ https://inkscape.org/
 LibreOffice is a free and powerful office suite, and a successor to OpenOffice.org (commonly known as OpenOffice).
 https://www.libreoffice.org/
 
-### Notepad+++
+### Notepad++
 Notepad++ is a free (as in “free speech” and also as in “free beer”) source code editor and Notepad replacement that supports several languages. 
 https://notepad-plus-plus.org/
 
