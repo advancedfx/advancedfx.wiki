@@ -55,6 +55,10 @@ https://filezilla-project.org/
 Browser
 https://www.mozilla.org/en-US/firefox/new/
 
+#### FFmpeg
+A complete, cross-platform solution to record, convert and stream audio and video.
+https://ffmpeg.org/
+
 #### Froxlor
 The lightweight server management software for your needs.
 https://froxlor.org/
