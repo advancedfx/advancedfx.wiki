@@ -1,79 +1,95 @@
 Links to other great software. Preferably open source and free and safe to use (no adware / spyware / trojans etc). Since this is an Wiki trust no one though.
 
----
+## Related
 
-### 7-Zip  
+### Capturing tools
+
+#### Source Demo Render
+Multithreaded, hardware accelerated solution to create high quality movies for the Source engine.
+https://github.com/crashfort/SourceDemoRender
+
+### Other tools
+
+####  CSGO Demo Manager
+https://csgo-demo-manager.com/
+
+#### Nem's Tools
+https://nemstools.github.io/
+
+## Unrelated
+
+#### 7-Zip  
 7-Zip is a file archiver with a high compression ratio.
 https://www.7-zip.org/
 
-### Audacity
+#### Audacity
 Free, open source, cross-platform audio software
 https://www.audacityteam.org/
 
-### Blender
+#### Blender
 Blender is the free and open source 3D creation suite.
 https://www.blender.org/
 
-### Debian
+#### Debian
 Debian is a free operating system (OS) for your computer. An operating system is the set of basic programs and utilities that make your computer run. 
 https://www.debian.org/
 
-### FileZilla
+#### FileZilla
 Thee free FTP solution
 https://filezilla-project.org/
 
-### FireFox
+#### FireFox
 Browser
 https://www.mozilla.org/en-US/firefox/new/
 
-### Froxlor
+#### Froxlor
 The lightweight server management software for your needs.
 https://froxlor.org/
 
-### Gentoo Linux
+#### Gentoo Linux
 Welcome to Gentoo, a highly flexible, source-based Linux distribution.
 https://www.gentoo.org/
 
-### GIMP
+#### GIMP
 The Free & Open Source Image Editor
 https://www.gimp.org/
 
-### HandBrake
+#### HandBrake
 The open source video transcoder
 https://handbrake.fr/
 
-### Inkscape
+#### Inkscape
 A powerful, free design tool
 https://inkscape.org/
 
-### LibreOffice
+#### LibreOffice
 LibreOffice is a free and powerful office suite, and a successor to OpenOffice.org (commonly known as OpenOffice).
 https://www.libreoffice.org/
 
-### Notepad++
+#### Notepad++
 Notepad++ is a free (as in “free speech” and also as in “free beer”) source code editor and Notepad replacement that supports several languages. 
 https://notepad-plus-plus.org/
 
-### POV-Ray
+#### POV-Ray
 The Persistence of Vision Raytracer is a high-quality, Free Software tool for creating stunning three-dimensional graphics.
 http://povray.org/
 
-### Thunderbird
+#### Thunderbird
 Thunderbird is a free email application that’s easy to set up and customize - and it’s loaded with great features!
 https://www.thunderbird.net/en-US/
 
-### TorProject
+#### TorProject
 Download Tor Browser to experience real private browsing without tracking, surveillance, or censorship.
 https://www.torproject.org/
 
-### VLC
+#### VLC
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 https://www.videolan.org/
 
-### winLAME
+#### winLAME
 winLAME is an easy to use encoder for many audio formats, including MP3, Opus, Ogg Vorbis and more. winLAME uses the LAME mp3 encoder. 
 https://winlame.sourceforge.io/
 
-### XMPlay
+#### XMPlay
 audio player
 http://www.un4seen.com/xmplay.html
