@@ -69,7 +69,7 @@ https://github.com/YaLTeR/hl-capture
 http://chainer.projektas.in/smoofofer/
 Smoofofer is a freeware tool for smoothing campaths under .bvh files.
 * **Nem's Tools**<br />
-http://nemesis.thewavelength.net/
+https://nemstools.github.io/
 * **COL Demo Player**<br />
 https://code.google.com/archive/p/coldemoplayer/
 
