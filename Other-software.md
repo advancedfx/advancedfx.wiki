@@ -26,7 +26,7 @@ https://nemstools.github.io/
 
 #### Smoofofer
 Smoofofer is a freeware tool for smoothing campaths under the old and outdated HLAE .bvh files.
-http://chainer.projektas.in/smoofofer/
+<strike>http://chainer.projektas.in/smoofofer/</strike> (link broken, sorry)
 
 ## Unrelated
 
