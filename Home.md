@@ -20,18 +20,4 @@ Frequently asked questions and answers, tips and tricks can be found in here.
 * **[[HLAE Interfaces]]**<br />Interfaces HLAE can expose, that may be helpful for other tools wanting to interact with it. Includes example code.
 * **[[Translation]]**<br />Notes for people wanting to help with translations.
 
-## Tools by other developers:
-
-### Capturing tools
-
-* **Source Demo Render**<br />
-https://github.com/crashfort/SourceDemoRender
-
-### Other tools
-
-* **CSGO Demos Manager**<br />
-https://csgo-demos-manager.com/
-* **Nem's Tools**<br />
-http://nemesis.thewavelength.net/
-
-### [[Other software]]
+## [[Other software]]
