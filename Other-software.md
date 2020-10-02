@@ -2,19 +2,31 @@ Links to other great software. Preferably open source and free and safe to use (
 
 ## Related
 
-### Capturing tools
+### Source 1 engine 
 
 #### Source Demo Render
 Multithreaded, hardware accelerated solution to create high quality movies for the Source engine.
 https://github.com/crashfort/SourceDemoRender
 
-### Other tools
-
 ####  CSGO Demo Manager
 https://csgo-demo-manager.com/
 
+### GoldSrc engine
+
+#### hl-capture
+https://github.com/YaLTeR/hl-capture
+
+#### COL Demo Player
+https://code.google.com/archive/p/coldemoplayer/
+
+### Other tools
+
 #### Nem's Tools
 https://nemstools.github.io/
+
+#### Smoofofer
+Smoofofer is a freeware tool for smoothing campaths under the old and outdated HLAE .bvh files.
+http://chainer.projektas.in/smoofofer/
 
 ## Unrelated
 
