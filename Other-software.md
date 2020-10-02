@@ -14,6 +14,7 @@ https://csgo-demo-manager.com/
 ### GoldSrc engine
 
 #### hl-capture
+hl-capture is a tool for recording Half-Life videos on Linux, written in Rust. It's similar to Half-Life Advanced Effects, but focuses on video capturing rather than advanced movie-making functionality.
 https://github.com/YaLTeR/hl-capture
 
 #### COL Demo Player
