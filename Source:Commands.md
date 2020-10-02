@@ -2,41 +2,41 @@ This category lists most of the [[AfxHookSource]] (HLAE) console commands.
 
 # Command list
 
-Command | Source 1 game support
---- | ---
-[[afx_interop\|Source:afx_interop]] | CS:GO
-[[mirv_aim\|Source:mirv_aim]] | CS:GO
-[[mirv_agr\|Source:mirv_agr]] | CS:GO, CSSV34, TF2, Momentum
-[[mirv_calcs\|Source:mirv_calcs]] | CS:GO
-[[mirv_cam\|Source:mirv_cam]] | CS:GO
-[[mirv_camexport\|Source:mirv_camexport]] | several
-[[mirv_camimport\|Source:mirv_camimport]] | several
-[[mirv_camio\|Source:mirv_camio]] | several
-[[mirv_campath\|Source:mirv_campath]] | several
-[[mirv_cfg\|Source:mirv_cfg]] | several
-[[mirv_cmd\|Source:mirv_cmd]] | several
-[[mirv_cvar_hack\|Source:mirv_cvar_hack]] | CS:GO + ?
-[[mirv_cvar_unhide_all\|Source:mirv_cvar_unhide_all]] | CS:GO + ?
-[[mirv_exec\|Source:mirv_exec]] | CS:GO
-[[mirv_deathmsg\|Source:mirv_deathmsg]] | CS:GO
-[[mirv_fix\|Source:mirv_fix]] | CS:GO
-[[mirv_fov\|Source:mirv_fov]] | several
-[[mirv_gameoverlay\|Source:mirv_gameoverlay]] | several
-[[mirv_guides\|Source:mirv_guides]] | CS:GO
-[[mirv_input\|Source:mirv_input]] | several
-[[mirv_listentities\|Source:mirv_listentities]] | CS:GO
-[[mirv_loadlibrary\|Source:mirv_loadlibrary]] | several
-[[mirv_pgl\|Source:mirv_pgl]] | CS:GO
-[[mirv_pov\|Source:mirv_pov]] | CS:GO
-[[mirv_replace_name\|Source:mirv_replace_name]] | CS:GO
-[[mirv_skip\|Source:mirv_skip]] | CS:GO + ?
-[[mirv_snd_filter\|Source:mirv_snd_filter]] | CS:GO
-[[mirv_snd_timescale\|Source:mirv_snd_timescale]] | CS:GO
-[[mirv_streams\|Source:mirv_streams]] | CS:GO
-[[mirv_time\|Source:mirv_time]] | CS:GO
-[[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO
-[[mirv_voice\|Source:mirv_voice]] | CS:GO
-[[mirv_vpanel\|Source:mirv_vpanel]] | CS:GO
+Command | Source 1 game support | Purpose
+--- | --- | ---
+[[afx_interop\|Source:afx_interop]] | CS:GO | Allows advanced interoperation between the game and own programs (more complex / complete than mirv_pgl) with emphasis on synchronized graphic / drawing releated features.
+[[mirv_aim\|Source:mirv_aim]] | CS:GO | aiming the camera
+[[mirv_agr\|Source:mirv_agr]] | CS:GO, CSSV34, TF2, Momentum | 3D motion data export
+[[mirv_calcs\|Source:mirv_calcs]] | CS:GO | Re-usable function snippets mostly for advanced camera control
+[[mirv_cam\|Source:mirv_cam]] | CS:GO | Advanced camera control, mostly with mirv_calcs
+[[mirv_camexport\|Source:mirv_camexport]] | several | old HLAE BVH camera motion data export
+[[mirv_camimport\|Source:mirv_camimport]] | several | old HLAE BVH camera motion data import
+[[mirv_camio\|Source:mirv_camio]] | several | new HLAE camera motion data export/import
+[[mirv_campath\|Source:mirv_campath]] | several | Camera paths
+[[mirv_cfg\|Source:mirv_cfg]] | several | Change various HLAE defaults.
+[[mirv_cmd\|Source:mirv_cmd]] | several | Schedule execution of commands and animate them with curves
+[[mirv_cvar_hack\|Source:mirv_cvar_hack]] | CS:GO + ? | Allows to force console variables (including hidden ones) to values outside the allowed range
+[[mirv_cvar_unhide_all\|Source:mirv_cvar_unhide_all]] | CS:GO + ? | Make hidden console commands and variables accessible
+[[mirv_exec\|Source:mirv_exec]] | CS:GO | Execute commands with quote characters.
+[[mirv_deathmsg\|Source:mirv_deathmsg]] | CS:GO | Death notification related features
+[[mirv_fix\|Source:mirv_fix]] | CS:GO | Various fixes
+[[mirv_fov\|Source:mirv_fov]] | several | Field Of View related features
+[[mirv_gameoverlay\|Source:mirv_gameoverlay]] | several | Control the Steam overlay
+[[mirv_guides\|Source:mirv_guides]] | CS:GO | Controls drawing of guide overlays on-screen
+[[mirv_input\|Source:mirv_input]] | several | Override game camera and control
+[[mirv_listentities\|Source:mirv_listentities]] | CS:GO | Information about entities (objects) in the game engine
+[[mirv_loadlibrary\|Source:mirv_loadlibrary]] | several | Load a DLL into CS:GO
+[[mirv_pgl\|Source:mirv_pgl]] | CS:GO | Connect / control the game via websocket to your own program and transfer data such as game events and more.
+[[mirv_pov\|Source:mirv_pov]] | CS:GO | Allows to use a GOTV demo into as fake POV (in-eye) demo.
+[[mirv_replace_name\|Source:mirv_replace_name]] | CS:GO | Override player names
+[[mirv_skip\|Source:mirv_skip]] | CS:GO + ? | Jump around in the demo
+[[mirv_snd_filter\|Source:mirv_snd_filter]] | CS:GO | Filter sounds
+[[mirv_snd_timescale\|Source:mirv_snd_timescale]] | CS:GO | Control sound time scale independently.
+[[mirv_streams\|Source:mirv_streams]] | CS:GO | Control one or multiple image streams to be recorded with special effects.
+[[mirv_time\|Source:mirv_time]] | CS:GO | Advanced time control. Beginners avoid it please!
+[[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO | Finding / tracing the entity under the crosshair to get info about it.
+[[mirv_voice\|Source:mirv_voice]] | CS:GO | Allows to filter out output player / caster voice separately.
+[[mirv_vpanel\|Source:mirv_vpanel]] | CS:GO | Features related to old VGUI2 panels of the game.
 
 # Built in command help / navigation
 
