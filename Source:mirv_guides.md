@@ -1,4 +1,4 @@
-This command may prove useful for serious cinematographers who want to get their framing right.
+This command may prove useful to serious cinematographers who want to get their framing right.
 
 ## Supported Games
 
