@@ -4,7 +4,7 @@ This category lists most of the [[AfxHookSource]] (HLAE) console commands.
 
 Command | Source 1 game support | Purpose
 --- | --- | ---
-[[afx_interop\|Source:afx_interop]] | CS:GO | Allows advanced interoperation between the game and own programs (more complex / complete than mirv_pgl) with emphasis on synchronized graphic / drawing releated features.
+[[afx_interop\|Source:afx_interop]] | CS:GO | Allows advanced interoperation between the game and own programs (more complex / complete than mirv_pgl) with emphasis on synchronized graphic / drawing related features
 [[mirv_aim\|Source:mirv_aim]] | CS:GO | aiming the camera
 [[mirv_agr\|Source:mirv_agr]] | CS:GO, CSSV34, TF2, Momentum | 3D motion data export
 [[mirv_calcs\|Source:mirv_calcs]] | CS:GO | Re-usable function snippets mostly for advanced camera control
@@ -29,7 +29,7 @@ Command | Source 1 game support | Purpose
 [[mirv_pgl\|Source:mirv_pgl]] | CS:GO | Connect / control the game via websocket to your own program and transfer data such as game events and more
 [[mirv_pov\|Source:mirv_pov]] | CS:GO | Turn a GOTV demo into a fake POV (in-eye) demo
 [[mirv_replace_name\|Source:mirv_replace_name]] | CS:GO | Override player names
-[[mirv_skip\|Source:mirv_skip]] | CS:GO + ? | Adjust the demo time
+[[mirv_skip\|Source:mirv_skip]] | CS:GO + ? | Adjust the demo time with more precision
 [[mirv_snd_filter\|Source:mirv_snd_filter]] | CS:GO | Filter (block) sounds
 [[mirv_snd_timescale\|Source:mirv_snd_timescale]] | CS:GO | Control sound time scale independently
 [[mirv_streams\|Source:mirv_streams]] | CS:GO | Control one or multiple image streams to be recorded with special effects
