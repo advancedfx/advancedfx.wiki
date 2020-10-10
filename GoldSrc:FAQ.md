@@ -15,7 +15,7 @@ This FAQ is GoldSrc (Half-Life 1, Counter-Strike 1.6, ...) specific, the general
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
   * [How to use DemoEdit with HLAE?](#how-to-use-demoedit-with-hlae)
 * **Team Fortress Classic**
-  * [TFC: Stuck on blackscreen](#tfc---stuck-on-blackscreen)
+  * [TFC: Stuck on blackscreen](#tfc-stuck-on-blackscreen)
   * [TFC: How to remove hud_centerid text ](#tfc-how-to-remove-hud_centerid-text-from-screen)
   * [TFC: Removing the prematch text + changing player names](#tfc-removing-the-prematch-text--changing-player-names)
 * [Command list](#Command-list)
@@ -103,7 +103,7 @@ Instead we encourage you to use a genuine Steam version in [Offline Mode](https:
 Just add <tt>-demoedit</tt> to the space separated list of commands in the HLAE custom launch options. For more information on this Valve tool see [[GoldSrc:DemoEdit]].
 Please be aware that using DemoEdit may lead to decreased performance and crashes.
 
-## TFC - Stuck on blackscreen
+## TFC: Stuck on blackscreen
 
 This is not a HLAE bug, it's a known TFC bug:<br>
 In order to play in-eye demos (viewdemo) properly you need to either<br>
