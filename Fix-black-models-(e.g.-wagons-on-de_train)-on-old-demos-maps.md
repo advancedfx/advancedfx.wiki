@@ -4,7 +4,7 @@
 mirv_cvar_unhide_all; r_staticlight_streams 1
 ```
 
-Don't forget to set back to default after being done.
+Don't forget to set back to default (usally 3) after being done.
 
 ![Before and After comparison image](https://user-images.githubusercontent.com/3610128/95822264-d9935b80-0d2b-11eb-8c0d-3491847162d8.jpg)
 
