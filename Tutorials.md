@@ -15,7 +15,7 @@
 * [Fix crouch height in old CS:GO demos](#fix-crouch-height-in-old-csgo-demos)
 * [Fix CS:GO bomb plant brightness](#how-to-fix-csgo-bomb-plant-brightness)
 * [Fix CS:GO bomb plant spec lag / spin](#fix-csgo-bomb-plant-spec-lagspin-in-128-tick-gotv-demos)
-* [(CS:GO) How to record a GOTV demo on a local server](#csgo-fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
+* [(CS:GO) How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
 * [How to completely uninstall HLAE](#how-to-completely-uninstall-hlae)
 
 ### Advanced section
@@ -34,7 +34,7 @@
 * [(CS:GO) Changing x-ray colour](#csgo-changing-x-ray-color)
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
-* [(CS:GO) Fix black models (e.g. wagons on de_train) on old demos/maps](#fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
+* [(CS:GO) Fix black models (e.g. wagons on de_train) on old demos/maps](#csgo-fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
 
 ## [[Your first recording in CS:GO]]
 
