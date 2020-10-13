@@ -1,3 +1,5 @@
+## Contents
+
 ### Beginner's section
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
 * [(CS:GO) Smoother demos](#Smoother-demos)
@@ -32,6 +34,7 @@
 * [(CS:GO) Changing x-ray colour](#csgo-changing-x-ray-color)
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
+* [(CS:GO) Fix black models (e.g. wagons on de_train) on old demos/maps](#fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
 
 ## [[Your first recording in CS:GO]]
 
@@ -208,3 +211,5 @@ https://www.youtube.com/watch?v=WeWXWMgp-CA
 ## [[How to change demos from day to night as of early 2017]]
 
 ## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
+
+## (CS:GO) [[Fix black models (e.g. wagons on de_train) on old demos/maps]]
