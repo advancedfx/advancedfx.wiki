@@ -186,7 +186,7 @@ If you want to have the OpenEXR files with ZIP compression (probably slower) use
 ```
 // Quick black and white viewmodel mask:
 mirv_streams add depth vmm
-mirv_streams edit vmm detphVal 15 // use 7 if you want gray scale
+mirv_streams edit vmm depthVal 15 // use 7 if you want gray scale
 mirv_streams edit vmm depthValMax 15 // note shells ejected are further away, because the game munges the depth of the viewmodel to have it on-top
 ```
 
