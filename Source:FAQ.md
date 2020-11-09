@@ -15,6 +15,7 @@ This FAQ is Source Engine (i.e. CS:GO) specific, the general [[FAQ can be found 
   * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
   * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
   * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
+  * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
 * [HLAE command list](#sourcecommands)
 * [Tutorials](#tutorials)
 
@@ -69,6 +70,10 @@ See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 ## How to do a static gun camera?
 
 You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
+
+## Why do firstperson sounds not follow the player?
+
+This is a rare bug that is not quite understood, but one known fix is to remove `-tools` from your launch options if you have it.
 
 # [[Source:Commands]]
 
