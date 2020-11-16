@@ -12,6 +12,7 @@
 * [(CS:GO) Blood removal config](#blood-removal-config)
 * [(CS:GO) Remove x-ray and caster camera / x-ray control](#remove-xray-and-caster-camera--xray-control)
 * [(CS:GO) Hide endgame scoreboard](#hide-endgame-scoreboard)
+* [(CS:GO) Fix black models (e.g. wagons on de_train) on old demos](#fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
 * [Fix crouch height in old CS:GO demos](#fix-crouch-height-in-old-csgo-demos)
 * [Fix CS:GO bomb plant brightness](#how-to-fix-csgo-bomb-plant-brightness)
 * [Fix CS:GO bomb plant spec lag / spin](#fix-csgo-bomb-plant-spec-lagspin-in-128-tick-gotv-demos)
@@ -34,7 +35,6 @@
 * [(CS:GO) Changing x-ray colour](#csgo-changing-x-ray-color)
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
-* [(CS:GO) Fix black models (e.g. wagons on de_train) on old demos/maps](#csgo-fix-black-models-eg-wagons-on-de_train-on-old-demosmaps)
 
 ## [[Your first recording in CS:GO]]
 
@@ -115,6 +115,8 @@ mirv_streams edit norm drawHud 0
 mirv_streams preview norm
 ```
 Note that the deathnotices will also be hidden, and there is no easy way to keep them while also removing the scoreboard.
+
+## [[Fix black models (e.g. wagons on de_train) on old demos/maps]]
 
 ## Fix crouch height in old CS:GO demos
 
@@ -211,5 +213,3 @@ https://www.youtube.com/watch?v=WeWXWMgp-CA
 ## [[How to change demos from day to night as of early 2017]]
 
 ## [[CS:GO Calculate real FOV from engine FOV / mirv_fov]]
-
-## (CS:GO) [[Fix black models (e.g. wagons on de_train) on old demos/maps]]
