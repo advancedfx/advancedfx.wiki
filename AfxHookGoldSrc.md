@@ -2,7 +2,7 @@
 
 # About
 
-AfxHookGoldSrc is HLAE's main and traditional hook for the GoldSrc engine (inlcudes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
+AfxHookGoldSrc is HLAE's main and traditional hook for the GoldSrc engine (includes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
 
 # [[First Steps|GoldSrc:First Steps]]
 
@@ -47,7 +47,7 @@ Frequently asked questions and answers, tips and tricks can be found in the [[FA
 
 ## [[Command Reference|GoldSrc:Commands]]
 
-Overview with short descriptions of the many available console commands. Since the manual cannot cover every single feature and it's details, you might have fun digging in the command reference and finding some small gems now and then.
+Overview with short descriptions of the many available console commands. Since the manual cannot cover every single feature and its details, you might have fun digging in the command reference and finding some small gems now and then.
 
 ## Other
 
@@ -60,6 +60,6 @@ Overview with short descriptions of the many available console commands. Since t
 
 # Special Old Releases
 
-## Release compatible with Steam version from July 2009 (unsupported) ("NOSTEAM"):
+## Release compatible with the Steam version from July 2009 (unsupported) ("NOSTEAM"):
 
 [HLAE 2.2.21.14 (2013-02-09T14:16Z)](https://github.com/advancedfx/advancedfx-prop/releases/tag/v2.2.21.14)
