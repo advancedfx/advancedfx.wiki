@@ -13,7 +13,7 @@ The labels "pitch" and "yaw" reflect the engine definition and are _different fr
 
 ## Rotation direction
 
-See [Right hand grip rule](http://en.wikipedia.org/wiki/Right_hand_grip_rule).
+See [Right-hand grip rule](http://en.wikipedia.org/wiki/Right_hand_grip_rule).
 
 ## Rotation order
 
@@ -30,11 +30,11 @@ See [Right hand grip rule](http://en.wikipedia.org/wiki/Right_hand_grip_rule).
 
 ![DemoEdit coordinates image](https://user-images.githubusercontent.com/3610128/63039590-eae09e00-bec3-11e9-9da9-619eea869fc5.jpg)
 
-The position and angles are coded in the Half-Life order as shown in the image above (color codes and namings as in Half-Life coordinate system image in previous section).
+The position and angles are coded in the Half-Life order as shown in the image above (color codes and namings as in Half-Life coordinate system image in the previous section).
 
 ## Negative values
 
-While you can enter negative values and those will work correctly, the dialogue will display negative values as values greater or equal to 4096.0:
+While you can enter negative values, and those will work correctly, the dialogue will display negative values as values greater or equal to 4096.0:
 
 Let x be the value Valve's Campath dialog displays then:<br />
 0.0 &lt;= x &lt; 4096.0 --&gt; real value = x<br />
@@ -42,9 +42,9 @@ Let x be the value Valve's Campath dialog displays then:<br />
 
 Example:
 
-The Dialog displays an value of 8101.75.
+The Dialog displays a value of 8101.75.
 
-This value is greater than 4096 so we subtract 8192:
+This value is greater than 4096, so we subtract 8192:
 8101.75 - 8192 = -90.25
 
 So the real value is -90.25.
@@ -53,14 +53,14 @@ So the real value is -90.25.
 
 Btw Valve's DemoEdit precision of the stored values of the control points is as follows:
 
-16 bit = 1 bit for sign + 12 bit before the the point + 3 bit after the point
+16 bit = 1 bit for sign + 12 bit before the point + 3 bit after the point
 
 This means:<br />
 Greatest possible value = +4095.875<br />
 Smallest possible value = -4096.000 (?)<br />
 Smallest non zero difference between two values = +/- 0.125
 
-Of course the interpolation between the values / control points is much smother.
+Of course, the interpolation between the values / control points is much smoother.
 
 ## Interpolation
 
