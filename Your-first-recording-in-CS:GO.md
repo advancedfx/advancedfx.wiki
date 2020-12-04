@@ -21,7 +21,7 @@ This guide will go through the process of making your first basic recording in C
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
 4. **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
 If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom movie making config(s) in the cfg folder (the same place as the config.cfg).<br>
-**Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command or graphics changes, those may carry over to your gaming settings, and vice versa.
+**Beware**: If you don't use this feature, HLAE will use the same settings as your regular gaming settings, and if you make any config, command, or graphics changes, those may carry over to your gaming settings, and vice versa.
 
 5. **(Optional)** Setting a custom resolution
 6. **(Optional)** Custom command line options<br>
@@ -30,15 +30,15 @@ Note that _-insecure_ will be forced, in order to prevent joining VAC servers, s
 
 8. Click `Launch` to start CS:GO and inject HLAE.
 
-If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo so we can start setting up some necessary commands and record our demo footage.
+If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo to start setting up some necessary commands and record our demo footage.
 
 ## Loading a demo
 
 Enter `demoui` in the console to bring up the demo player. Click `Load...` and open your demo.
 
-Alternatively you can load a demo straight away by typing: `playdemo <demo>` <br>*\<demo\>* can be an absolute path to a demo, or a path relative to the `...\Counter-Strike Global Offensive\csgo` folder. 
+Alternatively, you can load a demo straight away by typing: `playdemo <demo>` <br>*\<demo\>* can be an absolute path to a demo, or a path relative to the `...\Counter-Strike Global Offensive\csgo` folder. 
 
-Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift+F2`. From the demoui menu you can control things like demo speed, rewinding, fast forwarding, pausing etc. Advanced users may choose to create binds (keyboard shortcuts) for these controls, however that will not be covered here.
+Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift+F2`. From the demoui menu, you can control things like demo speed, rewinding, fast-forwarding, pausing, etc. Advanced users may choose to create binds (keyboard shortcuts) for these controls, however, that will not be covered here.
 
 ## Useful commands
 
@@ -56,25 +56,25 @@ You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream
 
-A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] which allows you to encode directly to video files instead, but here we will focus on image recording.
+A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to encode directly to video files instead, but here we will focus on image recording.
 
-First we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
+First, we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
 
 `mirv_streams record name "C:\FolderPathExample"`
 
-**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 fps, you are looking at ~712MB of data to be written each second! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see what the total data would be: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second stream would double the size, and so on for any more streams you add. Additionally the calculator isn't applicable to users using FFMPEG to encode to video.
+**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 fps, you are looking at ~712MB of data to be written each second! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see the total data: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second stream would double the size, and so on for any more streams you add. Additionally, the calculator isn't applicable to users using FFMPEG to encode video.
 
 **How to add a normal stream**:
 
 `mirv_streams add normal <name>` <br>
 *\<name\>* will be used to manage the stream and will be the name of the folder containing the images for that stream. Giving the stream a memorable and easy to type name is recommended.
 
-A normal stream will generally look exactly the same as the original game. If you type `mirv_streams add` you will get a list of all stream "presets"; streams that offer pre-determined settings for specific effects, such as depth, matte (greenscreen) and more. After you have added a stream, you can preview it by typing:
+A normal stream will generally look exactly the same as the original game. If you type `mirv_streams add` you will get a list of all stream "presets"; streams that offer pre-determined settings for specific effects, such as depth, matte (greenscreen), and more. After you have added a stream, you can preview it by typing:
 
 `mirv_streams preview <name>` // where *\<name\>* is whatever you named the stream <br>
 `mirv_streams previewEnd` or `mirv_streams preview ""` // to stop previewing
 
-**Tip**: HLAE supports recording several streams at once, if you want to add more than one stream you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
+**Tip**: HLAE supports recording several streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
 
 ## Enable/disable sound recording
 
@@ -111,7 +111,7 @@ Alternatively you could also add _host_framerate_ to those binds, like this:<br>
 
 Once you have your scene recorded as an image sequence, you essentially have two options:
 
-1) Using a software (i.e. VirtualDub) to convert the images into video, which you then can import into your editing software
+1) Using a software (i.e., VirtualDub) to convert the images into video, which you then can import into your editing software
 2) Import the image sequence straight into your editing software (not all of them might have that feature)
 
 Note: don't forget the sound (.wav) file in the folder you recorded to as well.
