@@ -23,7 +23,7 @@ This will bring up the game launch dialog:
 
 ![launch dialogue](https://user-images.githubusercontent.com/3610128/63041304-d9999080-bec7-11e9-92a4-4081fd5f27c6.gif)
 
-First you should click the &quot;Browse ...&quot; button and browse to your game's hl.exe and select it (HLAE will remember the setting next time).
+First, you should click the &quot;Browse ...&quot; button and browse to your game's hl.exe and select it (HLAE will remember the setting next time).
 In case it's Counter-Strike, you can leave the modification set to cstrike and the rest of the options is okay for now.
 
 This dialog also allows to set various other options, including the game's resolution and the [[Render Settings|GoldSrc:Render Settings]]. You can add _-demoedit_ to the command line, which enables [[DemoEdit|GoldSrc:DemoEdit]].
@@ -55,7 +55,7 @@ If you type mirv_movie you can see a list of possible commands appear:
 ![mirv_movie commands appearing](https://user-images.githubusercontent.com/3610128/63041114-59732b00-bec7-11e9-9a16-837cc6561ee9.gif)
 
 
-First we want to change the save location and also the name of the image sequence we are going to capture.
+First, we want to change the save location and the name of the image sequence we will capture.
 
 To do that we use the command [[mirv_movie_filename|GoldSrc:mirv_movie_filename]], which we can use to set a filename or even a full path.
 
@@ -73,7 +73,7 @@ If we want we can also turn on the depthdump using the command <tt>[[mirv_movie_
 
 ![mirv_movie_depthdump command entered](https://user-images.githubusercontent.com/3610128/63041173-7c9dda80-bec7-11e9-9742-794985d6c550.gif)
 
-When enabled this gives us gray scale images that contain information on how far away objects are, which can be used for effects like Depth of Field, for example.
+When enabled this gives us grayscale images that contain information on how far away objects are, which can be used for effects like Depth of Field, for example.
 
 
 But now to a really handy feature:
