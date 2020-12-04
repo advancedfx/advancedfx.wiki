@@ -1,11 +1,11 @@
-Links to other great software. Preferably open source and free and safe to use (no adware / spyware / trojans etc). Since this is an Wiki trust no one though.
+Links to other great software. Preferably open source and free and safe to use (no adware / spyware / trojans etc). Since this is a Wiki trust no one, though.
 
 ## Related
 
 ### Source 1 engine 
 
 #### Source Demo Render
-Multithreaded, hardware accelerated solution to create high quality movies for the Source engine.
+Multithreaded, hardware-accelerated solution to create high-quality movies for the Source engine.
 https://github.com/crashfort/SourceDemoRender
 
 ####  CSGO Demo Manager
@@ -36,11 +36,11 @@ Smoofofer is a freeware tool for smoothing campaths under the old and outdated H
 https://www.7-zip.org/
 
 #### Audacity
-Free, open source, cross-platform audio software
+Free, open-source, cross-platform audio software
 https://www.audacityteam.org/
 
 #### Blender
-Blender is the free and open source 3D creation suite.
+Blender is the free and open-source 3D creation suite.
 https://www.blender.org/
 
 #### Debian
@@ -56,7 +56,7 @@ Browser
 https://www.mozilla.org/en-US/firefox/new/
 
 #### FFmpeg
-A complete, cross-platform solution to record, convert and stream audio and video.
+A complete, cross-platform solution to record, convert, and stream audio and video.
 https://ffmpeg.org/
 
 #### Froxlor
@@ -72,7 +72,7 @@ The Free & Open Source Image Editor
 https://www.gimp.org/
 
 #### HandBrake
-The open source video transcoder
+The open-source video transcoder
 https://handbrake.fr/
 
 #### Inkscape
@@ -100,11 +100,11 @@ Download Tor Browser to experience real private browsing without tracking, surve
 https://www.torproject.org/
 
 #### VLC
-VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
+VLC is a free and open-source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 https://www.videolan.org/
 
 #### winLAME
-winLAME is an easy to use encoder for many audio formats, including MP3, Opus, Ogg Vorbis and more. winLAME uses the LAME mp3 encoder. 
+winLAME is an easy to use encoder for many audio formats, including MP3, Opus, Ogg Vorbis, and more. winLAME uses the LAME mp3 encoder. 
 https://winlame.sourceforge.io/
 
 #### XMPlay
