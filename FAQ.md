@@ -28,7 +28,7 @@ There are two methods to install:
 [Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method can also install FFMPEG for you. To update an existing HLAE installation, simply run the latest HLAE_setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
 
 2. **Portable installation**<br>
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract FFMPEG if they want to use that feature.
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However, this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract FFMPEG if they want to use that feature.
 
 **Uninstalling HLAE**
 
@@ -38,7 +38,7 @@ See this guide: [[How-to-completely-uninstall-HLAE]]
 
 Yes, both 32bit and 64bit versions. Just make sure to run HLAE and Steam with the same user account and access rights!
 
-Windows XP is the most recent OS that is no longer supported, however older versions of HLAE could still work on XP.
+Windows XP is the most recent OS that is no longer supported, however, older versions of HLAE could still work on XP.
 
 ## Can HLAE get me VAC banned?
 
@@ -46,11 +46,11 @@ HLAE will force `-insecure` when launching a game, which prevents you from joini
 
 ## Do I have to keep HLAE updated?
 
-That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update can break HLAE however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
+That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update can break HLAE, however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
 
 ## What is FFMPEG?
 
-FFMPEG is a video transcoding library used by HLAE for recording directly to video files. Without FFMPEG you will need to assemble the resulting images into a video file using external software such as VirtualDub. More info on how to use it in HLAE:
+FFMPEG is a video transcoding library used by HLAE for recording directly to video files. Without FFMPEG, you will need to assemble the resulting images into a video file using external software such as VirtualDub. More info on how to use it in HLAE:
 * Source / CS:GO: [[mirv_streams|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] (there is also a [[tutorial|How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted]] for it).
 * GoldSrc / CS 1.6: [[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]]
 
@@ -69,14 +69,14 @@ A few factors to consider:
 
 ## Error when starting HLAE.exe
 
-If you are using the portable/zip version of HLAE, make sure to extract the entire contents of the archive and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
+If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
-## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
+## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
 * Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
 * _[zip version]_ Make sure that you have extracted all files from the download into a folder you like
 * Start the game without HLAE once so that Steam has a chance to update the files, then try launching with HLAE again
-* Make sure you are not signed into any beta: First right click the game in the Steam library, select Properties and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
+* Make sure you are not signed into any beta: First, right-click the game in the Steam library, select Properties, and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
 * In Steam, verify that your game installation is not corrupted by clicking _Verify Integrity of Game Files_ under the _Local Files_ tab of the game's properties
 
 ## Image injection failed / Launch failed
@@ -88,17 +88,17 @@ The following programs are known to cause problems with HLAE:
 - Faceit anti-cheat
 - Comodo Cloud anti-virus
 
-Please try to add an exception for HLAE / temporary disable or uninstall the anti-cheat(s).
+Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
 # Game (engine) specific problems
 
 ## [[Source engine|Source:FAQ]]
 
-For Source engine games (i.e. Counter-Strike: Global-Offensive) see [[Source:FAQ]]
+For Source engine games (i.e., Counter-Strike: Global-Offensive) see [[Source:FAQ]]
 
 ## [[GoldSrc engine|GoldSrc:FAQ]]
 
-For GoldSrc engine games (i.e. Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FAQ]]
+For GoldSrc engine games (i.e., Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FAQ]]
 
 # Tips
 
