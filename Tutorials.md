@@ -4,6 +4,7 @@
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
 * [(CS:GO) Smoother demos](#Smoother-demos)
 * [(CS:GO) Flash removal](#flash-removal)
+* [(CS:GO) Remove smoke from smoke grenades](#remove-smoke-from-smoke-grenades)
 * [(CS:GO) Disable distance fading of props](#disable-distance-fading-of-props)
 * [(CS:GO) Remove graffiti](#remove-graffiti)
 * [(CS:GO) Remove nametags](#remove-nametags)
@@ -60,6 +61,22 @@ If you want to bind them to a key use this:
 ```bind <key> "mirv_cvar_unhide_all; sv_cheats 1; mat_suppress effects/flashbang.vmt; mat_suppress effects/flashbang_white.vmt"```
 
 Pressing the key will toggle flashes off/on.
+
+## Remove smoke from smoke grenades
+
+```
+mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1_smokegrenade" noDraw
+mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1_fire" noDraw
+mirv_streams edit streamName smokeOverlayAlphaFactor 0 // hides the smoke overlay when entering the smoke
+```
+Optional commands, if the previous ones weren't enough:
+```
+mirv_streams edit streamName otherAction noDraw
+mirv_streams edit streamName actionFilter add "effects/overlaysmoke" noDraw
+mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1" noDraw
+mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1_emods" noDraw
+mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1_emods_impactdust" noDraw
+```
 
 ## Disable distance fading of props
 
