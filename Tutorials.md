@@ -71,7 +71,6 @@ mirv_streams edit streamName smokeOverlayAlphaFactor 0 // hides the smoke overla
 ```
 Optional commands, if the previous ones weren't enough:
 ```
-mirv_streams edit streamName otherAction noDraw
 mirv_streams edit streamName actionFilter add "effects/overlaysmoke" noDraw
 mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1" noDraw
 mirv_streams edit streamName actionFilter add "particle/vistasmokev1/vistasmokev1_emods" noDraw
