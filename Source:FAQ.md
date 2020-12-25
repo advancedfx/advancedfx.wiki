@@ -8,6 +8,7 @@ This FAQ is Source Engine (i.e. CS:GO) specific, the general [[FAQ can be found 
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
   * [How to fix laggy demos?](#how-to-fix-laggy--stuttering-demos)
+  * [How to remove flashes, smokes, or black molotov smoke?](#how-to-remove-flashes-smokes-or-molotov-smoke)
   * [Why can't I exec afx\wh or afx\updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
   * [Why is my matte stream black?](#why-is-my-matte-stream-black)
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
@@ -42,7 +43,11 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 See the [[smoother demos|Source:Smoother-Demos]] guide.
 
-## Why can't I exec afx\wh or afx\updateWorkaround?
+## How to remove flashes, smokes, or black molotov smoke?
+
+See the [[Tutorials#beginners-section]].
+
+## Why can't I exec afx/wh or afx/updateWorkaround?
 
 1. _[zip version]_ Make sure there are no special characters in the file path to HLAE
 2. Make sure you use the latest HLAE version
