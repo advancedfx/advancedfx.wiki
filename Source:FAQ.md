@@ -8,7 +8,7 @@ This FAQ is Source Engine (i.e. CS:GO) specific, the general [[FAQ can be found 
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Frequently Asked Questions**
   * [How to fix laggy demos?](#how-to-fix-laggy--stuttering-demos)
-  * [How to remove flashes, smokes, or black molotov smoke?](#how-to-remove-flashes-smokes-or-molotov-smoke)
+  * [How to remove flashes, smokes, or black molotov smoke?](#how-to-remove-flashes-smokes-or-black-molotov-smoke)
   * [Why can't I exec afx\wh or afx\updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
   * [Why is my matte stream black?](#why-is-my-matte-stream-black)
   * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
