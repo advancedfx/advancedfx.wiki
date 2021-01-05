@@ -3,6 +3,7 @@
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does HLAE work on Windows Vista / 7?](#does-HLAE-work-on-windows-vista--windows-7)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
+  * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
   * [What is FFMPEG?](#what-is-ffmpeg)
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
@@ -36,7 +37,6 @@
       * [Game bug: CS 1.6 dynamic crosshair bug with viewdemo](#game-bug-cs-16-dynamic-crosshair-bug-with-viewdemo)
     * **Frequently Asked Questions**
       * [How do I use HLAE with mod X?](#how-do-i-use-hlae-with-mod-x)
-      * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
       * [How to use DemoEdit with HLAE?](#how-to-use-demoedit-with-hlae)
     * **Team Fortress Classic**
       * [TFC: Stuck on blackscreen](#tfc-stuck-on-blackscreen)
@@ -73,6 +73,14 @@ Windows XP is the most recent OS that is no longer supported, however, older ver
 ## Can HLAE get me VAC banned?
 
 HLAE will force `-insecure` when launching a game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
+
+## Can I use HLAE with NOSTEAM or cracked versions?
+
+HLAE is developed for and tested with genuine Steam versions only.
+While you might find help on sites like http://www.movienations.com/
+the HLAE team does not support NOSTEAM or cracked versions.
+
+Instead we encourage you to use a genuine Steam version in [Offline Mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). Also for the purpose of movie making an old VAC banned account is more than enough.
 
 ## Do I have to keep HLAE updated?
 
@@ -251,14 +259,6 @@ Next you have to chose the correct hl.exe game file:
 It's the one which is located in the folder where you found your mod's folder.
 
 Now you should be ready to use your mod with HLAE, apart from mod specific features.
-
-## Can I use HLAE with NOSTEAM or cracked versions?
-
-HLAE is developed for and tested with genuine Steam versions only.
-While you might find help on sites like http://www.movienations.com/
-the HLAE team does not support NOSTEAM or cracked versions.
-
-Instead we encourage you to use a genuine Steam version in [Offline Mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). Also for the purpose of movie making an old VAC banned account is more than enough.
 
 ## How to use DemoEdit with HLAE?
 
