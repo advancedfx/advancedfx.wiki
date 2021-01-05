@@ -11,8 +11,22 @@
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
-  * [Source](#source-engine)
-  * [GoldSrc](#goldsrc-engine)
+  * **Source**
+    * [New user](#new-user)
+    * **Frequently Asked Questions**
+      * [How to fix laggy demos?](#how-to-fix-laggy--stuttering-demos-especially-when-recording)
+      * [How to remove flashes, smokes, or black molotov smoke?](#how-to-remove-flashes-smokes-or-black-molotov-smoke)
+      * [Why can't I exec afx/wh or afx/updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
+      * [Why is my matte stream black?](#why-is-my-matte-stream-black)
+      * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
+      * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
+      * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
+      * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
+      * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
+      * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
+    * [HLAE command list for Source](#sourcecommands)
+    * [Tutorials](#tutorials)
+  * **GoldSrc**
 * **Tips**
   * [Avoid getting game updates during movie production](#avoid-getting-game-updates-during-movie-production)
   * [Fixing broken .NET installations](#fixing-broken-net-installations)
@@ -86,19 +100,73 @@ This is usually caused by anti-cheats or sometimes anti-virus software.
 The following programs are known to cause problems with HLAE:
 - ChallengeMe.gg anti-cheat client
 - Faceit anti-cheat
+- ESEA Client anti-cheat
 - Comodo Cloud anti-virus
 
 Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
 # Game (engine) specific problems
 
-## [[Source engine|Source:FAQ]]
+## Source engine
 
-For Source engine games (i.e., Counter-Strike: Global-Offensive) see [[Source:FAQ]]
+## New user
 
-## [[GoldSrc engine|GoldSrc:FAQ]]
+If you are new to HLAE or the AfxHookSource hook, we recommend starting here:<br> [[AfxHookSource]]
 
-For GoldSrc engine games (i.e., Half-Life 1, Counter-Strike 1.6) see [[GoldSrc:FAQ]]
+# Frequently Asked Questions
+
+## How to fix laggy / stuttering demos, especially when recording?
+
+See the [[smoother demos|Source:Smoother-Demos]] guide.
+
+## How to remove flashes, smokes, or black molotov smoke?
+
+See the [[Tutorials#beginners-section]].
+
+## Why can't I exec afx/wh or afx/updateWorkaround?
+
+1. _[zip version]_ Make sure there are no special characters in the file path to HLAE
+2. Make sure you use the latest HLAE version
+
+## Why is my matte stream black?
+
+See the question / answer above (special characters in the file path)
+
+## Is fov_cs_debug bugged with scopes?
+
+Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+
+## How to make a campath?
+
+See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow examples|Source:mirv_campath#workflow-examples]] listed there.)
+
+## Why doesn't the fov changes on my campaths?
+
+If `mirv_fov` is set to a value, it will override the campath fov values. Enter `mirv_fov default` to reset it and then play the campath.
+
+## How to record the viewmodel only on a matte stream?
+
+See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
+
+## How to do a static gun camera?
+
+You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
+
+## Why do firstperson sounds not follow the player?
+
+This is a rare bug that is not quite understood, but one known fix is to remove `-tools` from your launch options if you have it.
+
+# [[Source:Commands]]
+
+A list of commands unique to the AfxHookSource hook.
+
+# [[Tutorials]]
+
+A list of tutorials covering various workflows.
+
+## GoldSrc engine
+
+TBA
 
 # Tips
 
