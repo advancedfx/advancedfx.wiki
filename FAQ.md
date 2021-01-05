@@ -27,7 +27,7 @@
     * [HLAE command list for Source](#sourcecommands)
     * [Tutorials](#tutorials)
   * **GoldSrc**
-    * [New user](#new-user)
+    * [First steps](#first-steps)
     * **Errors and problems**
       * [Random crashes with viewdemo / demoedit](#random-crashes-with-viewdemo--demoedit)
       * [Captured images messed up](#captured-images-messed-up)
@@ -182,9 +182,9 @@ A list of tutorials covering various workflows.
 
 # GoldSrc engine
 
-## New user
+## First steps
 
-If you are new to AfxHookGoldSrc try to follow this tutorial first, it usually solves several questions and problems already: [[GoldSrc:First Steps]]
+If you are new to AfxHookGoldSrc try to follow this tutorial first, it usually solves several questions and problems already:<br> [[GoldSrc:First Steps]]
 
 # Errors and problems
 
