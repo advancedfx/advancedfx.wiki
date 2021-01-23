@@ -22,6 +22,7 @@
 
 ### Advanced section
 * [(CS:GO) POV weapon only stream](#csgo-pov-weapon-only-stream)
+* [(CS:GO) Smoke only matte stream](#csgo-smoke-only-matte-stream)
 * [(CS:GO) Replace the sky](#tutorial-csgo-replace-sky-with-mirv_streams-on-nuke--inferno--train)
 * [(CS:GO) How to use FFMPEG in HLAE](#how-to-use-ffmpeghlae-to-record-with-ready-to-use-config)
 * [(CS:GO) How to change Panorama UI](#how-to-change-panorama-ui)
@@ -160,6 +161,10 @@ Guide on how to properly uninstall HLAE and reset game settings.
 ## [[CS:GO POV weapon only stream]]
 
 How to make a matte stream with only the viewmodel.
+
+## [[CS:GO Smoke only matte stream]]
+
+How to make a smoke only matte stream.
 
 ## [[Tutorial: CS:GO: Replace sky with mirv_streams on nuke / inferno / train]]
 
