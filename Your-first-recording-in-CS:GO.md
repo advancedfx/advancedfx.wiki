@@ -111,7 +111,7 @@ Alternatively you could also add _host_framerate_ to those binds, like this:<br>
 
 Once you have your scene recorded as an image sequence, you essentially have two options:
 
-1) Using a software (i.e., VirtualDub) to convert the images into video, which you then can import into your editing software
+1) Use a software (i.e., VirtualDub) to convert the images into video, which you then can import into your editing software
 2) Import the image sequence straight into your editing software (not all of them might have that feature)
 
 Note: don't forget the sound (.wav) file in the folder you recorded to as well.
