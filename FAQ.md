@@ -20,6 +20,7 @@
       * [Why can't I exec afx/wh or afx/updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
       * [Why is my matte stream black?](#why-is-my-matte-stream-black)
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
+      * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
       * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
       * [Why does my campath make sharp turns or not following the path correctly?](#why-does-my-campath-make-sharp-turns-or-not-following-the-path-correctly)
       * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
@@ -161,6 +162,13 @@ See the question / answer above (special characters in the file path)
 ## Is fov_cs_debug bugged with scopes?
 
 Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+
+## Can I change weapon skins to their default skin?
+
+1. `mirv_cvar_unhide_all`
+2. `cl_custom_material_override 0`
+
+**Note:** If custom glove skins are present, those will turn black or glossy which is possibly a bug.
 
 ## How to make a campath?
 
