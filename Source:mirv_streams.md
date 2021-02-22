@@ -264,14 +264,14 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 `cableAction <actionName>`<br>
 `playerModelsAction <actionName>`<br>
 `weaponModelsAction <actionName>`<br>
-`statTrakAction <actionName>`<br>
+`statTrakAction <actionName>` // _the statTrak counter on weapons_<br>
 `shellModelsAction <actionName>`<br>
 `otherModelsAction <actionName>`<br>
 `decalTexturesAction <actionName>`<br>
 `effectsAction <actionName>`<br>
 `shellParticleAction <actionName>`<br>
 `otherParticleAction <actionName>`<br>
-`stickerAction <actionName>`<br>
+`stickerAction <actionName>` // _stickers on weapons_<br>
 `errorMaterialAction <actionName>`<br>
 `otherAction <actionName>`<br>
 `writeZAction <actionName>`<br>
