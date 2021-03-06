@@ -29,6 +29,13 @@ https://nemstools.github.io/
 Smoofofer is a freeware tool for smoothing campaths under the old and outdated HLAE .bvh files.
 <strike>http://chainer.projektas.in/smoofofer/</strike> (link broken, sorry)
 
+## Other games
+
+### CODMVM
+CODMVM is a collection of mods for various games (COD / Battlefield),
+that help content creators record previously unobtainable cinematic game footage.  
+https://codmvm.com/
+
 ## Unrelated
 
 #### 7-Zip  
