@@ -9,7 +9,7 @@
 mirv_streams actions add glowColorMap blastGlow
 
 mirv_streams actions edit blastGlow load "C:\Users\Dominik\Desktop\blast.afxlut" // update this path to yours.
-mirv_streams actions edit exampleGlow normalize 1 // Needs HLAE 2.110.0.
+mirv_streams actions edit blastGlow normalize 1 // Needs HLAE 2.110.0.
 
 mirv_streams add baseFx blast
 mirv_streams edit blast forceBuildingCubeMaps 0
