@@ -29,6 +29,7 @@ This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
 [[-mirv_aim|GoldSrc:-mirv_aim]]<br />
 [[-mirv_recordmovie|GoldSrc:-mirv_recordmovie]]<br />
 [[-mirv_zoom|GoldSrc:-mirv_zoom]]<br />
+[[mirv_agr|GoldSrc:mirv_agr]]<br />
 [[mirv_aim_layers|GoldSrc:mirv_aim_layers]]<br />
 [[mirv_aim_lingertime|GoldSrc:mirv_aim_lingertime]]<br />
 [[mirv_aim_offset|GoldSrc:mirv_aim_offset]]<br />
