@@ -119,7 +119,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 * Make sure you are not signed into any beta: First, right-click the game in the Steam library, select Properties, and check the betas tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you had to sign out of the beta(s)
 * In Steam, verify that your game installation is not corrupted by clicking _Verify Integrity of Game Files_ under the _Local Files_ tab of the game's properties
 * _[CS:GO]_ If you have an addons folder in the Counter-Strike Global Offensive\csgo folder, either rename, move or delete it
-* Changing `mat_queue_mode` can cause demo crashes, especially if it's set to `0` in your config/video.txt and then changing it to `-1` in-game
+* Changing `mat_queue_mode` can cause demo crashes, make sure it's set to the same value in your cfg/video.txt as in-game
 
 ## Image injection failed / Launch failed
 
