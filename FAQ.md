@@ -22,7 +22,7 @@
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
       * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
       * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
-      * [Why does my campath make sharp turns or not following the path correctly?](#why-does-my-campath-make-sharp-turns-or-not-following-the-path-correctly)
+      * [Why does my campath make sharp turns or fly through walls?](#why-does-my-campath-make-sharp-turns-or-fly-through-walls)
       * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
       * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
@@ -175,9 +175,10 @@ Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to 
 
 See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow examples|Source:mirv_campath#workflow-examples]] listed there.)
 
-## Why does my campath make sharp turns or not following the path correctly?
+## Why does my campath make sharp turns or fly through walls?
 
 You may have pushed the interpolation beyond its limits. Here are a few tips and tricks:
+* Use `mirv_campath draw enabled 1` to see a visual representation of the path
 * Add more time between the keyframes, ideally a minimum of 1-2 seconds
 * If several keyframes are close to each other, try removing one of them
 * Adjust the position of the keyframe(s) slightly to see if it changes the curve(s)
