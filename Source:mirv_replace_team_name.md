@@ -18,7 +18,7 @@ Enter `mirv_replace_team_name` in the console to get more help.
 
 ### Set team logo
 
-Avaialble logos (filename.svg) can be found in "root\materials\panorama\images\tournaments\teams" of pak01_dir.vpk or add your own ones in "csgo\materials\panorama\images\tournaments\teams" folder on disk.
+Available logos (filename.svg) can be found in "root\materials\panorama\images\tournaments\teams" of pak01_dir.vpk or add your own ones in "csgo\materials\panorama\images\tournaments\teams" folder on disk.
 
 The name is the filename without extension, example:  
 `mirv_replace_team_name add 2 "logoImageString=astr"`
@@ -32,7 +32,7 @@ Currently available names:
 
 The logoImageString must be empty for this to work.
 
-Avaialble logos (filename.png) can be found in "root\materials\panorama\images\flags" of pak01_dir.vpk or add your own ones in "csgo\materials\panorama\images\flags" folder on disk.
+Available logos (filename.png) can be found in "root\materials\panorama\images\flags" of pak01_dir.vpk or add your own ones in "csgo\materials\panorama\images\flags" folder on disk.
 
 The name is the filename without extension, example:  
 `mirv_replace_team_name add 3 "flagImageString=nz" "logoImageString="`
