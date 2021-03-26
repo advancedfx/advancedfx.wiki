@@ -34,8 +34,8 @@ The logoImageString must be empty for this to work.
 
 Avaialble logos (filename.png) can be found in "root\materials\panorama\images\flags" of pak01_dir.vpk or add your own ones in "csgo\materials\panorama\images\flags" folder on disk.
 
-The name is the filename without extension, example:
-mirv_replace_team_name add 3 "flagImageString=nz" "logoImageString="
+The name is the filename without extension, example:  
+`mirv_replace_team_name add 3 "flagImageString=nz" "logoImageString="`
 
 Currently available names:
 ```
