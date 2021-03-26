@@ -37,6 +37,11 @@ Avaialble logos (filename.png) can be found in "root\materials\panorama\images\f
 The name is the filename without extension, example:
 mirv_replace_team_name add 3 "flagImageString=nz" "logoImageString="
 
+Currently available names:
+```
+ae, ar, at, au, be, bg, br, by, ca, cc, ch, cl, cn, cz, de, dk, dz, ee, es, eu, fi, fr, gb, gp, gr, hk, hr, hu, id, ie, il, in, ir, is, it, jp, kr, kz, lt, lu, lv, ly, mk, mo, mx, my, nl, no, nz, pe, ph, pk, pl, pt, re, ro, rs, ru, sa, se, sg, si, sk, sq, th, tr, tw, ua, us, ve, vn, za
+```
+
 # See also
 
 * [[Source:mirv_replace_name]]
