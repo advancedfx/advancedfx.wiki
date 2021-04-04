@@ -179,6 +179,7 @@ See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow exampl
 
 You may have pushed the interpolation beyond its limits. Here are a few tips and tricks:
 * Use `mirv_campath draw enabled 1` to see a visual representation of the path
+* Create the keyframes in slowmotion rather than pausing the demo
 * Add more time between the keyframes, ideally a minimum of 1-2 seconds
 * If several keyframes are close to each other, try removing one of them
 * Adjust the position of the keyframe(s) slightly to see if it changes the curve(s)
