@@ -183,6 +183,7 @@ You may have pushed the interpolation beyond its limits. Here are a few tips and
 * If several keyframes are close to each other, try removing one of them
 * Adjust the position of the keyframe(s) slightly to see if it changes the curve(s)
 * The campath system is not ideal for sudden changes, such as switching directions or positions too quickly
+* As a last resort you could set the [[interpolation to linear|Source:mirv_campath#3-campath-with-only-2-keyframes-requires-linear-interpolation]], but that will remove the smooth movements
 
 ## Why doesn't the fov changes on my campaths?
 
