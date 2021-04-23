@@ -23,3 +23,4 @@ For games other than CS:GO you might need to adjust the threshold (if their un-z
 
 * [[Source:Commands]]
 * [[Source:Order of camera overrides]]
+* [[CS:GO Calculate real FOV from engine FOV   mirv_fov]]
