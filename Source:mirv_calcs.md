@@ -87,10 +87,9 @@ You can use these for handleAttachment to let the camera focus on that specific 
 
 * muzzle_flash
 
-# Example config
-
-- priusfx_20190125T1132Z.zip: https://drive.google.com/open?id=14frey2ImG5TxnK5q1Ct2mAnH7B_pO7Yh
-
 # See also
 
 - [[Tutorial: Spectator smooth]]
+- [[Example: mirv_calcs: move camera around player origin]]
+- [[Example: mirv_calcs: move camera around weapon origin]]
+- priusfx_20190125T1132Z.zip: https://drive.google.com/open?id=14frey2ImG5TxnK5q1Ct2mAnH7B_pO7Yh
