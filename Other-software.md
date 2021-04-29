@@ -22,6 +22,10 @@ https://code.google.com/archive/p/coldemoplayer/
 
 ### Other tools
 
+### io_import_vmf 
+A Valve Map Format (.vmf) and Valve Material Type (.vmt) importer for Blender.  
+https://github.com/lasa01/io_import_vmf
+
 #### Nem's Tools
 https://nemstools.github.io/
 
