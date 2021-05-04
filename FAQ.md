@@ -114,7 +114,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 ## Common error codes
 
-* _[Work in Progress]_
+* 13: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * 2000: The injector.exe is either blocked or removed by antivirus / Windows Defender
 * 2001:
   * Anti-cheat or antivirus software is blocking HLAE
