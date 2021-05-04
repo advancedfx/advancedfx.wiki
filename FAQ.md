@@ -9,7 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
-  * [Common error codes](#common-error-codes)
+  * [Common errors with possible solutions](#common-errors-with-possible-solutions)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
@@ -112,7 +112,7 @@ A few factors to consider:
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
-## Common error codes
+## Common errors with possible solutions
 
 * **13**: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **2000**: The injector.exe is either blocked or removed by antivirus / Windows Defender
@@ -124,6 +124,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * 5: The path to the game .exe is incomplete
   * 267: The path to the game .exe is incorrect
   * 740: Make sure the game .exe is **not** running as admin
+* `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version because of a recent game update
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
