@@ -114,12 +114,12 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 ## Common error codes
 
-* 13: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
-* 2000: The injector.exe is either blocked or removed by antivirus / Windows Defender
-* 2001:
+* **13**: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
+* **2000**: The injector.exe is either blocked or removed by antivirus / Windows Defender
+* **2001**:
   * Anti-cheat or antivirus software is blocking HLAE
   * The path to the game .exe is empty
-* 2002:
+* **2002**:
   * 2: The file extension in the path to the game .exe is incomplete
   * 5: The path to the game .exe is incomplete
   * 267: The path to the game .exe is incorrect
