@@ -9,7 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
-  * [Common error codes with possible solutions](#common-error-codes-with-possible-solutions)
+  * [Common error codes](#common-error-codes)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
@@ -112,7 +112,7 @@ A few factors to consider:
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
-## Common error codes with possible solutions
+## Common error codes
 
 * _[Work in Progress]_
 * 2000: The injector.exe is either blocked or removed by antivirus / Windows Defender
