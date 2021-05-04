@@ -9,6 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
+  * [Common error codes with possible solutions](#common-error-codes-with-possible-solutions)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
@@ -111,6 +112,19 @@ A few factors to consider:
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
+## Common error codes with possible solutions
+
+* _[Work in Progress]_
+* 2000: The injector.exe is either blocked or removed by antivirus / Windows Defender
+* 2001:
+  * Anti-cheat or antivirus software is blocking HLAE
+  * The path to the game .exe is empty
+* 2002:
+  * 2: The file extension in the path to the game .exe is incomplete
+  * 5: The path to the game .exe is incomplete
+  * 267: The path to the game .exe is incorrect
+  * 740: Make sure the game .exe is **not** running as admin
+
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
 * Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
@@ -123,13 +137,13 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 ## Image injection failed / Launch failed
 
-This is usually caused by anti-cheats or sometimes anti-virus software.
+This is usually caused by anti-cheat or sometimes antivirus software.
 
 The following programs are known to cause problems with HLAE:
 - ChallengeMe.gg anti-cheat client
 - Faceit anti-cheat
 - ESEA Client anti-cheat
-- Comodo Cloud anti-virus
+- Comodo Cloud antivirus
 
 Please try to add an exception for HLAE / temporarily disable or uninstall the anti-cheat(s).
 
