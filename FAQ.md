@@ -120,7 +120,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * Anti-cheat or antivirus software is blocking HLAE
   * The path to the game .exe is empty
 * **2002**:
-  * 2: The file extension in the path to the game .exe is incomplete
+  * 2: The file extension in the path to the game .exe is incomplete or incorrect
   * 5: The path to the game .exe is incomplete
   * 267: The path to the game .exe is incorrect
   * 740: Make sure the game .exe is **not** running as admin
