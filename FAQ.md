@@ -115,15 +115,17 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 ## Common errors with possible solutions
 
 * **13**: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
-* **2000**: The injector.exe is either blocked or removed by antivirus / Windows Defender
-* **2001** _(Any of these could be the solution)_
+* **2000**
+  * The injector.exe is either blocked or removed by antivirus / Windows Defender
+  * The .zip content needs to be extracted
+* **2001**
   * Anti-cheat or antivirus software is blocking HLAE
   * The path to the game .exe is empty or incorrect
-* **2002** _(Any of these could be the solution)_
-  * 2: The file extension in the path to the game .exe is incomplete or incorrect
-  * 5: The path to the game .exe is incomplete
-  * 267: The path to the game .exe is incorrect
-  * 740: Make sure the game .exe is **not** running as admin
+* **2002**
+  * The file extension in the path to the game .exe is incomplete or incorrect
+  * The path to the game .exe is incomplete
+  * The path to the game .exe is incorrect
+  * Make sure the game .exe is **not** running as admin
 * `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version because of a recent game update
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
