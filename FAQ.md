@@ -118,7 +118,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 * **2000**: The injector.exe is either blocked or removed by antivirus / Windows Defender
 * **2001** _(Any of these could be the solution)_
   * Anti-cheat or antivirus software is blocking HLAE
-  * The path to the game .exe is empty
+  * The path to the game .exe is empty or incorrect
 * **2002** _(Any of these could be the solution)_
   * 2: The file extension in the path to the game .exe is incomplete or incorrect
   * 5: The path to the game .exe is incomplete
