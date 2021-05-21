@@ -116,7 +116,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 * **13**: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **2000**
-  * The injector.exe is either blocked or removed by antivirus / Windows Defender
+  * The injector.exe is either blocked or removed by antivirus, anti-cheat software or Windows Defender
   * The .zip contents need to be extracted
 * **2001**
   * Anti-cheat or antivirus software is blocking HLAE
