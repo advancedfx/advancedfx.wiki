@@ -9,7 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
-  * [Common errors with possible solutions](#common-errors-with-possible-solutions)
+  * [Common error codes with possible solutions](#common-error-codes-with-possible-solutions)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
@@ -112,7 +112,7 @@ A few factors to consider:
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
-## Common errors with possible solutions
+## Common error codes with possible solutions
 
 * **13**: File(s) are missing; make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **2000**
