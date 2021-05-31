@@ -93,7 +93,7 @@ glow_outline_width 20 // Big outline
 ## Edit Panorama UI / other game files
 
 - See [[How to change Panorama UI]].
-- File for death notification colors in panoramaUI is hud.css
+- File for death notification colors in panoramaUI is huddeathnotices.css
 - The over head names are controlled by Panorama UI in styles\\hud\\hudreticle.css, (see .playerid--team-(c)t related CSS selectors there)" , also add CSS for playerid__name:
 ```
 .playerid--team-t .playerid__name {
