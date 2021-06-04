@@ -27,9 +27,13 @@ Syntax: <tt>mirv_fix physicsMaxFps _\<fValue\>_</tt>
 
 See [[Smoother Demos|Source:Smoother Demos]]
 
-## mirv_fix selectedPlayerGlow 0|1
+## mirv_fix selectedPlayerGlow
 
-Allows to turn off (0) the white glow for the currently spectated player in spectator xray, which is on by default (1).
+Controls the white glow for the currently spectated player in spectator x-ray.
+
+* **0**: force off
+* **1**: default
+* **2**: force always on
 
 See also: [[CS:GO Changing X Ray color]]
 
