@@ -24,6 +24,7 @@
 * Counter-Strike: Source v34
 * Team Fortress 2
 * Momentum
+* GoldSrc Games (HL, CS1.6, etc.)
 
 # What does it do?
 
@@ -40,28 +41,30 @@
 
 ## Counter-Strike: Global Offensive ONLY with [[mirv_streams|Source:mirv_streams]]
 ```
-host_timescale 0 
-host_framerate 30 
-mirv_streams record agr enabled [...] 
-mirv_streams record agr recordPlayers [...] 
-mirv_streams record agr recordCamera [...] 
-mirv_streams record agr recordWeapons [...]
-mirv_streams record agr recordProjectiles [...]
-mirv_streams record agr recordViewmodel [...]
-mirv_streams record agr recordInvisible [...]
+host_timescale 0
+host_framerate 30
+mirv_streams record agr enabled 0|1
+mirv_streams record agr recordPlayers 0|1
+mirv_streams record agr recordInvisible 0|1
+mirv_streams record agr recordWeapons 0|1
+mirv_streams record agr recordProjectiles 0|1
+mirv_streams record agr recordCamera 0|1
+mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex>
+mirv_streams record agr recordViewmodels -1|0|<PlayerIndex>
 ```
 
-## CS:GO, CS:S v34 and TF2 without [[mirv_streams|Source:mirv_streams]]
+## CS:GO, CS:S v34, TF2, Momentum and GoldSrc without [[mirv_streams|Source:mirv_streams]]
 ```
 host_timescale 0 
 host_framerate 30
-mirv_agr enabled [...] - Enable / disable recording (Has to be enabled before loading the demo if you want to use AGR!).
-mirv_agr recordCamera [...]
-mirv_agr recordPlayers [...]
-mirv_agr recordWeapons [...]
-mirv_agr recordProjectiles [...]
-mirv_agr recordViewmodel [...]
-mirv_agr recordInvisible [...]
+mirv_agr enabled 0|1 - Enable / disable recording (Has to be enabled before loading the demo if you want to use AGR!).
+mirv_agr recordCamera 0|1
+mirv_agr recordPlayers 0|1
+mirv_agr recordWeapons 0|1
+mirv_agr recordProjectiles 0|1
+mirv_agr recordPlayerCameras -1|0|<PlayerIndex>
+mirv_agr recordViewmodels -1|0|<PlayerIndex>
+mirv_agr recordInvisible 0|1
 mirv_agr debug 0|1|2 - Debug level
 mirv_agr start <FilePath\Name.agr>
 mirv_agr stop - Stop recording.
@@ -83,20 +86,28 @@ Requires Blender 2.8 or later:
 ## 1. Choose your commands
 
 ```
-host_timescale 0; 
-host_framerate 30; 
-mirv_streams record agr enabled 1; 
-mirv_streams record agr recordPlayers 1;
-mirv_streams record agr recordCamera 1; 
-mirv_streams record agr recordWeapons 0;
-mirv_streams record agr recordProjectiles 0;
-mirv_streams record agr recordViewmodel 0; 
-mirv_streams record agr recordInvisible 1; 
+host_timescale 0
+host_framerate 30
+mirv_streams record agr enabled 1
+mirv_streams record agr recordPlayers 1
+mirv_streams record agr recordInvisible 0
+mirv_streams record agr recordWeapons 1
+mirv_streams record agr recordProjectiles 0
+mirv_streams record agr recordCamera 0
+mirv_streams record agr recordPlayerCameras <PlayerIndex>
+mirv_streams record agr recordViewmodels <PlayerIndex>
 ```
 
-With these commands you will only record the Character Models and **splits up** the Running- and Death animation. **"record agr recordInvisible 0" won't record the spectated Player, but Running- and Death animation will be merged together.** Weapons, viewmodel and grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure! Weapons and viewmodel can be easily added manually afterwards.
+To get the Playerindex use the command:
+```
+mirv_listentities isPlayer=1
+```
 
-Pro:
+With these commands you will record the character, viewmodel and weapon models. Grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure!
+
+
+### Pros und Cons for **not** recording Viewmodels and Weapons
+Pros:
 + Smaller file size
 + Decreasing import time
 + More flexibility in terms of Animations (e.g. custom death animations)
@@ -108,7 +119,7 @@ Cons:
 
 
 ## 2. Recording
-
+* Make sure that you record in free camera. Do not spectate in first or third person, if you record PlayerCameras and Viewmodels!
 * The default save path is <tt>Counter-Strike Global Offensive\untitled_rec\takexxxx</tt>.
 * Follow the [[Source:Smoother-Demos]] before recording. Which prevets your Demo from lags.
 * Commands for the [CS:GO mirv_stream](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#counter-strike-global-offensive-only-with-mirv_streams) method:
