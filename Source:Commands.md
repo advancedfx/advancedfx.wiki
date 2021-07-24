@@ -26,6 +26,7 @@ Command | Source 1 game support | Purpose
 [[mirv_input\|Source:mirv_input]] | several | Override game camera and control
 [[mirv_listentities\|Source:mirv_listentities]] | CS:GO | Information about entities (objects) in the game engine
 [[mirv_loadlibrary\|Source:mirv_loadlibrary]] | several | Load a DLL into CS:GO
+[[mirv_models\|Source:mirv_models]] | CS:GO | Replace models
 [[mirv_pgl\|Source:mirv_pgl]] | CS:GO | Connect / control the game via websocket to your own program and transfer data such as game events and more
 [[mirv_pov\|Source:mirv_pov]] | CS:GO | Turn a GOTV demo into a fake POV (in-eye) demo
 [[mirv_replace_name\|Source:mirv_replace_name]] | CS:GO | Override player names
