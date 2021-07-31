@@ -124,7 +124,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * Anti-cheat or antivirus software is blocking HLAE
   * The path to the game .exe is empty or incorrect in the HLAE launcher settings
 * **2002**
-  * The file extension in the path to the game .exe is incomplete or incorrect
+  * The file extension in the path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * The path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * Make sure the game .exe is **not** running as admin
 * `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version because of a recent game update
