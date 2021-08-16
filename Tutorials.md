@@ -37,7 +37,9 @@
 * [(CS:GO) Changing x-ray colour](#csgo-changing-x-ray-color)
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
-* [[AfxRgbaLut - Color lookup table format]]
+
+### Programmer section
+* [[AfxRgbaLut - Color Lookup Table format]]
 
 ## [[Your first recording in CS:GO]]
 
