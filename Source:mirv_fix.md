@@ -41,6 +41,9 @@ See also: [[CS:GO Changing X Ray color]]
 
 This breaks e.g. the player model animations of the entity index set, but in-return makes things work in case the demo contains data about that entity, but the update is not triggered. This will help for checking some older demos for coach bug abuse in case where the replay / game would disagree with other detection tools that relay only on the network origin and angles otherwise: [[Example: Coach bug verification with mirv_calcs]]
 
+## mirv_fix suppressFileCRCCheck
+Enabled by default, only relevant for spectator no-insecure version of HLAE though usually.
+
 # See also
 
 * [[Source:Commands]]
