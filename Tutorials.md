@@ -18,6 +18,7 @@
 * [Fix CS:GO bomb plant brightness](#how-to-fix-csgo-bomb-plant-brightness)
 * [Fix CS:GO bomb plant spec lag / spin](#fix-csgo-bomb-plant-spec-lagspin-in-128-tick-gotv-demos)
 * [(CS:GO) How to record a GOTV demo on a local server](#how-to-record-a-gotv-demo-on-a-local-server)
+* [(CS:GO) How to hide GOTV ads / logos](#how-to-hide-gotv-ads--logos)
 * [How to completely uninstall HLAE](#how-to-completely-uninstall-hlae)
 
 ### Advanced section
@@ -154,6 +155,15 @@ See <tt>[[mirv_fix blockObserverTarget|Source:mirv_fix#mirv_fix-blockobservertar
 ## [[How to record a GOTV demo on a local server]]
 
 Simple guide about how to record your own GOTV demo.
+
+## How to hide GOTV ads / logos
+
+These need to be set _**before**_ loading the demo in question:
+
+```
+cl_server_graphic1_enable 0
+cl_server_graphic2_enable 0
+```
 
 ## [[How to completely uninstall HLAE]]
 
