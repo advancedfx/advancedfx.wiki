@@ -1,5 +1,5 @@
 ```
-mirv_agr start <sFilePath> - Start recording to file <sFilePath>, you should set a low host_framerate before (i.e. 30) and give the ".agr" file extension.
+mirv_agr start <sFilePath> - Start recording to file <sFilePath>, you should set a low host_framerate before (1 / FPS = host_framerate value, for example 25 FPS = host_framerate 0.04) and give the ".agr" file extension.
 mirv_agr stop - Stop recording.
 ```
 **Known problems**: Some special effects on models (e.g. the distortion on the hologram or left-handed models) will not be accurate, because they can't be accurately represented in AGR version 5.
