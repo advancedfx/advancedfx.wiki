@@ -1,4 +1,6 @@
-# Mirv_AGR
+# mirv_agr
+
+This article is focused on Source engine, for GoldSrc additionally see [[GoldSrc:mirv_agr]].
 
 ## Table of contents
 
@@ -24,7 +26,6 @@
 * Counter-Strike: Source v34
 * Team Fortress 2
 * Momentum
-* GoldSrc Games (HL, CS1.6, etc.)
 
 # What does it do?
 
@@ -53,7 +54,7 @@ mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex>
 mirv_streams record agr recordViewmodels -1|0|<PlayerIndex>
 ```
 
-## CS:GO, CS:S v34, TF2, Momentum and GoldSrc without [[mirv_streams|Source:mirv_streams]]
+## CS:GO, CS:S v34, TF2, Momentum
 ```
 host_timescale 0 
 host_framerate 30
@@ -208,3 +209,4 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * [[Source:Commands]]
 * [[Source:mirv_streams]]
 * [[Source:Smoother-Demos]]
+* [[GoldSrc:mirv_agr]]
