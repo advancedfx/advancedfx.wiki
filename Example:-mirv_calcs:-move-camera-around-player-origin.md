@@ -1,5 +1,5 @@
 ```
-// save in movie making config foler as pl.cfg, then exec pl to enable.
+// save in movie making config folder as pl.cfg, then exec pl to enable.
 
 mirv_calcs handle add localPlayer localPlayer
 mirv_calcs handle add observerTarget observerTarget localPlayer
