@@ -1,5 +1,5 @@
 ```
-// save in movie making config foler as wpl.cfg, then exec wpl to enable.
+// save in movie making config folder as wpl.cfg, then exec wpl to enable.
 
 mirv_calcs handle add localPlayer localPlayer
 mirv_calcs handle add observerTarget observerTarget localPlayer
