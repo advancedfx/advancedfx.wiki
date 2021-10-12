@@ -24,7 +24,7 @@
       * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
       * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
       * [Why does my campath make sharp turns or fly through walls?](#why-does-my-campath-make-sharp-turns-or-fly-through-walls)
-      * [Why doesn't the fov changes on my campaths?](#why-doesnt-the-fov-changes-on-my-campaths)
+      * [Why doesn't the fov change on my campaths?](#why-doesnt-the-fov-change-on-my-campaths)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
       * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
@@ -205,7 +205,7 @@ You may have pushed the interpolation beyond its limits. Here are a few tips and
 * The campath system is not ideal for sudden changes, such as switching directions or positions too quickly
 * As a last resort you could set the [[interpolation to linear|Source:mirv_campath#3-campath-with-only-2-keyframes-requires-linear-interpolation]], but that will disable the smooth movements
 
-## Why doesn't the fov changes on my campaths?
+## Why doesn't the fov change on my campaths?
 
 If `mirv_fov` is set to a value, it will override the campath fov values. Enter `mirv_fov default` to reset it and then play the campath.
 
