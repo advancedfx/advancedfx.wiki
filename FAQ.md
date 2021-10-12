@@ -207,7 +207,7 @@ You may have pushed the interpolation beyond its limits. Here are a few tips and
 
 ## Why doesn't the fov change on my campaths?
 
-If `mirv_fov` is set to a value, it will override the campath fov values. Enter `mirv_fov default` to reset it and then play the campath.
+If `mirv_fov` is set to a value, it will override the campath fov values. Use `mirv_fov default` before playing the campath.
 
 ## How to record the viewmodel only on a matte stream?
 
@@ -254,12 +254,12 @@ The demo should also crash when using -demoedit without HLAE then and the soluti
 Console message: <tt>MDT WARNING: Could not install all OpenGL extensions. Some features might not work.</tt><br />Also r_detailtextures won't work.
 
 **Cause**:<br />
-You are probably using a non-standard graphic driver and or tool (i.e. Nhancer) which is probably forcing the wrong OpenGl version (3.0 is way to new for CS, you can check that using [[__mirv_info|GoldSrc:__mirv_info]])
+You are probably using a non-standard graphics driver and or tool (i.e. Nhancer) which is probably forcing the wrong OpenGl version (3.0 is way to new for CS, you can check that using [[__mirv_info|GoldSrc:__mirv_info]])
 
 **Solution**:<br />
 * make sure you are not forcing any specific OpenGl version, CS 1.6 won't profit from anything newer than 1.3 anyway
 * make sure that OpenGl extensions are not disabled (both CS 1.6 and HLAE use some extensions i.e. for multi-texturing)
-* if nothing helps reinstall the official NVIDIA/ATI driver
+* if nothing helps reinstall the official graphics driver
 
 ## r_detailtextures missing
 
@@ -296,7 +296,7 @@ First find out the sub folder for your mod, i.e.
 
 Now select **Custom** from the modification drop-down of HLAE's launcher window, which will enable the box to the right of it. Enter the folder name into the newly enabled box.
 
-Next you have to chose the correct hl.exe game file:
+Next you have to choose the correct hl.exe game file:
 It's the one which is located in the folder where you found your mod's folder.
 
 Now you should be ready to use your mod with HLAE, apart from mod specific features.
