@@ -114,7 +114,8 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 ## Common error codes with possible solutions
 
-* **13**: Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
+* **13**
+  * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **1002**
   * AfxHook.dat could be missing from the HLAE directory; re-extract the .zip contents or re-install HLAE
 * **2000**
