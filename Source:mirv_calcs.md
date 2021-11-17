@@ -17,7 +17,7 @@ This will allow you to choose which object you want the camera to attach to. The
 `mirv_calcs vecAng add value <name3> <fX> <fY> <fZ> <rX> <rY> <rZ>`  
 This will determine the positioning and rotation of the camera.  
 
-`mirv_calcs vecAng add offset <name4> <name1> <name3> 1`  
+`mirv_calcs vecAng add offset <name4> <name2> <name3> 1`  
 This command will move the camera relative to the position and rotation of the object you are attached to. 
 
 `mirv_cam source calcVecAng <name4>`  
