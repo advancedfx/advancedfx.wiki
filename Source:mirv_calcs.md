@@ -29,17 +29,17 @@ Use this if the model is invisible.
 `mirv_cam source calcVecAngClear`  
 This will disable the camera, for when you want to reset the camera back to default.  
 
-**Tip:** You can use `mirv_cam offset <fX> <fY> <fZ> <rX> <rY> <rZ>` to adjust the position and rotation all at once rather than editing the vecAng values one by one.  
+**Tip:** You can use `mirv_cam offset <fX> <fY> <fZ> <rX> <rY> <rZ>` to adjust the position and rotation all at once rather than editing the vecAng values one by one. But beware that this command will offset the camera of everything, including campaths, POV etc.
 
 # Example #1: Static Face Camera
 
 `mirv_calcs handle add key key0 0`  
 
-`mirv_calcs vecAng add handleAttachment key0 key0 facemask`  
+`mirv_calcs vecAng add handleAttachment handleName key0 facemask`  
 
 `mirv_calcs vecAng add value ofsFaceMask 67 0 0 0 0 179.9`  
 
-`mirv_calcs vecAng add offset ofsKey0 key0 ofsFaceMask 1`  
+`mirv_calcs vecAng add offset ofsKey0 handleName ofsFaceMask 1`  
 
 `mirv_cam source calcVecAng ofsKey0`
 
