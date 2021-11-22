@@ -17,7 +17,7 @@ This guide will go through the process of making your first basic recording in C
 
 ![HLAELaunchWindowV1](https://user-images.githubusercontent.com/40070135/91987482-65c66200-ed2e-11ea-8803-ba9e367c47bc.png)
 
-3. Browse to the location of the CS:GO executable (csgo.exe)
+3. Browse to the location of the CS:GO executable file (csgo.exe)
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
 4. **(Optional, but recommended)** Setting up a custom folder for your movie making config and video settings.
 If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom movie making config(s) in the cfg folder (the same place as the config.cfg).<br>
@@ -28,7 +28,7 @@ If the folder doesn't exist, HLAE will create it for you when you launch the gam
 Note that _-insecure_ will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
 7. **(Optional, but recommended)** _Remember my changes_
 
-8. Click `Launch` to start CS:GO and inject HLAE.
+8. Make sure Steam is running and that you are logged into your Steam account before you click `Launch`.
 
 If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo to start setting up some necessary commands and record our demo footage.
 
