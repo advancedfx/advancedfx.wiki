@@ -20,7 +20,7 @@ This guide will go through the process of making your first basic recording in C
 3. Browse to the location of the CS:GO executable file (csgo.exe)
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
 4. **(Optional, but recommended)** This creates a fresh config folder for your custom config(s) and video settings.
-If the folder doesn't exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom config(s) in the cfg folder (the same place as the config.cfg).<br>
+If the folder doesn't already exist, HLAE will create it for you when you launch the game. After the folder (and files) have been created, you can add your custom config(s) in the cfg folder (the same place as the config.cfg).<br>
 **Note**: If you don't use this feature, HLAE will use the same settings as your regular gaming config and video settings, and if you make any config, command, or graphics changes, those may carry over to your gaming config, and vice versa.
 
 5. **(Optional)** Setting a custom resolution
