@@ -2,7 +2,8 @@
 mirv_agr start <sFilePath> - Start recording to file <sFilePath>, you should set a low host_framerate before (1 / FPS = host_framerate value, for example 25 FPS = host_framerate 0.04) and give the ".agr" file extension.
 mirv_agr stop - Stop recording.
 ```
-**Known problems**: Some special effects on models (e.g. the distortion on the hologram or left-handed models) will not be accurate, because they can't be accurately represented in AGR version 5.
+**Known problems**: E.g. the in-eye model of the CS 1.6 knife will be wrong, which is because the engine mirrors the model with cl_righthand 1 and the current AGR format can not express that (same problem you would have for other v_models with cl_righthand 0).
+This probably also applies e.g. to the hologram in Half-Life hazard course training when it is distored.
 
 
 Tested with Blender Source Tools 3.1.0, afx-blender-scripts 1.12.1, Crowbar 0.71.
