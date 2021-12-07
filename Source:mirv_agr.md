@@ -8,16 +8,16 @@ This article is focused on Source engine, for GoldSrc additionally see [[GoldSrc
 * [What does it do?](#what-does-it-do)
 * [Things you should know](#things-you-should-know)
 * [Commands](#Commands)
-* [Import](#Import)
+* [Import](#Import-Scripts)
 * [Example (CSGO)](#example-csgo)
   * [Choose your commands](#1-choose-your-commands)
   * [Recording](#2-recording)
   * [Decompiling Models](#3-decompiling-models)
-  * [Setting up Blender and importing AGR](#4-setting-up-blender-and-importing-agr)
-  * [Export](#41-export)
-  * [Import and Export w/ Darkhandrob's CSGO-AGR-Import-Export-FBX script](#51-export-to-eg-unreal-engine-4)
-  * [Importing maps in Blender](#5-importing-maps-in-blender)
-* [Related tutorials](#related-tutorials)
+* [Setting up Blender and importing AGR](#4-setting-up-blender-and-importing-agr)
+* [Export](#5-export)
+  * [single FBX for C4D, Maya etc.](#51-single-fbx)
+  * [multiple FBX for UE etc.](#52-multiple-fbx)
+* [Importing maps in Blender](#6-importing-maps-in-blender)
 * [See also](#see-also)
 
 # Supported Games
@@ -25,7 +25,6 @@ This article is focused on Source engine, for GoldSrc additionally see [[GoldSrc
 * Counter-Strike: Global Offensive
 * Counter-Strike: Source v34
 * Team Fortress 2
-* Momentum
 
 # What does it do?
 
@@ -50,37 +49,40 @@ mirv_streams record agr recordInvisible 0|1
 mirv_streams record agr recordWeapons 0|1
 mirv_streams record agr recordProjectiles 0|1
 mirv_streams record agr recordCamera 0|1
-mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex>
-mirv_streams record agr recordViewmodels -1|0|<PlayerIndex>
+mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex> - should be used in freecam view
+mirv_streams record agr recordViewmodels -1|0|<PlayerIndex> - should be used in freecam view
 ```
 
-## CS:GO, CS:S v34, TF2, Momentum
+## CS:GO, CS:S v34, TF2
 ```
 host_timescale 0 
 host_framerate 30
+
+mirv_agr debug 0|1|2 - Debug level
 mirv_agr enabled 0|1 - Enable / disable recording (Has to be enabled before loading the demo if you want to use AGR!).
+
 mirv_agr recordCamera 0|1
 mirv_agr recordPlayers 0|1
 mirv_agr recordWeapons 0|1
 mirv_agr recordProjectiles 0|1
-mirv_agr recordPlayerCameras -1|0|<PlayerIndex>
-mirv_agr recordViewmodels -1|0|<PlayerIndex>
 mirv_agr recordInvisible 0|1
-mirv_agr debug 0|1|2 - Debug level
+mirv_agr recordViewmodel 0|1
+mirv_agr recordPlayerCameras -1|0|<PlayerIndex> - CSGO exclusive, should be used in freecam view
+mirv_agr recordViewmodels -1|0|<PlayerIndex> - CSGO exclusive, should be used in freecam view
+
 mirv_agr start <FilePath\Name.agr>
 mirv_agr stop - Stop recording.
 ```
 
-# Import 
+# Import Scripts
 
 
-In order to import an AGR file to [Blender](https://www.blender.org), you have to download and install the [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts) and [Blender Source Tools](https://github.com/Artfunkel/BlenderSourceTools). 
-Please choose the right script versions here:
+In order to import an AGR file to [Blender](https://www.blender.org), you have to download and install the [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts) and [Blender Source Tools](https://github.com/Artfunkel/BlenderSourceTools).
 
 Requires Blender 2.8 or later:
 - [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/)
-- [Blender Source Tools 3.0.3](http://steamreview.org/BlenderSourceTools)
-- [Blender Source Tools 3.1.1 Test version](https://github.com/Devostated/BlenderSourceTools/releases/) - Disables collection creation for cleaner project files.
+- [Blender Source Tools 3.1.1](http://steamreview.org/BlenderSourceTools)
+- [Blender Source Tools 3.1.1 AGR Edition](https://github.com/Devostated/BlenderSourceTools/releases/) - Disables collection creation for cleaner project files.
 
 # Example (CSGO)
 
@@ -148,61 +150,49 @@ Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20
 * 2: Enable the console <tt>(Window > Toggle System Console)</tt> to see any errors and progress.
 * 3: Go to <tt>File > Import > HLAE afxGameRecord (.agr) </tt>
 * 4: Open the folder of your AGR <tt>(Default: Counter-Strike Global Offensive\untitled_rec\takexxxx)</tt>. 
-* 5: Add the path of your Decompiled Models folder (e.g. <tt>C:Users\%USERNAME%\Desktop\CSGO)</tt>. and get your import settings. 
+* 5: Add the path of your Decompiled Models folder (e.g. <tt>C:Users\%USERNAME%\Desktop\CSGO)</tt> and get your import settings. 
 
 ![Import settings](https://user-images.githubusercontent.com/30211694/81882376-e5b79900-9592-11ea-99e4-ed13a4acd267.png)
 * 5.1: You can change different options such as:
   * `Asset Path` (Path to decompiled models)
-  * `Add interpolated key frames`
-  * `Scale`
+  * `Add interpolated key frames` (Creates interpolated key frames for frames in-between the original key frames)
+  * `Scale` (Scales everything by this value. 0.01 is default, cause it works with most map importers. A value of 2.54 would be correct size.)
   * `Scale invisible to zero` (*recordInvisible 1* will be hidden if it's not supposed to be, e.g. Running Players after death)
-  * `Skip Physic Meshes` (Skips collision boxes, so you don't have to remove them manually and leads to faster import time)
+  * `Skip Physic and Shared_Player_Skeleton meshes` (Skips collision boxes, so you don't have to remove them manually and leads to faster import time)
+  * `Skip Stattrack and Stickers` (Skips Stattrack and Stickers of weapons)
   * `Bones (skeleton) only` (This will decrease the time to import. I recommend to you use it, if you plan to export your AGR to another program like UE4, Maya or C4D)
   * `Model instancing` (Instances Models instead of reimporting the same models again.
   * `Keyframe interpolation` (Changes the interpolation, which can result into a significantly import time decrease, but also possible animation errors. Needs more testing)
-* 6: Double click the AGR file or hit `Import` to import the AGR file.
+* 6: Double click the AGR file or click `Import` to import the AGR file.
 * 7: Enjoy your AGR.
 
-## 4.1 Export
-* For the export of your AGR to other 3D programs you need following settings:
+# 5 Export
+You have two ways of exporting your AGR as FBX.
+
+#### [5.1](#51-single-fbx) As a single FBX file. Recommended for Cinema 4D, Maya etc.
+
+#### [5.2](#52-multiple-fbx) As a multiple FBX files. Recommended for Unreal Engine
+
+## 5.1 Single FBX
+For the export of your AGR to other 3D programs you need following settings:
 
 * 1: Select everything (Shortcut: A)
 * 2: Go to: Object -> Relations -> Make single user -> Object & data
+
 ![MakeSingleUser](https://user-images.githubusercontent.com/30211694/85177810-2c2ca180-b27d-11ea-80d3-07ce4fa36f41.png)
 * 3: Export with the recommended settings
 
 ![Export](https://user-images.githubusercontent.com/30211694/71773950-8bfced80-2f66-11ea-9ab2-717e866e9df5.png)
 
-### 4.1.1 Export to e.g. Unreal Engine 4
-* 1: Select the armature of one character, weapon or grenade,
-* 2: Export with <tt>Selected Objects</tt>,
+## 5.2 Multiple FBX
+* 1: Go to File -> Export -> HLAE AGR Batch Export (.fbx)
+* 2: Export with settings that fit your needs
 
-![Export settings](https://user-images.githubusercontent.com/30211694/81882774-d71db180-9593-11ea-818c-7231943cc87b.png)
-
-* 3: Repeat step 1 and 2, til you are done with every single character, weapon or grenade.
+![Export settings](https://user-images.githubusercontent.com/30211694/145111323-71834f44-38b2-4449-bb0a-a3340079f6a7.png)
 
 
-## 4.2 Import and Export w/ [Darkhandrob's CSGO-AGR-Import-Export-FBX script](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX)
-
-### What is it and what does it do?
-* It's made for Unreal Engine 4 users and automatically exports your AGR as FBX
-* Also can export the current loaded AGR (<tt>File > Export > AGR Export FBX</tt>)
-* [List of all features](https://github.com/Darkhandrob/CSGO-AGR-Import-Export-FBX#features)
-
-* Direct Export
-  * 1: After installing and enabling both Blender scripts, delete the *Default Scene* (Cube, Light and Camera) change the frame rate to 30 fps and go to <tt>File > Save Startup File </tt>.
-  * 2: Enable the console <tt>(Window > Toggle System Console)</tt> to see any errors and progress.
-  * 3: Go to <tt>File > Import > AGR Import and Export FBX</tt>
-  * 4: Open the folder of your AGR <tt>(Default: Counter-Strike Global Offensive\untitled_rec\takexxxx)</tt>. 
-  * 5: Add the path of your Decompiled Models folder, get your import settings and **set your Export Path**.
-  * 6: Double click the AGR file or hit `CSGO AGR Import-Export FBX` to import the AGR file.
-  * 7: Enjoy your FBX files.
-
-## 5. Importing maps in Blender
-* Coming soon
-
-# Related tutorials
-* Coming soon
+# 6. Importing maps in Blender
+[lasa01's map importer](https://github.com/lasa01/io_import_vmf#usage)
 
 # See also
 
