@@ -66,12 +66,12 @@ First, we should set a folder where we want the images to be written to, the fol
 
 **How to add a normal stream**:
 
-`mirv_streams add normal <name>` <br>
-*\<name\>* will be used to manage the stream and will be the name of the folder containing the images for that stream. Giving the stream a memorable and easy to type name is recommended.
+`mirv_streams add normal name` <br>
+*name* will be used to manage the stream and will be the name of the folder containing the images for that stream. Giving the stream a memorable and easy to type name is recommended.
 
 A normal stream will generally look exactly the same as the original game. If you type `mirv_streams add` you will get a list of all stream "presets"; streams that offer pre-determined settings for specific effects, such as depth, matte (greenscreen), and more. After you have added a stream, you can preview it by typing:
 
-`mirv_streams preview <name>` // where *\<name\>* is whatever you named the stream <br>
+`mirv_streams preview name` // where *name* is whatever you named the stream <br>
 `mirv_streams previewEnd` or `mirv_streams preview ""` // to stop previewing
 
 **Tip**: HLAE supports recording several streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
