@@ -109,7 +109,7 @@ mirv_listentities isPlayer=1
 With these commands you will record the character, viewmodel and weapon models. Grenades(Projectiles) are disabled in this example for better performance, but can be enabled for sure!
 
 
-### Pros und Cons for **not** recording Viewmodels and Weapons
+### Pros and Cons for **not** recording Viewmodels and Weapons
 Pros:
 + Smaller file size
 + Decreasing import time
@@ -124,7 +124,7 @@ Cons:
 ## 2. Recording
 * Make sure that you record in free camera. Do not spectate in first or third person, if you record PlayerCameras and Viewmodels!
 * The default save path is <tt>Counter-Strike Global Offensive\untitled_rec\takexxxx</tt>.
-* Follow the [[Source:Smoother-Demos]] before recording. Which prevets your Demo from lags.
+* Follow the [[Source:Smoother-Demos]] before recording, which prevents your demo from lagging.
 * Commands for the [CS:GO mirv_stream](https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_agr#counter-strike-global-offensive-only-with-mirv_streams) method:
 ```
 mirv_streams record start
@@ -136,17 +136,17 @@ mirv_streams record end
 Method 1:
 * 1: Download [GCFScape](https://valvedev.info/tools/gcfscape/) and [Crowbar](https://steamcommunity.com/groups/CrowbarTool)
 * 2: Open the <tt>pak01_dir.vpk</tt> with GCFScape inside your <tt>Counter-Strike Global Offensive\csgo</tt> folder
-* 3: Go to <tt>Root > Models > Players / Weapons</tt> and rightclick extract the folders.
+* 3: Go to <tt>Root > Models > Players / Weapons</tt> and right-click extract the folders.
 * 4: Open Crowbar, enable the option <tt>Folder for each model</tt> and decompile the Player / Weapons folder, recommended to enable "Bone animation SMD files".
 * 5: Create a new folder called e.g.  <tt>CSGO</tt>, create another folder inside called <tt>models</tt> and move the decompiled Players and Weapons folders inside there.
 
 Method 2:
-Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20Decompiled%20with%200.56.rar) with fixed .SMDs for less errors and extra models and animations.
+Download [Devostated's Decompiled Models](http://thatnwp.com/3D/CSGO%20Models%20Decompiled%20with%200.56.rar) with fixed .SMDs for fewer errors and extra models and animations.
 
 
 ## 4. Setting up Blender and importing AGR
 
-* 1: After installing and enabling both Blender scripts, delete the *Default Scene* (Cube, Light and Camera) change the frame rate to 30 fps and go to <tt>File > Save Startup File </tt>.
+* 1: After installing and enabling both Blender scripts, delete the *Default Scene* (Cube, Light and Camera) change the frame rate to 30 fps and go to <tt>File > Save Startup File</tt>.
 * 2: Enable the console <tt>(Window > Toggle System Console)</tt> to see any errors and progress.
 * 3: Go to <tt>File > Import > HLAE afxGameRecord (.agr) </tt>
 * 4: Open the folder of your AGR <tt>(Default: Counter-Strike Global Offensive\untitled_rec\takexxxx)</tt>. 
