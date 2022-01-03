@@ -74,4 +74,4 @@ Specifying a parameter will overwrite the user's own settings in her/his config 
 * **<tt>-hookDllPath &lt;String&gt;</tt>** : Sets the following string as path to use for the DLL to be injected into the process. Since HLAE 2.26.3 it is possible to use this switch multiple times, the injection will happen in left to right (reading direction) order.
 * **<tt>-programPath &lt;String&gt;</tt>** : Sets the following string as path to use for the program (i.e. csgo.exe) to be launched.
 * **<tt>-cmdLine &lt;String&gt;</tt>** : the following string is added to the launch options which are passed to the program executable (i.e. csgo.exe).
-* **<tt>-addEnv &lt;String&gt;</tt>**: The following string is added to the environment variables passed to the program executable (i.e. csgo.exe).
+* **<tt>-addEnv &lt;String&gt;</tt>**: The following string is added to the environment variables passed to the program executable (i.e. csgo.exe). **BUG: currently only the first string is added, will be fixed in a future Release!**
