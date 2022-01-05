@@ -2,7 +2,7 @@ This tutorial is based on a config file (ffmpeg.cfg) along with some presets wri
 
 Video tutorial: https://b23.tv/av56424646 [English subtitles available]
 
-~Written tutorial: https://purp1e.top/hlaeffmpeg-en/ [[zh-CN](https://purp1e.top/hlae-ffmpeg/)]~ (*dead link*)
+Written tutorial: https://upup.cool/pages/620156/ [[zh-CN](https://upup.cool/pages/00d111/)]
 
 Download [ffmpeg.cfg](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v1.2/en/ffmpeg.cfg) [[zh-CN](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v1.2/ffmpeg.cfg)] or [ffmpeg420.cfg ](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v1.2/en/ffmpeg420.cfg)[[zh-CN](https://github.com/Purple-CSGO/Cfg-Preset-By-Purp1e/blob/v1.2/ffmpeg420.cfg)] (Added"-pix_fmt yuv420p" to avoid some errors)
 
