@@ -186,7 +186,7 @@ How to make a smoke only matte stream.
 
 How to change the sky with HLAE, as well as hiding the clouds.
 
-## [How to use FFMPEG+HLAE to record with ready-to-use config](https://github.com/advancedfx/advancedfx/wiki/How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted)
+## [How to use FFMPEG+HLAE to record with ready-to-use config](https://github.com/advancedfx/advancedfx/wiki/HLAE-FFmpeg-recording-with-preset-config)
 
 This tutorial is based on a ffmpeg.cfg along with some tested presets written by Purp1e.
 
