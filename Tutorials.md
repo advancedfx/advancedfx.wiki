@@ -30,7 +30,7 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 * [(CS:GO) POV weapon only stream](#csgo-pov-weapon-only-stream)
 * [(CS:GO) Smoke only matte stream](#csgo-smoke-only-matte-stream)
 * [(CS:GO) Replace the sky](#tutorial-csgo-replace-sky-with-mirv_streams-on-nuke--inferno--train)
-* [(CS:GO) How to use FFMPEG in HLAE](#how-to-use-ffmpeghlae-to-record-with-ready-to-use-config)
+* [(CS:GO) How to use FFMPEG in HLAE](#hlae-ffmpeg-recording-with-preset-config)
 * [(CS:GO) How to change Panorama UI](#how-to-change-panorama-ui)
 * [Camexport / import video tutorials](#camexport--camimport-video-tutorials)
 * [(CS:GO) Picker tool - Hiding materials, entities and more](#mirv_streams-picker-tool---hiding-materials-entities-and-more)
@@ -186,7 +186,7 @@ How to make a smoke only matte stream.
 
 How to change the sky with HLAE, as well as hiding the clouds.
 
-## [How to use FFMPEG+HLAE to record with ready-to-use config](https://github.com/advancedfx/advancedfx/wiki/HLAE-FFmpeg-recording-with-preset-config)
+## [HLAE FFmpeg recording with preset config](https://github.com/advancedfx/advancedfx/wiki/HLAE-FFmpeg-recording-with-preset-config)
 
 This tutorial is based on a ffmpeg.cfg along with some tested presets written by Purp1e.
 
