@@ -1,6 +1,6 @@
 ## HLAE, without mirv_streams
 
-### nuke / inferno / train / cobblestone
+### nuke / inferno / train / cobblestone / vertigo
 
 **To use a different sky on current version of nuke / inferno / train / cobblestone do this:**
 
@@ -10,10 +10,15 @@ mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_skydome_001"
 sv_skyname <skyName>
 ```
 
-#### To hide clouds and mountains on cobblestone
+#### To hide clouds on cobblestone / vertigo
 ```
 mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001"
 mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
+mat_suppress "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl"
+```
+
+#### To hide mountains on cobblestone / vertigo
+```
 mat_suppress "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl"
 ```
 
@@ -32,7 +37,7 @@ mat_suppress "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002"
 
 ## HLAE + mirv_streams
 
-### nuke / inferno / train / cobblestone
+### nuke / inferno / train / cobblestone / vertigo
 
 **To use a different sky on current version of nuke / inferno / train / cobblestone do this:**
 
@@ -45,10 +50,14 @@ sv_skyname <skyName>
 
 **Hint: if you want to hide the additional clouds too, use the mirv_streams picker as in the tutorial below to find the material name.**
 
-#### To hide clouds and mountains on cobblestone
+#### To hide clouds on cobblestone / vertigo
 ```
 mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_001" noDraw
 mirv_streams edit <streamName> actionFilter add "models/props/de_nuke/hr_nuke/nuke_skydome_001/nuke_clouds_002" noDraw
+```
+
+#### To hide mountains on cobblestone
+```
 mirv_streams edit <streamName> actionFilter add "models\props\de_cbble\dist_mountain_a\dist_mountain_a.mdl" noDraw
 ```
 
