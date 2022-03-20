@@ -170,6 +170,8 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Momentum Mod
 
+**Momentum Mod is currently not supported due to switching to a new version with 64 bit.**
+
 Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
