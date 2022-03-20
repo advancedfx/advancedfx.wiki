@@ -21,7 +21,7 @@ Command | Source 1 game support | Purpose
 [[mirv_exec\|Source:mirv_exec]] | CS:GO | Execute commands with quote characters
 [[mirv_deathmsg\|Source:mirv_deathmsg]] | CS:GO | Death notification related features
 [[mirv_fix\|Source:mirv_fix]] | CS:GO | Various fixes
-[[mirv_force_spectatortools \|Source:mirv_force_spectatortools ]] | CS:GO | Force enable spectator tool inside POV / mirv_pov demos
+[[mirv_force_spectatortools \|Source:mirv_force_spectatortools ]] | CS:GO | Force enable spectator tools inside POV / mirv_pov demos
 [[mirv_fov\|Source:mirv_fov]] | several | Field Of View related features
 [[mirv_gameoverlay\|Source:mirv_gameoverlay]] | several | Control the Steam overlay
 [[mirv_guides\|Source:mirv_guides]] | CS:GO | Controls drawing of guide overlays on-screen
