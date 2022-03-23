@@ -12,10 +12,10 @@ This tutorial is based on a config file (ffmpeg.cfg) along with some presets wri
 
 1. Download and install **ffmpeg**  to `hlae/ffmpeg/` Folder [[Link](https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z)]. **Be sure** that `hlae/ffmpeg/bin/ffmpeg.exe` exists.
 2. Download [ffmpeg.cfg](https://github.com/Purple-CSGO/CSGO-Config-Presets/blob/En-US/ffmpeg.cfg) [[zh-CN](https://github.com/Purple-CSGO/CSGO-Config-Presets/blob/master/ffmpeg.cfg)] to your cfg folder.
-3. Open `ffmpeg.cfg` and look through all the instructions. Modify default Record Setting if you want.
-4. Launch csgo with hlae.
+3. Open `ffmpeg.cfg` and look through all the instructions. Modify default record setting if you want.
+4. Launch CS:GO with HLAE.
 5. Use `exec ffmpeg` to load presets. `p2` is used by default.
-6. Change Setting with single command like `p0` (for higher quality)
+6. Change setting with a single command like `p0` (for higher quality)
 
 > Settings are applied to all streams. Do other things as usual.
 
