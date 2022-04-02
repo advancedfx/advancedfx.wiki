@@ -4,7 +4,7 @@ This guide will go through the process of making your first basic recording in C
 * [Launching CS:GO with HLAE](#hlae-launch-settings-for-csgo)
 * [How to load a demo](#loading-a-demo)
 * [Useful commands](#useful-commands)
-* [Setting up a stream](#setting-up-a-stream)
+* [Setting up a stream and a recording path](#setting-up-a-stream-and-a-recording-path)
 * [Recording sound](#enabledisable-sound-recording)
 * [Starting the recording](#starting-the-recording)
 * [What to do with the images](#what-to-do-with-the-images)
@@ -54,7 +54,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 
 You could also place the rest of the commands this guide covers, seen below.
 
-## Setting up a stream
+## Setting up a stream and a recording path
 
 A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to encode directly to video files instead, but here we will focus on image recording.
 
