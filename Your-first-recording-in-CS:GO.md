@@ -46,13 +46,13 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 `mirv_cvar_unhide_all` // unlocks even more "hidden" CS:GO commands<br>
 `host_timescale 0` // this will disable the in-game sound and may help with reducing demo stutter<br>
 `mirv_snd_timescale 1` // enables the in-game sound again, in normal speed<br>
-`cl_clock_correction 0` // might remove or reduce potential demo stutter<br>
+`cl_clock_correction 0` // can remove or reduce potential demo stutter<br>
 `mirv_fix playerAnimState 1` // attempts to remove potential stutter in player models<br>
 `cl_draw_only_deathnotices 1` // gets rid of the HUD and will only show the crosshair and deathnotices
 
 **Tip**: You might want to put those commands in your custom movie making config (see [#4](#hlae-launch-settings-for-csgo)) and you would need to execute that config after loading a demo for the first time after starting the game: `exec name.cfg`
 
-You could also place the rest of the commands this guide covers, seen below.
+You could also place the rest of the commands this guide covers in your config, seen below.
 
 ## Setting up a stream and a recording path
 
@@ -74,7 +74,7 @@ A normal stream will generally look exactly the same as the original game. If yo
 `mirv_streams preview name` // where *name* is whatever you named the stream <br>
 `mirv_streams previewEnd` or `mirv_streams preview ""` // to stop previewing
 
-**Tip**: HLAE supports recording several streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
+**Tip**: HLAE supports recording multiple streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
 
 ## Enable/disable sound recording
 
@@ -92,7 +92,7 @@ One last command before we are ready to record is to set the frame rate:
 `host_framerate 120` // a higher frame rate will take more time and storage space<br>
 It's generally recommended to use a value that is divisible by the final frame rate of your project, which is usually 30 or 60 fps.
 
-Once you have [added at least one stream](#setting-up-a-stream), use this command to start recording:<br>
+Once you have [added at least one stream](#setting-up-a-stream-and-a-recording-path), use this command to start recording:<br>
 `mirv_streams record start`
 
 When it has begun recording, the game will usually slow down as your drive will need to write a lot of data.
