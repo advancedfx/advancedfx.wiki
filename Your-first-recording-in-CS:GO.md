@@ -52,7 +52,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 
 **Tip**: You might want to put those commands in your custom movie making config (see [#4](#hlae-launch-settings-for-csgo)) and you would need to execute that config after loading a demo for the first time after starting the game: `exec name.cfg`
 
-You could also place the rest of the commands this guide covers in your config, seen below.
+You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream and a recording path
 
