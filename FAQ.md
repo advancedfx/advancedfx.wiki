@@ -114,13 +114,16 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 ## Common error codes with possible solutions
 
+* **12**
+  * Try moving the HLAE folder closer to the root, if using the .zip version (i.e, C:\HLAE)
+  * If using the custom loader and multiple .dll files, make sure AfxHookSource.dll is loaded first (being on top)
 * **13**
   * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **1002**
   * AfxHook.dat could be missing from the HLAE directory; re-extract the .zip contents or re-install HLAE
 * **2000**
   * The injector.exe is either blocked or removed by antivirus, anti-cheat software or Windows Defender
-  * The .zip contents need to be extracted
+  * The .zip contents need to be extracted (if using the .zip version of HLAE)
 * **2001**
   * Anti-cheat or antivirus software is blocking HLAE
   * The path to the game .exe is empty or incorrect in the HLAE launcher settings
