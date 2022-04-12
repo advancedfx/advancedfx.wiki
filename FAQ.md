@@ -92,7 +92,7 @@ That depends. If your current version is working as intended, and you don't need
 ## What is FFMPEG?
 
 FFMPEG is a video transcoding library used by HLAE for recording directly to video files. Without FFMPEG, you will need to assemble the resulting images into a video file using external software such as VirtualDub. More info on how to use it in HLAE:
-* Source / CS:GO: [[mirv_streams|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] (there is also a [[tutorial|How-to-use-FFMPEG-HLAE-to-record-with-ready-to-use-config-preseted]] for it).
+* Source / CS:GO: [[mirv_streams|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] (there is also a [[tutorial|HLAE-FFmpeg-recording-with-preset-config]] for it).
 * GoldSrc / CS 1.6: [[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]]
 
 For more information about FFMPEG, see https://ffmpeg.org/about.html
