@@ -92,4 +92,5 @@ You can use these for handleAttachment to let the camera focus on that specific 
 - [[Tutorial: Spectator smooth]]
 - [[Example: mirv_calcs: move camera around player origin]]
 - [[Example: mirv_calcs: move camera around weapon origin]]
+- [[Example: mirv_calcs: Collision clipping a camera against against level other content]]
 - priusfx_20190125T1132Z.zip: https://drive.google.com/open?id=14frey2ImG5TxnK5q1Ct2mAnH7B_pO7Yh
