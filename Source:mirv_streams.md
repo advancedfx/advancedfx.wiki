@@ -12,6 +12,7 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
   * [Stop previewing a stream](#5-stop-previewing-a-stream)
   * [A more complete example](#6-a-more-complete-example)
   * [Recording](#recording-example)
+  * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream)
 * [Related tutorials](#related-tutorials)
 
 ### Advanced section
@@ -133,6 +134,17 @@ Now stop the recording:<br />
 <tt>mirv_streams record end; host_framerate 0</tt>
 
 If everything went well, you should now have the recorded image files and audio file in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the steps above, then they will be there).
+
+### How to make baseFx look like a normal stream
+
+Will add a baseFx stream that looks the same as "normal" stream template by default.  
+This is useful, since a baseFx stream supports more effects than a normal stream.
+
+```
+mirv_streams add baseFx normalBaseFx
+mirv_streams edit normalBaseFx doBloomAndToneMapping default
+mirv_streams edit normalBaseFx doDepthOfField default
+```
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
