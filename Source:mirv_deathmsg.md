@@ -98,6 +98,18 @@ For a full list of options, enter `mirv_deathmsg filter add` in the console.
 
 There are more options for the `mirv_deathmsg` command and its sub-commands, just enter the command / sub-command without parameters to get help printed in the console.
 
+## Selection of players
+
+In many places of the commands you can select the players as follows:
+- `1234` - player with user id 1234
+- `x12345678901234` - player with user XUID 12345678901234
+- `k2` - player on specator key 2
+- `xTrace` - the current player's XUID hit with a trace from the middle of the screen (if any)
+
+## Match negation
+
+The attackerMatch, victimMatch and assisterMatch match options support negation, by prefixing the selected player with an exlcamation mark, e.g. `!k2` would match every player that is not on spectator key 2.
+
 # See also
 
 * [[Source:Commands]]
