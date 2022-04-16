@@ -13,4 +13,4 @@ spec_mode 5; mirv_cam source calcVecAng facemask20211023
 ```
 
 ## See also
-- [[Source::mirv_calcs]]
+- [[Source:mirv_calcs]]
