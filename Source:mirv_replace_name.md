@@ -24,6 +24,17 @@ Note that the XUID is tied to a player's Steam account while their user ID depen
 
 Enter `mirv_replace_name filter` in the console to get more help.
 
+## Remove matching
+
+You can easily remove specfiic entries form the list:
+
+* `mirv_replace_name filter removeMatching <userid>`
+* `mirv_replace_name filter removeMatching trace` // remove entries matching uid of the player hit from a ray from the middle of the screen
+* `mirv_replace_name filter removeMatching x<XUID>`
+* `mirv_replace_name filter removeMatching xTrace` // remove entries matching XUID of the player hit from a ray from the middle of the screen
+* `mirv_replace_name filter removeMatching k<spectatorKeyNumber>`
+
+
 # Old method
 
 The user ID can be found with `mirv_listentities isPlayer=1`
