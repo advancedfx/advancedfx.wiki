@@ -3,7 +3,7 @@
 You can find mostly CS:GO related video tutorials e.g. on [Anthony Perfetto's YouTube channel](https://www.youtube.com/channel/UCKpQS61qeitDBhA-SjZZ2bA) and [Alan Gaming's YouTube channel](https://www.youtube.com/c/AlanGamingHD), some of which we have linked in the advancedfx YouTube account:
 https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 
-## Contents
+## Other tutorials
 
 ### Beginner's section
 * [Your first recording in CS:GO](#Your-first-recording-in-csgo)
@@ -44,6 +44,7 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
 * [AfxRgbaLut - Color Lookup Table format](#afxrgbalut---color-lookup-table-format)
+* [[mirv_calcs examples|Source:mirv_calcs#see-also]]
 
 ## [[Your first recording in CS:GO]]
 
