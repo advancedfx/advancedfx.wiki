@@ -1,4 +1,4 @@
-This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
+This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldSrc games.
 
 # Command list
 
