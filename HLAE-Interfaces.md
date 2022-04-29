@@ -33,7 +33,7 @@ The parameters pretty much reflect the available options in the Launch CS:GO dia
 * **<tt>-autoStart</tt>** : If set HLAE will automatically launch CS:GO with the specified settings.
 * **<tt>-noGui</tt>**: If set, HLAE will only carry out the requested operation(s) and exit without showing the HLAE GUI. The process exit code 0 indicates no failure so far, any other exit code means a failure happened.
 * **<tt>-csgoExe &lt;String&gt;</tt>** : Sets the following string as path to use for the csgo.exe to be launched.
-* **<tt>-mmcfgEnabled &lt;Boolean&gt;</tt>** : Whether to enable usage of <tt>mmmCfg</tt> or not.
+* **<tt>-mmcfgEnabled &lt;Boolean&gt;</tt>** : Whether to enable usage of <tt>mmCfg</tt> or not.
 * **<tt>-mmcfg &lt;String&gt;</tt>** : location of the movie making config parent folder
 * **<tt>-gfxEnabled &lt;Boolean&gt;</tt>** : Whether to enable usage of <tt>-gfxWidth</tt>, <tt>-gfxHeight</tt>, <tt>-gfxFull</tt> or not.
 * **<tt>-gfxWidth &lt;UInt16&gt;</tt>** : Width of the resolution.
