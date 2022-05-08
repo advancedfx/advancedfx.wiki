@@ -43,7 +43,7 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 * [(CS:GO) How to change demos from day to night](#how-to-change-demos-from-day-to-night-as-of-early-2017)
 * [(CS:GO) Calculate real FOV from engine FOV](#csgo-calculate-real-fov-from-engine-fov--mirv_fov)
 * [AfxRgbaLut - Color Lookup Table format](#afxrgbalut---color-lookup-table-format)
-* [[mirv_calcs examples|Source:mirv_calcs#see-also]]
+* [[(CS:GO) mirv_calcs examples|Source:mirv_calcs#see-also]]
 
 ## [[Your first recording in CS:GO]]
 
