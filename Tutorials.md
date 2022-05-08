@@ -32,7 +32,6 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 * [(CS:GO) Replace the sky](#tutorial-csgo-replace-sky-with-mirv_streams-on-nuke--inferno--train)
 * [(CS:GO) How to use FFMPEG in HLAE](#hlae-ffmpeg-recording-with-preset-config)
 * [(CS:GO) How to change Panorama UI](#how-to-change-panorama-ui)
-* [Camexport / import video tutorials](#camexport--camimport-video-tutorials)
 * [(CS:GO) Picker tool - Hiding materials, entities and more](#mirv_streams-picker-tool---hiding-materials-entities-and-more)
 * [(CS:GO) Separate HUD stream](#tutorial-csgo-separate-hud-stream)
 * [(CS:GO) ReShade with HLAE](#csgo-reshade-with-hlae)
@@ -194,18 +193,6 @@ This tutorial is based on a ffmpeg.cfg along with some tested presets written by
 ## [[How to change Panorama UI]]
 
 Shows how to edit the HUD (changing fonts, colours etc).
-
-## Camexport / Camimport Video Tutorials
-
-These features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead.
-
-### English
-
-http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
-
-### German
-
-http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
 ## mirv_streams picker tool - Hiding materials, entities and more
 
