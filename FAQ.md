@@ -77,9 +77,9 @@ Windows XP is the most recent OS that is no longer supported, however, older ver
 ## Which games does HLAE support?
 
 List of supported Source engine games: [[AfxHookSource]]<br>
-However, the game with the most amount of features is currently Counter-Strike: Global Offensive, while other games based on the Source engine may have a limited amount of features.
+However, the game with the most amount of HLAE features is currently Counter-Strike: Global Offensive, while other games based on the Source engine may have a limited amount of features.
 
-For GoldSrc engine games, the game with the most amount of features is Counter-Strike 1.6, while other games (or mods) based on the GoldSrc engine may have a limited amount of features. See the [[AfxHookGoldSrc]] page for more information.
+For GoldSrc engine games, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games (or mods) based on the GoldSrc engine may have a limited amount of features. See the [[AfxHookGoldSrc]] page for more information.
 
 ## Can HLAE get me VAC banned?
 
