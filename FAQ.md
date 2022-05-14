@@ -2,6 +2,7 @@
 * **Frequently Asked Questions**
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does HLAE work on Windows Vista / 7?](#does-HLAE-work-on-windows-vista--windows-7)
+  * [Which games does HLAE support?](#which-games-does-hlae-support)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
@@ -72,6 +73,13 @@ See this guide: [[How-to-completely-uninstall-HLAE]]
 Yes, both 32bit and 64bit versions. Just make sure to run HLAE and Steam with the same user account and access rights!
 
 Windows XP is the most recent OS that is no longer supported, however, older versions of HLAE could still work on XP.
+
+## Which games does HLAE support?
+
+List of supported Source engine games: [[AfxHookSource]]<br>
+However, the game with the most amount of features is Counter-Strike: Global Offensive, while other games based on the Source engine will have a limited amount of features.
+
+For GoldSrc engine games, the game with the most amount of features is Counter-Strike 1.6, and other games (or mods) based on the GoldSrc engine may have a limited amount of features. See the [[AfxHookGoldSrc]] page for more information.
 
 ## Can HLAE get me VAC banned?
 
