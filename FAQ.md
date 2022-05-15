@@ -79,7 +79,7 @@ Windows XP is the most recent OS that is no longer supported, however, older ver
 List of tested Source engine games: [[AfxHookSource]]<br>
 However, the game with the most amount of HLAE features is currently Counter-Strike: Global Offensive, while other games based on the Source engine may have a limited amount of features.
 
-For the GoldSrc engine, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games based on the GoldSrc engine may have a limited amount of features. See the [[AfxHookGoldSrc]] page for more information.
+For the GoldSrc engine, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games based on the GoldSrc engine may have slightly fewer amount of features. See the [[AfxHookGoldSrc]] page for more information.
 
 ## Can HLAE get me VAC banned?
 
