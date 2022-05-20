@@ -37,7 +37,7 @@ Frequently asked questions and answers, tips and tricks can be found in the [[FA
 * **[[Matte Effects|GoldSrc:Matte Effects]] :** The matte effects allow you to separate the game objects (i.e. players and level) into different image streams. This allows you to apply great effects in your video editor.
 * **[[Tracking|GoldSrc:Tracking]] :** The tracking system allows you to automatically aim your camera on players and other objects.
 * **[[Zooming|GoldSrc:Zooming]] :** Covers various commands to get the action focused.
-* **[[Sampling System|GoldSrc:Sampling System]] :** Description of the sampling system.
+* **[[Sampling System|GoldSrc:Sampling System]] :** Adding frame-blending / motion blur to your footage.
 
 # Advanced Guides
 
