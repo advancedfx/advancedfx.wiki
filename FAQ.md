@@ -29,7 +29,7 @@
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
       * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
-    * [HLAE command list for Source](#sourcecommands)
+    * [HLAE command list for the Source engine](#sourcecommands)
     * [Tutorials](#tutorials)
   * **GoldSrc**
     * [First steps](#first-steps)
