@@ -6,7 +6,7 @@
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
-  * [What is FFMPEG?](#what-is-ffmpeg)
+  * [What is FFmpeg?](#what-is-ffmpeg)
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
@@ -59,10 +59,10 @@
 There are two methods to install:
 
 1. **Via installer (recommended)**<br>
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method can also install FFMPEG for you. To update an existing HLAE installation, simply run the latest HLAE_Setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method can also install [FFmpeg](#what-is-ffmpeg) for you. To update an existing HLAE installation, simply run the latest HLAE_Setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
 
 2. **Portable installation**<br>
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However, this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract FFMPEG if they want to use that feature.
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However, this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract [FFmpeg](#what-is-ffmpeg) if they want to use that feature.
 
 **Uninstalling HLAE**
 
@@ -97,13 +97,13 @@ Instead we encourage you to use a genuine Steam version in [Offline Mode](https:
 
 That depends. If your current version is working as intended, and you don't need any specific feature(s) or fixes from a newer version, then you don't have to update. Sometimes a game update can break HLAE, however, and in such situations you either need to wait for a new HLAE update, or you could avoid it by not updating the game at all (see the [tip](#tips) below).
 
-## What is FFMPEG?
+## What is FFmpeg?
 
-FFMPEG is a video transcoding library used by HLAE for recording directly to video files. Without FFMPEG, you will need to assemble the resulting images into a video file using external software such as VirtualDub. More info on how to use it in HLAE:
+FFmpeg is a video transcoding library used by HLAE for recording directly to video files. Without FFmpeg, you will need to assemble the resulting images into a video file using external software such as VirtualDub. More info on how to use it in HLAE:
 * For the Source engine / CS:GO: [[mirv_streams|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]] (there is also a [[tutorial|HLAE-FFmpeg-recording-with-preset-config]] for it).
 * For the GoldSrc engine / CS 1.6: [[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]]
 
-For more information about FFMPEG, see https://ffmpeg.org/about.html
+For more information about FFmpeg, see https://ffmpeg.org/about.html
 
 ## Can I speed up the recording process?
 
@@ -111,7 +111,7 @@ A few factors to consider:
 * A higher resolution will increase the time it takes to record
 * A higher frame rate will increase the time it takes to record
 * Multiple streams will increase the time it takes to record
-* Recording with [FFMPEG](#what-is-ffmpeg) can drastically reduce the time it takes compared to recording an image sequence
+* Recording with [FFmpeg](#what-is-ffmpeg) can drastically reduce the time it takes compared to recording an image sequence
 * Recording to an SSD will generally be faster than a traditional HDD
 
 # General problems
