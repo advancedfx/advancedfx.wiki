@@ -46,7 +46,7 @@
       * [TFC: Stuck on blackscreen](#tfc-stuck-on-blackscreen)
       * [TFC: How to remove hud_centerid text ](#tfc-how-to-remove-hud_centerid-text-from-screen)
       * [TFC: Removing the prematch text + changing player names](#tfc-removing-the-prematch-text--changing-player-names)
-    * [HLAE command list for GoldSrc](#goldsrccommands)
+    * [HLAE command list for the GoldSrc engine](#goldsrccommands)
 * **Tips**
   * [Avoid getting game updates during movie production](#avoid-getting-game-updates-during-movie-production)
   * [Fixing broken .NET installations](#fixing-broken-net-installations)
