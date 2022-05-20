@@ -22,7 +22,7 @@ Installing HLAE and your first steps capturing images with sound!
 * [[Crosshair fix|GoldSrc:Crosshair fix]] (auto)
 * [[Camera Motion Data]]
 * [[Show more frags in Counter-Strike|GoldSrc:mirv_cstrike_deathmsg]]
-* [[And many more ...|GoldSrc:Commands]]
+* And many more (see the command list below)
 
 # [[Commands|GoldSrc:Commands]]
 
