@@ -22,8 +22,8 @@ _This tutorial first shows the nowadays inaccessible Panorama UI Debugger, but a
 7) Delete everything from `%APPDATA%\HLAE\panorama` **except** panorama.cfg
 8) Go back to `%APPDATA%\HLAE` and pack `panorama` folder with 7zip.  
 Right click the folder > 7zip > add to archive...  
-Name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tc-` to parameters line.  
-![7-zip screenshot](https://user-images.githubusercontent.com/3610128/63040100-06987400-bec5-11e9-99eb-07471da47ea5.jpg)<br>
+Name your archive `panorama.my.zip` and add `x=0 m=Copy cp=20127 tc- cl- cu- tp=2` to parameters line.  
+![7-zip screenshot]((https://user-images.githubusercontent.com/3610128/175526104-0286cbe1-6b29-4652-9300-157b3ebf9ff9.png)<br>
 Click **OK**. The .zip file should now be in the `%APPDATA%\HLAE` folder.  
 9) Now open CS:GO with HLAE and load any demo for example.
 
