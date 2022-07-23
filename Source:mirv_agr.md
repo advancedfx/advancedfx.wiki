@@ -23,6 +23,7 @@ This article is focused on Source engine, for GoldSrc additionally see [[GoldSrc
 # Supported Games
 
 * Counter-Strike: Global Offensive
+* Counter-Strike: Source
 * Counter-Strike: Source v34
 * Team Fortress 2
 
@@ -53,7 +54,7 @@ mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex> - should be used 
 mirv_streams record agr recordViewmodels -1|0|<PlayerIndex> - should be used in freecam view
 ```
 
-## CS:GO, CS:S v34, TF2
+## CS:GO, CS:S, CS:S v34, TF2
 ```
 host_timescale 0 
 host_framerate 30
