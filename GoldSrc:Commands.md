@@ -97,7 +97,6 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 [[mirv_movie_fps|GoldSrc:mirv_movie_fps]]<br />
 [[mirv_movie_hidepanels|GoldSrc:mirv_movie_hidepanels]]<br />
 [[mirv_movie_playdemostop|GoldSrc:mirv_movie_playdemostop]]<br />
-[[mirv_roll|GoldSrc:mirv_roll]]<br />
 [[mirv_movie_separate_hud|GoldSrc:mirv_movie_separate_hud]]<br />
 [[mirv_movie_simulate|GoldSrc:mirv_movie_simulate]]<br />
 [[mirv_movie_simulate_delay|GoldSrc:mirv_movie_simulate_delay]]<br />
@@ -112,11 +111,12 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 [[mirv_noadverts|GoldSrc:mirv_noadverts]]<br />
 [[mirv_recordmovie_start|GoldSrc:mirv_recordmovie_start]]<br />
 [[mirv_recordmovie_stop|GoldSrc:mirv_recordmovie_stop]]<br />
-[[mirv_tas_mode|GoldSrc:mirv_tas_mode]]<br />
+[[mirv_roll|GoldSrc:mirv_roll]]<br />
 [[mirv_sample_enable|GoldSrc:mirv_sample_enable]]<br />
 [[mirv_sample_exposure|GoldSrc:mirv_sample_exposure]]<br />
 [[mirv_sample_sps|GoldSrc:mirv_sample_sps]]<br />
 [[mirv_showentities|GoldSrc:mirv_showentities]]<br />
+[[mirv_tas_mode|GoldSrc:mirv_tas_mode]]<br />
 [[mirv_voice_block|GoldSrc:mirv_voice_block]]<br />
 [[mirv_whereami|GoldSrc:mirv_whereami]]<br />
 [[mirv_zoom_digital|GoldSrc:mirv_zoom_digital]]<br />
