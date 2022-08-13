@@ -13,6 +13,8 @@ This command allows to filter death notifications and to control the death notif
   * [Hiding icons](#hiding-icons)
   * [More examples](#more-examples)
 * [More options](#more-options)
+* [Selection of players](#selection-of-players)
+* [Match negation](#match-negation)
 
 # Supported Games
 
