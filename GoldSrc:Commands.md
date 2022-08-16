@@ -49,6 +49,7 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 [[mirv_crop_yofs|GoldSrc:mirv_crop_yofs]]<br />
 [[mirv_cstrike_deathmsg|GoldSrc:mirv_cstrike_deathmsg]]<br />
 [[mirv_cstrike_smoke|GoldSrc:mirv_cstrike_smoke]]<br />
+[[mirv_cstrike_spectator_fix|GoldSrc:mirv_cstrike_spectator_fix]]<br />
 [[mirv_deathmsg|GoldSrc:mirv_deathmsg]]<br />
 [[mirv_decalfilter|GoldSrc:mirv_decalfilter]]<br />
 [[mirv_depth_streams|GoldSrc:mirv_depth_streams]]<br />
