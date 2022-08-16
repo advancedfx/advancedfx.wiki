@@ -1,4 +1,4 @@
-## <tt>mirv_cstrike_spectator_fix 0|1</tt>
+## <tt>mirv\_cstrike\_spectator\_fix _0|1_</tt>
 
 Default: 1
 
