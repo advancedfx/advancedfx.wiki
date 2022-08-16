@@ -1,3 +1,7 @@
+## Supported modifications
+
+* [[cstrike|GoldSrc:Mod:cstrike]] (Counter-Strike 1.6)
+
 ## <tt>mirv\_cstrike\_spectator\_fix _0|1_</tt>
 
 Default: 1
