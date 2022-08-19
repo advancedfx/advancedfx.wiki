@@ -28,6 +28,7 @@
       * [Why doesn't the fov change on my campaths?](#why-doesnt-the-fov-change-on-my-campaths)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
       * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
+      * [Why do I only see floating arms?](#why-do-i-only-see-floating-arms)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
     * [HLAE command list for the Source engine](#sourcecommands)
     * [Tutorials](#tutorials)
@@ -228,6 +229,10 @@ See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 ## How to do a static gun camera?
 
 You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
+
+## Why do I only see floating arms?
+
+You may have used `mirv_input camera` while spectating a player's point of view. Enter `spec_mode 6` to get the player back.
 
 ## Why do firstperson sounds not follow the player?
 
