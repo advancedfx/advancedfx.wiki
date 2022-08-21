@@ -55,7 +55,7 @@ Currently you need to add at least 4 keyframes before you can enable the camera 
 
 # Draw the current path on screen
 
-<tt>mirv_campath draw enabled _**0**|1_</tt>
+<tt>mirv_campath draw enabled _0|1_</tt>
 
 If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on screen, assuming that your modification is supported.
 
