@@ -1,6 +1,6 @@
 This command allows you to control the camera in various ways, as well as interacting with other HLAE commands, such as mirv_calcs.
 # Supported Games
-Counter-Strike: Global Offensive, other Source-based games may work too or have limited functionality.
+Counter-Strike: Global Offensive, other Source-based games may have limited functionality.
 
 # Sub-Commands
 * `mirv_cam source [...]` - Control camera location.
