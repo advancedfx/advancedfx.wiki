@@ -36,6 +36,7 @@ Command | Source 1 game support | Purpose
 [[mirv_skip\|Source:mirv_skip]] | CS:GO + ? | Adjust the demo time with more precision
 [[mirv_snd_filter\|Source:mirv_snd_filter]] | CS:GO | Filter (block) sounds
 [[mirv_snd_timescale\|Source:mirv_snd_timescale]] | CS:GO | Control sound time scale independently
+[[mirv_spec_player_key \|Source:mirv_spec_player_key ]] | CS:GO | Spectate player with give spectator key number
 [[mirv_streams\|Source:mirv_streams]] | CS:GO | Control one or multiple image streams to be recorded with special effects
 [[mirv_time\|Source:mirv_time]] | CS:GO | Advanced time control. Beginners avoid it please!
 [[mirv_traceentity\|Source:mirv_traceentity]] | CS:GO | Finding / tracing the entity under the crosshair to get info about it
