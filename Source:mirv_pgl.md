@@ -6,8 +6,8 @@ Counter-Strike: Global Offensive
 
 # Examples
 
-https://github.com/advancedfx/advancedfx/tree/master/misc/mirv_pgl_test<br>
-https://github.com/advancedfx/advancedfx/tree/master/misc/MirvPglDrawTest
+- https://github.com/advancedfx/advancedfx/tree/master/main/mirv_pgl_test
+- https://github.com/advancedfx/advancedfx/tree/master/main/MirvPglDrawTest
 
 # See also
 
