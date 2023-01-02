@@ -14,5 +14,3 @@ This command can restore missing weapon animations in HLTV demos.
 - <tt>0</tt>: Default, will only remember the state the weapon was in when it previously fired.
 - <tt>1</tt>: Will force the weapon state to be unsilenced.
 - <tt>2</tt>: Will force the weapon state to be silenced.
-
-Enter the command into the console for more information.
