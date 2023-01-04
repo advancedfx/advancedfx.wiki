@@ -6,7 +6,7 @@ This command can restore missing weapon animations in HLTV demos.
 
 ## Usage
 
-<tt>mirv_cstrike_hltv_animation fix enabled _**0**|1_</tt>
+<tt>mirv_cstrike_hltv_animation_fix enabled _**0**|1_</tt>
 - <tt>0</tt>: Default, disable the fix.
 - <tt>1</tt>: Enable the fix.
 
