@@ -125,7 +125,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 
 * **12**
   * Try moving the HLAE folder closer to the root, if using the .zip version (i.e, C:\HLAE)
-  * If using the custom loader and multiple .dll files, make sure AfxHookSource.dll is loaded first (being on top)
+  * If using the custom loader and multiple .dll files, make sure AfxHook[...].dll is loaded first (being on top)
 * **13**
   * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
 * **1002**
