@@ -158,19 +158,27 @@ There are two methods to get high precision depth / OpenEXR support:
 
 ```
 mirv_streams add depth depth
-mirv_streams edit depth depthVal 1
+mirv_streams edit depth depthVal 7
 mirv_streams edit depth depthValMax 8192 // or higher
 mirv_streams edit depth drawZ rgb
 mirv_streams edit depth drawZMode linear
 mirv_streams edit depth captureType depth24
 ```
 
-### OpenEXR depthF stream [currently broken]
+### OpenEXR depthF stream
 
-Enter the following lines into console:<br />
-<tt>mirv_streams add depth myDepthF</tt><br />
-<tt>mirv_streams edit myDepthF depthValMax 8192.0</tt><br />
-<tt>mirv_streams edit myDepthF captureType depthF </tt>
+This is broken up to current stable HLAE 2.142.1, but will be fixed in an upcoming release:
+
+Enter the following lines into console to create a high accuracy capture of the (pyramidal) depth stream:
+```
+mirv_streams add depth myDepthF
+mirv_streams edit myDepthF depthVal 7
+mirv_streams edit myDepthF depthValMax 8192 // or higher
+mirv_streams edit myDepthF drawZ gray // currently has no effect for captureType depthF
+mirv_streams edit myDepthF drawZMode pyramidalLinear
+mirv_streams edit myDepthF depthValMax 8192.0
+mirv_streams edit myDepthF captureType depthF
+```
 
 If you want to have the OpenEXR files with ZIP compression (probably slower), then use <tt>depthFZIP</tt> instead of <tt>depthF</tt>.
 
