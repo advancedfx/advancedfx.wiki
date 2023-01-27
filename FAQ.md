@@ -114,7 +114,7 @@ A few factors to consider:
 * Multiple streams will increase the time it takes to record
 * Recording with [FFmpeg](#what-is-ffmpeg) can drastically reduce the time it takes compared to recording an image sequence
 * Recording to an SSD will generally be faster than a traditional HDD
-* Enabling hardware-accelerated GPU scheduling may improve the recording speed
+* Enabling [hardware-accelerated GPU scheduling](https://devblogs.microsoft.com/directx/hardware-accelerated-gpu-scheduling/) (on Windows 10+) may improve the recording speed
 
 # General problems
 
