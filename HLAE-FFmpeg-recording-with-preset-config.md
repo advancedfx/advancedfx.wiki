@@ -2,7 +2,7 @@ This tutorial is based on a config file (ffmpeg.cfg) along with some presets wri
 
 > For specifically learning these commands, check our Wiki and other tutorials, or analyze the config file.
 
-## Related Tutorial
+## Related Tutorials
 
 - Video tutorial: https://b23.tv/av56424646 [English subtitles available]
 
@@ -27,7 +27,7 @@ This tutorial is based on a config file (ffmpeg.cfg) along with some presets wri
 
 ## FAQ
 
-Having trouble or stuttering playing back?
+Issues (such as stuttering) with the output video file?
 
 - Your media player probably doesn't have the required codecs.
-- Use player like VLC, potplayer or mpv instead.
+- Use an alternative media player such as VLC, potplayer or mpv instead.
