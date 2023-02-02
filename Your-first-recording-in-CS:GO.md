@@ -15,7 +15,7 @@ This guide will go through the process of making your first basic recording in C
 1. Start HLAE.exe
 2. `File` -> `Launch CS:GO`
 
-![HLAELaunchWindowV1](https://user-images.githubusercontent.com/40070135/91987482-65c66200-ed2e-11ea-8803-ba9e367c47bc.png)
+![HLAELauncher](https://user-images.githubusercontent.com/40070135/216405421-5ce699b9-c6d2-47bd-aecf-8a6d6cffabe0.png)
 
 3. Browse to the location of the CS:GO executable file (csgo.exe)
 `...Steam\SteamApps\common\Counter-Strike Global Offensive\csgo.exe`
@@ -26,7 +26,7 @@ If the folder doesn't already exist, HLAE will create it for you when you launch
 5. **(Optional)** Setting a custom resolution
 6. **(Optional)** Custom command line options<br>
 Note that _-insecure_ will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
-7. **(Optional, but recommended)** _Remember my changes_
+7. **(Optional, but recommended)** These settings will be stored in `[...]\AppData\Roaming\HLAE`
 
 8. Make sure Steam is running and that you are logged into your Steam account before you click `Launch`
 
