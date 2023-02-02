@@ -1,4 +1,4 @@
-This guide will go through the process of making your first basic recording in CS:GO with HLAE. If you haven't yet downloaded HLAE, [[see this page for instructions|FAQ#how-to-install--uninstall-hlae]].
+This tutorial will go through the process of making your first basic recording in CS:GO with HLAE. If you haven't yet downloaded HLAE, [[see this page for instructions|FAQ#how-to-install--uninstall-hlae]].
 
 **Table of Contents**
 * [Launching CS:GO with HLAE](#hlae-launch-settings-for-csgo)
@@ -57,7 +57,7 @@ You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream and a recording path
 
-A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFmpeg|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to record directly to video files instead, and the next section explains how to use it.
+A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFmpeg|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to record directly to video files instead, and the next section explains how to set it up and use it.
 
 First, we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
 
