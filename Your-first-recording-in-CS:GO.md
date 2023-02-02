@@ -26,7 +26,7 @@ If the folder doesn't already exist, HLAE will create it for you when you launch
 5. **(Optional)** Setting a custom resolution
 6. **(Optional)** Custom command line options<br>
 Note that _-insecure_ will be forced, in order to prevent joining VAC servers, since HLAE is technically a cheat.
-7. **(Optional, but recommended)** These settings will be stored in `[...]\AppData\Roaming\HLAE`
+7. **(Optional, but recommended)** These settings will be stored in `[...]\AppData\Roaming\HLAE` when remembered.
 
 8. Make sure Steam is running and that you are logged into your Steam account before you click `Launch`
 
