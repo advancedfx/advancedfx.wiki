@@ -5,6 +5,7 @@ This guide will go through the process of making your first basic recording in C
 * [How to load a demo](#loading-a-demo)
 * [Useful commands](#useful-commands)
 * [Setting up a stream and a recording path](#setting-up-a-stream-and-a-recording-path)
+* [Advanced: Recording with FFmpeg (Optional)](#advanced-recording-with-ffmpeg-optional)
 * [Recording sound](#enabledisable-sound-recording)
 * [Starting the recording](#starting-the-recording)
 * [What to do with the images](#what-to-do-with-the-images)
@@ -56,7 +57,7 @@ You could also place the rest of the commands this guide covers, seen below.
 
 ## Setting up a stream and a recording path
 
-A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFMPEG|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to encode directly to video files instead, but here we will focus on image recording.
+A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFmpeg|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to encode directly to video files instead, and the next section explains how to use it.
 
 First, we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
 
@@ -76,9 +77,17 @@ A normal stream will generally look exactly the same as the original game. If yo
 
 **Tip**: HLAE supports recording multiple streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
 
+## Advanced: Recording with FFmpeg (Optional)
+
+_[!] This section can be skipped if you aren't interested in recording straight to video._<br>
+_[!] Make sure you have read the rest of the tutorial, unless you are already familiar with the stream recording system in HLAE._
+
+Coming Soon!
+
 ## Enable/disable sound recording
 
-Sound will be recorded by default, as long as `mirv_snd_timescale` is set to **1**!
+Sound will be recorded by default, as long as `mirv_snd_timescale` is set to **1**!<br>
+The audio file (.wav) will be saved to [the path you recorded](#setting-up-a-stream-and-a-recording-path) to.
 
 If you want to disable sound recording, there are two ways:
 1) `mirv_streams record startMovieWav 0`<br>
@@ -109,12 +118,12 @@ Alternatively you could also add _host_framerate_ to those binds, like this:<br>
 
 ## What to do with the images?
 
+_[!] This section can be skipped if you recorded with FFmpeg._
+
 Once you have your scene recorded as an image sequence, you essentially have two options:
 
 1) Use a software (i.e., VirtualDub) to convert the images into video, which you then can import into your editing software
 2) Import the image sequence straight into your editing software (not all of them might have that feature)
-
-Note: don't forget the sound (.wav) file in the folder you recorded to as well.
 
 ## Related wiki pages
 
