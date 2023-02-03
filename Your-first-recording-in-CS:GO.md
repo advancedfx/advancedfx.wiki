@@ -63,7 +63,7 @@ First, we should set a folder where we want the images to be written to, the fol
 
 `mirv_streams record name "C:\FolderPathExample"`
 
-**Tip**: It's highly recommended to write to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 FPS, you are looking at ~712MB of data to be written each second of footage! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see the total data: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second stream would double the size, and so on for any more streams you add. Additionally, the calculator isn't always applicable to users using FFmpeg to encode video.
+**Tip**: It's highly recommended to record to an SSD if you have one. **And make sure you have enough space**! For example, if you record in 1920x1080 at 120 FPS, you are looking at ~712MB of data to be written each second of footage! This amount of data increases if you use a higher resolution, frame rate, or add more streams. HLAE has a file size calculator you can use to see the total data: `Tools -> Calculators -> File size`. Keep in mind that it only calculates the size for one stream, adding a second stream would double the size, and so on for any more streams you add. Additionally, the calculator isn't always applicable to users using FFmpeg to encode video.
 
 **How to add a normal stream**:
 
