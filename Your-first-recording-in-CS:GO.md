@@ -82,7 +82,43 @@ A normal stream will generally look exactly the same as the original game. If yo
 _[!] This section can be skipped if you aren't interested in recording straight to video._<br>
 _[!] Make sure you have read the rest of the tutorial, unless you are already familiar with the stream recording system in HLAE._
 
-Coming Soon!
+### Installing FFmpeg
+
+There are two ways to install/extract FFmpeg:<br>
+1. The easiest way is through the [HLAE installer](https://github.com/advancedfx/advancedfx/wiki/FAQ#how-to-install--uninstall-hlae) (HLAE_Setup.exe)<br>
+2. If you use the .zip version of HLAE, you need to follow the instructions in `HLAE/ffmpeg/readme.advancedfx.txt`
+
+You have installed it correctly if `ffmpeg.exe` exists in the `ffmpeg/bin` folder afterwards.
+
+
+### Explaining the FFmpeg presets and settings
+
+A great thing about FFmpeg is that you can customize the video encoding settings to almost anything you want. However, HLAE also has a few built-in presets that you can use. You can get a list of those if you enter this in the console:
+```
+mirv_streams settings print
+```
+You can look up the FFmpeg preset settings by using:
+```
+mirv_streams settings edit <presetName> options
+```
+For example, the `afxFfmpegRaw` preset will record to an uncompressed (raw) .avi format.
+
+If you make your own preset, you can set any options that you wish:
+```
+mirv_streams settings add ffmpeg <yourPresetName> <Options>
+```
+
+### Applying FFmpeg presets to the streams
+
+To apply a preset on a global level (meaning it will apply to **all** streams):
+```
+mirv_streams settings edit afxDefault settings <presetName>
+```
+You can also set multiple presets to different streams by instead editing the individual stream settings:
+```
+mirv_streams edit <streamName> settings <presetName>
+mirv_streams edit <streamName2> settings <presetName2>
+```
 
 ## Enable/disable sound recording
 
