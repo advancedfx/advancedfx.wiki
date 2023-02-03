@@ -107,6 +107,7 @@ If you make your own preset, you can set any options that you wish:
 ```
 mirv_streams settings add ffmpeg <yourPresetName> <Options>
 ```
+Check out [Purp1e's FFmpeg tutorial](https://github.com/advancedfx/advancedfx/wiki/HLAE-FFmpeg-recording-with-preset-config) for more custom-made presets.
 
 ### Applying FFmpeg presets to the streams
 
