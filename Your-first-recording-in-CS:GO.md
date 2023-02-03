@@ -80,7 +80,7 @@ A normal stream will generally look exactly the same as the original game. If yo
 ## Advanced: Recording with FFmpeg (Optional)
 
 _[!] This section can be skipped if you aren't interested in recording straight to video._<br>
-_[!] Make sure you have read the rest of the tutorial, unless you are already familiar with the stream recording system in HLAE._
+_[!] Some codecs, formats and/or FFmpeg parameters may not be supported in some editing programs._
 
 ### Installing FFmpeg
 
