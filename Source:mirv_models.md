@@ -24,3 +24,7 @@ mirv_models replace byWcName add "models/player/custom_player/legacy/tm_leet\*.m
 ```
 mirv_models replace byWcName debug 1
 ```
+
+### Finding the model names with GCFScape
+
+Open `pak01_dir.vpk` in the `csgo` folder with GCFScape and browse to: `models/player/custom_player/legacy/`
