@@ -91,7 +91,7 @@ There are two ways to install/extract FFmpeg:<br>
 You have installed it correctly if `ffmpeg.exe` exists in the `ffmpeg/bin` folder afterwards.
 
 
-### Explaining the FFmpeg presets and settings
+### FFmpeg presets and settings
 
 A great thing about FFmpeg is that you can customize the video encoding settings to almost anything you want. However, HLAE also has a few built-in presets that you can use. You can get a list of those if you enter this in the console:
 ```
