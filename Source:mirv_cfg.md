@@ -16,7 +16,7 @@ If to force the view override onto the local player, can fix a few bugs (CS:GO o
 
 `mirv_cfg forceViewOverrideHltv 0|1` // 0 is default
 
-If to force the view override onto the HLTVCamera (e.g. for GOTV). (CS:GO 
+If to force the view override onto the HLTVCamera (e.g. for GOTV) (CS:GO only). 
 
 ## viewOverrideReset
 
@@ -28,7 +28,7 @@ If to reset roll to 0 and fov to 90 (unscaled) after ending a view override (CS:
 
 `mirv_cfg mirvForceSpectatorToolsMapOverviewShowAll 0|1` // Default 1
 
-If to extend map overivew in mirv_force_spectatortools.
+If to extend map overview in mirv_force_spectatortools.
 
 ## mirvPov 
 
