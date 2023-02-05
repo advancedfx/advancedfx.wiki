@@ -11,7 +11,7 @@ This tutorial will go through the process of making your first basic recording i
 * [What to do with the images](#what-to-do-with-the-images)
 * [Related wiki pages](#related-wiki-pages)
 
-## HLAE launch settings for CS:GO
+# HLAE launch settings for CS:GO
 
 1. Start HLAE.exe
 2. `File` -> `Launch CS:GO`
@@ -33,7 +33,7 @@ Note that _-insecure_ will be forced, in order to prevent joining VAC servers, s
 
 If you are having issues with launching the game, check the [[FAQ]] for common causes. Once you have managed to launch CS:GO with HLAE, it's time to load a demo to start setting up some necessary commands and record our demo footage.
 
-## Loading a demo
+# Loading a demo
 
 Enter `demoui` in the console to bring up the demo player. Click `Load...` and open your demo.
 
@@ -41,7 +41,7 @@ Alternatively, you can load a demo straight away by typing: `playdemo <demo>` <b
 
 Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift+F2`. From the demoui menu, you can control things like demo speed, rewinding, fast-forwarding, pausing, etc. Advanced users may choose to create binds (keyboard shortcuts) for these controls, however, that will not be covered here.
 
-## Useful commands
+# Useful commands
 
 `sv_cheats 1` // gives us access to more commands basically<br>
 `mirv_cvar_unhide_all` // unlocks even more "hidden" CS:GO commands<br>
@@ -55,7 +55,7 @@ Once a demo has been loaded, you can toggle the demo player (demoui) with `Shift
 
 You could also place the rest of the commands this tutorial covers, seen below.
 
-## Setting up a stream and a recording path
+# Setting up a stream and a recording path
 
 A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also [[FFmpeg|Source:mirv_streams#ffmpeg-image-stream-encoding-to-video]], which allows you to record directly to video files instead, and the next section explains how to set it up and use it.
 
@@ -77,7 +77,7 @@ A normal stream will generally look exactly the same as the original game. If yo
 
 **Tip**: HLAE supports recording multiple streams at once, if you want to add more than one stream, you can simply do so by using the `mirv_streams add` sub-command, each stream will be recorded into separate sub-folders of the folder you specified with `mirv_streams record name`.
 
-## Advanced: Recording with FFmpeg (Optional)
+# Advanced: Recording with FFmpeg (Optional)
 
 _[!] This section can be skipped if you aren't interested in recording straight to video._<br>
 _[!] Some codecs, formats and/or FFmpeg parameters may not be supported in some programs._
@@ -88,7 +88,7 @@ There are two ways to install/extract FFmpeg:<br>
 1. The easiest way is through the [HLAE installer](https://github.com/advancedfx/advancedfx/wiki/FAQ#how-to-install--uninstall-hlae) (HLAE_Setup.exe)<br>
 2. If you use the .zip version of HLAE, you need to follow the instructions in `HLAE/ffmpeg/readme.advancedfx.txt`
 
-You have installed it correctly if `ffmpeg.exe` exists in the `ffmpeg/bin` folder afterwards.
+You have installed it correctly if `ffmpeg.exe` exists in the `HLAE/ffmpeg/bin` folder afterwards.
 
 
 ### FFmpeg presets and settings
@@ -121,7 +121,7 @@ mirv_streams edit <streamName> settings <presetName>
 mirv_streams edit <streamName2> settings <presetName2>
 ```
 
-## Enable/disable sound recording
+# Enable/disable sound recording
 
 Sound will be recorded by default, as long as `mirv_snd_timescale` is set to **1**!<br>
 The audio file (.wav) will be saved to [the path you recorded](#setting-up-a-stream-and-a-recording-path) to.
@@ -131,7 +131,7 @@ If you want to disable sound recording, there are two ways:
 or<br>
 2) `mirv_snd_timescale 0` (which will also mute everything in the demo)
 
-## Starting the recording
+# Starting the recording
 
 One last command before we are ready to record is to set the frame rate:
 
@@ -153,7 +153,7 @@ Alternatively you could also add _host_framerate_ to those binds, like this:<br>
 `bind F1 "host_framerate 120; mirv_streams record start"`<br>
 `bind F2 "mirv_streams record end; host_framerate 0"`
 
-## What to do with the images?
+# What to do with the images?
 
 _[!] This section can be skipped if you recorded with FFmpeg._
 
