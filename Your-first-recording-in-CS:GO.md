@@ -59,7 +59,7 @@ You could also place the rest of the commands this tutorial covers, seen below.
 
 A stream is what HLAE will record and dump to your drive in the form of an uncompressed image sequence. For advanced users, there is also FFmpeg, which allows you to record directly to video files instead, and the next (optional) section explains how to set it up and use it.
 
-First, we should set a folder where we want the images to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
+First, we should set a folder where we want the footage to be written to, the folder can be an absolute path, or a path relative to the `...\Counter-Strike Global Offensive\` folder. If the folder (or any folder in the path) doesn't exist, it will be created by HLAE:
 
 `mirv_streams record name "C:\FolderPathExample"`
 
@@ -68,7 +68,7 @@ First, we should set a folder where we want the images to be written to, the fol
 **How to add a normal stream**:
 
 `mirv_streams add normal name` <br>
-*name* will be used to manage the stream and will be the name of the folder containing the images for that stream. Giving the stream a memorable and easy to type name is recommended.
+*name* will be used to manage the stream and will be the name of the folder containing the footage for that stream. Giving the stream a memorable and easy to type name is recommended.
 
 A normal stream will generally look exactly the same as the original game. If you type `mirv_streams add` you will get a list of all stream "presets"; streams that offer pre-determined settings for specific effects, such as depth, matte (greenscreen), and more. After you have added a stream, you can preview it by typing:
 
@@ -141,7 +141,7 @@ It's generally recommended to use a value that is divisible by the final frame r
 Once you have [added at least one stream](#setting-up-a-stream-and-a-recording-path), use this command to start recording:<br>
 `mirv_streams record start`
 
-When it has begun recording, the game will usually slow down as your drive will need to write a lot of data.
+When it has begun recording, the game may slow down as your drive will need to write a lot of data.
 Once your scene has been recorded, it's time to stop recording:<br>
 `mirv_streams record end`
 
