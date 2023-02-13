@@ -5,17 +5,18 @@
 * [Features](#features)
 * [Command list](#commands)
 * [Tutorials](#tutorials)
+* [Launching Alien Swarm](#launching-alien-swarm)
+* [Launching Black Mesa](#launching-black-mesa)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
 * [Launching DoD: Source](#launching-day-of-defeat-source)
-* [Launching Alien Swarm](#launching-alien-swarm)
+* [Launching Garry's Mod](#launching-garrys-mod)
+* [Launching Half-Life 2](#launching-half-life-2)
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
-* [Launching Garry's Mod](#launching-garrys-mod)
 * [Launching Momentum Mod](#launching-momentum-mod)
-* [Launching Black Mesa](#launching-black-mesa)
-* [Launching Half-Life 2](#launching-half-life-2)
+* [Launching Team Fortress 2](#launching-team-fortress-2)
 
 # About
 
@@ -40,6 +41,37 @@ The command reference / list for AfxHookSource.
 * Recommended guide if you are new to HLAE:<br>
 [[Your first recording in CS:GO]]
 * You can find more tutorials on the [[Tutorials page|Tutorials]]
+
+
+## Launching Alien Swarm
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the swarm.exe in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -game swarm -w 1280 -h 720</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching Black Mesa
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the bms.exe in the <tt>..\Steam\steamapps\common\Black Mesa</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game bms</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Counter-Strike: Global Offensive
 
@@ -107,15 +139,30 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Alien Swarm
+## Launching Garry's Mod
 
 Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the swarm.exe in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -game swarm -w 1280 -h 720</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game garrysmod</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching Half-Life 2
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -154,21 +201,6 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Garry's Mod
-
-Start HLAE.exe.
-
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
-
-* HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game garrysmod</tt>
-
-Click okay.
-If launching was successful you should see a console message by advancedfx.org.
-
-Don't join any VAC protected servers, that might get you VAC banned.
-
 ## Launching Momentum Mod
 
 **Momentum Mod is currently not supported due to switching to a new version with 64 bit.**
@@ -186,31 +218,15 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Black Mesa
+## Launching Team Fortress 2
 
 Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the bms.exe in the <tt>..\Steam\steamapps\common\Black Mesa</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game bms</tt>
-
-Click okay.
-If launching was successful you should see a console message by advancedfx.org.
-
-Don't join any VAC protected servers, that might get you VAC banned.
-
-
-## Launching Half-Life 2
-
-Start HLAE.exe.
-
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
-
-* HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game tf</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
