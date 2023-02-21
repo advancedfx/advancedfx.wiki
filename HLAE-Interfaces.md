@@ -54,7 +54,7 @@ The meaning of these parameters is covered in [[GoldSrc:Render Settings]] and [[
 * **<tt>-gamePath &lt;String&gt;</tt>** : Sets the following string as path to use for the hl.exe to be launched.
 * **<tt>-modification &lt;String&gt;</tt>** : modification to use, i.e. cstrike
 * **<tt>-customCmdLine &lt;String&gt;</tt>** : the following string is added to the custom launch options which are passed to the game executable (hl.exe).
-* **<tt>-gfxForce &lt;Boolean&gt;</tt>** : Whether to force resoultion or not (can be true/false).
+* **<tt>-gfxForce &lt;Boolean&gt;</tt>** : Whether to force resolution or not (can be true/false).
 * **<tt>-gfxWidth &lt;UInt16&gt;</tt>** : Width of the resolution.
 * **<tt>-gfxHeight &lt;UInt16&gt;</tt>** : Height of the resolution.
 * **<tt>-gfxBpp &lt;Byte&gt;</tt>** : Bit depth, can be 16/24/32.
