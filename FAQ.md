@@ -130,6 +130,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * If using the custom loader and multiple .dll files, make sure AfxHook[...].dll is loaded first (being on top)
 * **13**
   * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
+  * _[ReShade 5.x]_ A [ReShade.ini](https://github.com/advancedfx/ReShade_advancedfx/wiki#reshadeini-in-csgoexe-folder-important) file may be required in the game .exe folder
 * **1002**
   * AfxHook.dat could be missing from the HLAE directory; re-extract the .zip contents or re-install HLAE
 * **2000**
@@ -143,7 +144,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * The file extension in the path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * The path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * Make sure the game .exe is **not** running as admin
-* `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version, or by a recent game update if the latest version still gives this error
+* `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version, or by a recent game update if the latest version still gives this error (in which case you would have to wait for a new HLAE update to be released)
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
