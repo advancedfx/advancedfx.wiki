@@ -80,7 +80,7 @@ A normal stream will generally look exactly the same as the original game. If yo
 # Advanced: Recording with FFmpeg (Optional)
 
 _[!] This section can be skipped if you aren't interested in recording straight to video._<br>
-_[!] Some codecs, formats and/or FFmpeg parameters may not be supported in some programs._
+_[!] Some codecs, formats and/or FFmpeg parameters may not be supported in all programs._
 
 ### Installing FFmpeg
 
@@ -101,7 +101,7 @@ You can look up the FFmpeg preset settings by using:
 ```
 mirv_streams settings edit <presetName> options
 ```
-For example, the `afxFfmpegRaw` preset will record to an uncompressed (raw) .avi format.
+For example, the `afxFfmpegRaw` preset will record to an uncompressed (raw) .avi video.
 
 If you make your own preset, you can set any options that you wish:
 ```
