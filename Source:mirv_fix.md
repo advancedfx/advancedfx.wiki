@@ -44,6 +44,15 @@ This breaks e.g. the player model animations of the entity index set, but in-ret
 ## mirv_fix suppressFileCRCCheck
 Enabled by default, only relevant for spectator no-insecure version of HLAE though usually.
 
+## mirv_fix panoramaTiming
+
+Fix Panorama UI HUD speed / timings when host_framerate not 0 (e.g. recording) or otherwise when demo_timescale is not 1.
+
+* **0**: off
+* **1**: on
+
+Default: 1
+
 # See also
 
 * [[Source:Commands]]
