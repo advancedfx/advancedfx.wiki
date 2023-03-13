@@ -5,9 +5,9 @@ Please be aware that the following content was written by the HLAE team and thus
 
 The original **Mirv Demo Tool** (the old name of the HLAE tool) dates itself back to the 2nd of May 2004. The by now first known release date is one of the v0.2 updates in 11th of July 2005.
 
-Until version 1.0 MDT was developed by [Mirvin_Monkey](http://madabouthats.org) only.
+Until version 1.0, MDT was developed by [Mirvin_Monkey](http://madabouthats.org) only.
 He began writing it for an IRC friend, who was going to do a movie about a Team Fortress Classic competition called ECTFC.
-The motivation was to make a plugin that would let the friend do effects that hadn't been seen before in a Half-Life gaming video.
+The motivation was to make a plugin that would let the friend do effects that hadn't been seen before in a GoldSrc gaming video.
 
 He started off with a simple empty OpenGL hack example framework that he found, and wrote everything into that, but Valve kept changing things, so he had to keep rewriting the hacking/injection-related code.
 
@@ -19,16 +19,18 @@ In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a f
 
 This first collaboration between Mirvin_Monkey and ripieces (dtugend) was the key event for the ongoing maintenance and development of MDT, which is expressed in the submission of the full MDT 1.0 (1.0.57.0) source code to the code versioning system on the 28th of June 2007. 
 
-This key event not only allowed to continue the MDT development (updates when MDT broke due to changes in the HL1 engine), but also to improve and extend existing features (i.e. logarithmic depthdump) and to add new exciting features such as sound export.
+This key event not only allowed to continue the MDT development (updates when MDT broke due to changes in the Half-Life engine), but also to improve and extend existing features (i.e. logarithmic depthdump) and to add new exciting features such as sound export.
 
-In August 2007 nemoic joined the team, who was mainly responsible for propelling and coding the idea of a HLAE GUI.
+In August 2007 nemoic joined the team, who was mainly responsible for propelling and coding the idea of an MDT GUI.
 
-The team member msthavoc joined in the same month and helps the team with testing, developing tutorials, documentation, suggestions, maintaining community relations and developing plugins that connect HLAE (camera motion data) to other programs such as 3D Studio Max and Cinema 4D.
+The team member msthavoc joined in the same month and helped the team with testing, developing tutorials, documentation, suggestions, maintaining community relations and developed plugins that connected camera motion data to other programs such as 3D Studio Max and Cinema 4D.
 
-Also the connection between the movie-making community and the HLAE team grew closer, since features like a forum and a wiki were added. Not to mention most of the team's members were and are closely connected to the movie-making scene in one or another way.
+Also the connection between the movie-making community and the MDT team grew closer, since features like a forum and a wiki were added. Not to mention most of the team's members were and are closely connected to the movie-making scene in one way or another.
+
+# 2.0 (HLAE)
 
 In March 2008 the project changed its public name to Half-Life Advanced Effects (HLAE) in order to reflect the changes in the past and to express the targets for the future.
 
-Although the CS 1.6 gamer community and along with it also HL1 based movie-making seem to have started decreasing since the first quarter of 2008, the HLAE project still remains vivid and the future will tell what happens next.
-
 In September 2008 the HLAE team obtained the domain [advancedfx.org](http://advancedfx.org/) in order to get the project more organized and centralized.
+
+Along with the CS 1.6 player base, the GoldSrc-based movie-making scene began a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 more features were added to CS:GO, such as `mirv_deathmsg`, `mirv_campath` and `mirv_cvar_unhide_all`. In the following year, even more features were added, and to this day HLAE still remains active primarily for CS:GO.
