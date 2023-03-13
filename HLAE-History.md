@@ -33,4 +33,4 @@ In March 2008 the project changed its public name to Half-Life Advanced Effects 
 
 In September 2008 the HLAE team obtained the domain [advancedfx.org](http://advancedfx.org/) in order to get the project more organized and centralized.
 
-Along with the CS 1.6 player base, the GoldSrc-based movie-making scene began a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 more features were added to CS:GO, such as `mirv_deathmsg`, `mirv_campath` and `mirv_cvar_unhide_all`. In the following year, even more features were added, and to this day HLAE still remains active primarily for CS:GO.
+Along with the CS 1.6 player base, the GoldSrc-based movie-making scene saw a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 the primary development was focused on adding new features to CS:GO, and to this day HLAE still remains active for CS:GO, as well as supporting its roots in GoldSrc-based games.
