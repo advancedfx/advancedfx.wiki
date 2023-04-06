@@ -3,6 +3,7 @@
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
   * [Does HLAE work on Windows Vista / 7?](#does-HLAE-work-on-windows-vista--windows-7)
   * [Which games does HLAE support?](#which-games-does-hlae-support)
+  * [Will HLAE support Counter-Strike 2?](#will-hlae-support-counter-strike-2)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
@@ -81,6 +82,10 @@ List of tested Source engine games: [[AfxHookSource]]<br>
 However, the game with the most amount of HLAE features is currently Counter-Strike: Global Offensive, while other games based on the Source engine may have a limited amount of features.
 
 For the GoldSrc engine, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games based on the GoldSrc engine may have slightly fewer amount of features. See the [[AfxHookGoldSrc]] page for more information.
+
+## Will HLAE support Counter-Strike 2?
+
+There are no plans to support CS2 at this time.
 
 ## Can HLAE get me VAC banned?
 
