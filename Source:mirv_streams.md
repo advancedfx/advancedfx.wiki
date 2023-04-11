@@ -3,6 +3,7 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
 ### Beginner's section
 * [Supported games](#supported-games)
 * [Current limitations](#current-limitations)
+* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream
 * [Things you should know](#things-you-should-know)
 * **Examples**
   * [Adding a normal stream](#1-adding-a-normal-stream)
@@ -13,6 +14,7 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
   * [A more complete example](#6-a-more-complete-example)
   * [Recording](#recording-example)
   * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream)
+
 * [Related tutorials](#related-tutorials)
 
 ### Advanced section
@@ -40,6 +42,15 @@ Only Counter-Strike: Global Offensive is supported.
 * You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
 * The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub-commands to get help for the current (sub-)command. If the help displays a sub-command with <tt>[...]</tt> behind it, then you can enter everything in front to get more help for that sub-command.
 If you mistype anything after mirv_streams, then it will print the most specific (sub-)command help it can find.
+
+# [[Priming the scene state]]
+
+(brightness / tonemap / bloom / flares / ...) with a normal stream:
+```
+mirv_streams add norm norm
+mirv_streams edit norm record 0
+mirv_streams mainStream set norm
+```
 
 # Examples
 
