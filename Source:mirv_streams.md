@@ -43,7 +43,7 @@ Only Counter-Strike: Global Offensive is supported.
 * The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub-commands to get help for the current (sub-)command. If the help displays a sub-command with <tt>[...]</tt> behind it, then you can enter everything in front to get more help for that sub-command.
 If you mistype anything after mirv_streams, then it will print the most specific (sub-)command help it can find.
 
-# [[Priming the scene state]]
+# Priming the scene state
 
 (brightness / tonemap / bloom / flares / ...) with a normal stream:
 ```
