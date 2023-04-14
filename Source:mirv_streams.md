@@ -15,8 +15,6 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
   * [Recording](#recording-example)
   * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream)
 
-* [Related tutorials](#related-tutorials)
-
 ### Advanced section
 * [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr)
 * [Quick viewmodel matte](#quick-viewmodel-matte)
