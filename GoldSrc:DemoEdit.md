@@ -6,7 +6,7 @@ DemoEdit is a native Half-Life 1 tool that allows several special effects that c
 
 # Source Engine
 
-This is very differnt from the way it is done in CS 1.6 / Half-Life.
+This is very different from the way it is done in CS 1.6 / Half-Life.
 There is a tutorial for Source users at the Valve Developers Wiki: [HL2/CS: S Demo recording Tools](http://developer.valvesoftware.com/wiki/Demo_Recording_Tools)
 Also there is a good [German video tutorial](http://planet-movies.com/?7990).
 
@@ -14,7 +14,7 @@ Additionally HLAE's [[AfxHookSource]] provides the [[mirv_campath|Source:mirv_ca
 
 # Supported HL1 Modifications
 
-Generally you can use DemoEdit in all Half-Life 1 Mods, but sadly the most important features (CAMPATHs, ...) only work in some of the mods:
+Generally you can use DemoEdit in all Half-Life 1 mods, but sadly the most important features (CAMPATHs, ...) only work in some of the mods:
 
 CAMPATHs are instantly available in
 * Counter-Strike 1.6 (cstrike)
@@ -53,7 +53,8 @@ In case the page should be down, here are some direct mirror links:
 # Activating DemoEdit
 
 This is covered in the CamPath video tutorial linked above.
-Short description: Add <code>-demoedit</code> to the launchoptions of your mod.
+
+Short description: Add <code>-demoedit</code> to the launch options of your mod.
 
 # CAMPATH event - waypointed camera movement
 
@@ -105,8 +106,8 @@ Here is a small checklist:
 * do not jump directly on the first CAMPATH event, instead jump some events or seconds before it and resume into the game before the first campath event is played
 * make sure that no other events are in between the CAMPATH events of a CAMPATH series
 * make sure the Flags entry of the first CAMPATH event is set to 1 and for the other events in the series set to 0
-* your campath might be too long (you can have up to 15 points in one path), see [[Problems when splitting CAMPATHs|GoldSrc:DemoEdit#problems-when-splitting-campaths]] bellow
-* some Half-Life mods i.e. Day Of Defeat seem use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see [[Supported HL1 Modifications|GoldSrc:DemoEdit#supported-hl1-modifications]] above.
+* your campath might be too long (you can have up to 15 points in one path), see [[Problems when splitting CAMPATHs|GoldSrc:DemoEdit#problems-when-splitting-campaths]] below
+* some Half-Life mods i.e. Day Of Defeat seem to use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see [[Supported HL1 Modifications|GoldSrc:DemoEdit#supported-hl1-modifications]] above.
 
 ## Camera is lagging or stuttering
 
@@ -142,9 +143,9 @@ cl_clockreset 0.1
 
 ## Problems when splitting CAMPATHs
 
-You might want to have a look using the -demoedit launchoption and the viewdemo command at the cbble.dem that is included in the rar file (it contains all the changes that I have made to do the scences in the movie (you can save back the changes to the Demo you have made by simply using the Save button)).
+You might want to have a look using the -demoedit launch option and the viewdemo command at the cbble.dem that is included in the rar file (it contains all the changes that I have made to do the scenes in the movie (you can save back the changes to the demo you have made by simply using the Save button)).
 
-Let Half-Life complete the loading of the HLTV demo then the FPS will get better and there will be a message in the console telling the loadign has completed:
+Let Half-Life complete the loading of the HLTV demo then the FPS will get better and there will be a message in the console telling the loading has completed:
 <tt>"Demo file completely loaded. Disconnected. Automatic connection retry"</tt>
 This might take one to two minutes or so.
 
@@ -156,15 +157,15 @@ there you will see a series of CAMPATHs:
 Screenshot:<br />
 ![DemoEdit How to split 2](https://user-images.githubusercontent.com/3610128/63040467-ce456580-bec5-11e9-8415-c23212079d85.jpg)
 
-You will notice that all CAMPATH have set their flags to 0 except the two that have set it to 1, since the whole scene has been splited into two campath series.
+You will notice that all CAMPATH have set their flags to 0 except the two that have set it to 1, since the whole scene has been split into two campath series.
 Also notice that there are no other events between the CAMPATH events (I have removed them).
 
-Now lets take a look at the split (selecting the camevents and using the modify button):<br />
+Now lets take a look at the split (selecting the campath event and using the modify button):<br />
 ![DemoEdit How to split 3](https://user-images.githubusercontent.com/3610128/63040468-ce456580-bec5-11e9-94da-b96027c26185.jpg)
 
-You will notice, that the time and camera position and angle (nearly) are the same. I have done this by jumping to the Campath (click on the event and use the GOTO button) where I needed to cut (since the scene would have to many waypoints otherwise (if this happens there is a console message)). Then I clicked add and selectect Campath event and clicked GetView and Gettime. This produced two Campath events that were the same but both had flags zero. So i selected the lower one of the two and made it‘s flag to 1 to tell Half-Life this would be a new campath. You can see all this on the 3rd screenshot.
+You will notice, that the time, camera position and angle (nearly) are the same. I have done this by jumping to the Campath (click on the event and use the GOTO button) where I needed to cut (since the scene would have to many waypoints otherwise (if this happens there is a console message)). Then I clicked add and selected Campath event and clicked GetView and Gettime. This produced two Campath events that were the same but both had flags zero. So I selected the lower one of the two and made its flag to 1 to tell Half-Life this would be a new campath. You can see all this on the 3rd screenshot.
 
-This still results in one (but only one) wrong frame for me. (If you are quick you can notice that at the beginning in the movie. when the scene is shown the second time I have cut this single frame out of the movie).
+This still results in one (but only one) wrong frame for me. (If you are quick you can notice that at the beginning in the movie, when the scene is shown the second time I have cut this single frame out of the movie).
 
 # CAMERA event - tracking objects and players
 
@@ -172,7 +173,7 @@ It is also possible to track grenades, players, and other spawned objects with a
 
 The value to enter in the target field can be determined using the entities console command that lists all currently spawned entities. The most left number is the number to enter in the target field, so if you want to i.e. track a HE Grenade then jump to a position in the demo where it is already and still spawned, type entities in console and search a line that has s.th. like he_grenade.mdl in it. Players can be tacked similar, you will sometimes need to do some experiments to find the correct number.
 
-When the CAMERA event is placed, make sure that the entity (i.E. grenade) you want to track has been already spawned, otherwise it will not work.
+When the CAMERA event is placed, make sure that the entity (i.e. grenade) you want to track has been already spawned, otherwise it will not work.
 
 Tracking entities (objects or players) is also supported by HLAE, see [[GoldSrc:Tracking]].
 
@@ -192,7 +193,7 @@ You should always only use a copy of the original demo. When saving back the cha
 
 Either a) type cl_minmodels 1 into your console. This will cause that each team only has one player model (Ts Leet-Crew, CTs GIGN). However the models seem to be assigned correctly then.
 
-or b) switch the models manually by extracting them from the GCFs (using i.e. GCFScape) and renaming them. It is not known how well this method works, but it could allow the usage of all the models in a demo
+or b) switch the models manually by extracting them from the GCFs (using i.e. GCFScape) and renaming them. It is not known how well this method works, but it could allow the usage of all the models in a demo.
 
 
 # DemoEdit tricks
@@ -214,7 +215,7 @@ However with FOV values greater than 90 there may be problems with the visibilit
 
 ## Rolling your camera
 
-This one is very easy: Just change the third value of a campaths‘s or camera‘s "View Angle" field (which is 0.0 by defualt and measured in degrees) like it is shown here:
+This one is very easy: Just change the third value of a campath or camera‘s "View Angle" field (which is 0.0 by default and measured in degrees) like it is shown here:
 
 ![DemoEdit camera rolling](https://user-images.githubusercontent.com/3610128/63040464-cdaccf00-bec5-11e9-9446-78c61e7148ba.jpg)
 
