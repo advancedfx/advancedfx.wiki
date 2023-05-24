@@ -82,7 +82,8 @@ In order to import an AGR file to [Blender](https://www.blender.org), you have t
 
 Requires Blender 2.8 or later:
 - [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/)
-- [Blender Source Tools 3.1.1](http://steamreview.org/BlenderSourceTools)
+- [Blender Source Tools](http://steamreview.org/BlenderSourceTools)
+or
 - [Blender Source Tools 3.1.1 AGR Edition](https://github.com/Devostated/BlenderSourceTools/releases/) - Disables collection creation for cleaner project files.
 
 # Example (CSGO)
