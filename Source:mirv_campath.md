@@ -69,7 +69,7 @@ If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on scre
 ## Supported modifications for mirv_campath draw
 
 * Counter-Strike: Global Offensive
-* Modifications similar to the Source SDK 2013, i.e. Counter-Strike: Source
+* Modifications similar to the Source SDK 2013, e.g. Counter-Strike: Source
 
 ## System requirements for drawing the path
 
