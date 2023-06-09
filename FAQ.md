@@ -64,7 +64,7 @@ There are two methods to install:
 [Download](https://github.com/advancedfx/advancedfx/releases/latest) the **HLAE_Setup.exe** file, which will run the installer for HLAE. Using the installer will help you avoid potential issues related to non-English characters in the file paths. This method can also install [FFmpeg](#what-is-ffmpeg) for you. To update an existing HLAE installation, simply run the latest HLAE_Setup.exe and install to the same location as your current HLAE version to update it. Settings won't be overwritten.
 
 2. **Portable installation**<br>
-[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, i.e. "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However, this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract [FFmpeg](#what-is-ffmpeg) if they want to use that feature.
+[Download](https://github.com/advancedfx/advancedfx/releases/latest) the latest version as a **.zip** file and extract the contents to a folder of your choosing. It's recommended to extract to a folder somewhere close to the root, for example "C:\HLAE". This method doesn't actually install HLAE, and you can safely delete the folder whenever you no longer intend to use HLAE. Using HLAE this way allows for easier management of different HLAE versions, and is recommended for advanced users who want to avoid having their workflow interrupted by game updates. However, this method is more likely to result in issues (a common one being placing HLAE in a location that contains non-English characters) and also requires users to manually download and extract [FFmpeg](#what-is-ffmpeg) if they want to use that feature.
 
 **Uninstalling HLAE**
 
@@ -131,7 +131,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 ## Common error codes with possible solutions
 
 * **12**
-  * Try moving the HLAE folder closer to the root, if using the .zip version (i.e, C:\HLAE)
+  * Try moving the HLAE folder closer to the root, if using the .zip version (e.g. C:\HLAE)
   * If using the custom loader and multiple .dll files, make sure AfxHook[...].dll is loaded first (being on top)
 * **13**
   * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
@@ -270,7 +270,7 @@ The demo should also crash when using -demoedit without HLAE then and the soluti
 
 ## Captured images messed up
 
-* HLAE is incompatible with several wallhacks and cannot be used at the same time with those. Even if you uninstall those they may leave modified DLL's i.e. OpenGL32.dll in the folder where the "hl.exe" of your game is located. Remove those files from this folder, but not from other folders of your system.
+* HLAE is incompatible with several wallhacks and cannot be used at the same time with those. Even if you uninstall those they may leave modified DLL's behind, for example OpenGL32.dll in the folder where the "hl.exe" of your game is located. Remove those files from this folder, but not from other folders of your system.
 * If some areas of the record image are black, make sure that the whole game window is visible during recording. HLAE has functions that automatically take care of that, see [[GoldSrc:Render Settings]]
 
 ## MDT WARNING: Could not install all OpenGL extensions
@@ -279,11 +279,11 @@ The demo should also crash when using -demoedit without HLAE then and the soluti
 Console message: <tt>MDT WARNING: Could not install all OpenGL extensions. Some features might not work.</tt><br />Also r_detailtextures won't work.
 
 **Cause**:<br />
-You are probably using a non-standard graphics driver and or tool (i.e. Nhancer) which is probably forcing the wrong OpenGl version (3.0 is way to new for CS, you can check that using [[__mirv_info|GoldSrc:__mirv_info]])
+You are probably using a non-standard graphics driver and or tool (e.g. Nhancer) which is probably forcing the wrong OpenGl version (3.0 is way to new for CS, you can check that using [[__mirv_info|GoldSrc:__mirv_info]])
 
 **Solution**:<br />
 * make sure you are not forcing any specific OpenGl version, CS 1.6 won't profit from anything newer than 1.3 anyway
-* make sure that OpenGl extensions are not disabled (both CS 1.6 and HLAE use some extensions i.e. for multi-texturing)
+* make sure that OpenGl extensions are not disabled (both CS 1.6 and HLAE use some extensions for multi-texturing)
 * if nothing helps reinstall the official graphics driver
 
 ## r_detailtextures missing
@@ -346,12 +346,12 @@ If you prefer b) you need a HLTV demo of course.
 
 ## TFC: How to remove hud_centerid text from screen
 
-One way is using a high value for hud_centerid since its value is used to align it vertically (in number of lines from the center), i.e.
+One way is using a high value for hud_centerid since its value is used to align it vertically (in number of lines from the center):
 ```
 hud_centerid 100
 ```
 should do.  
-_(I.e. -12 would align it at the top for 640x480 with default fonts.)_
+_(For example -12 would align it at the top for 640x480 with default fonts.)_
 
 Another way is to use HLAE's hud separation feature ([[GoldSrc:mirv_movie_separate_hud]])
 
@@ -362,7 +362,7 @@ The easiest way without special tools / commands is probably using a hex editor 
 
 Same goes for player names, as long as you don't change their length.
 
-I.e. XVI32 is a free hex editor:
+XVI32 is a free hex editor:
 http://www.google.com/search?hl=en&q=XVI32
 
 For a cleaner way to change the player names (and thus their length), you'd probably need some tool to assist you with that, since you would need to update lengths and offsets in the file etc.
