@@ -19,7 +19,7 @@ In the first quarter of 2007 (shortly prior to 1.0) Mirvin_Monkey also added a f
 
 This first collaboration between Mirvin_Monkey and ripieces (dtugend) was the key event for the ongoing maintenance and development of MDT, which is expressed in the submission of the full MDT 1.0 (1.0.57.0) source code to the code versioning system on the 28th of June 2007. 
 
-This key event not only allowed to continue the MDT development (updates when MDT broke due to changes in the Half-Life engine), but also to improve and extend existing features (i.e. logarithmic depthdump) and to add new exciting features such as sound export.
+This key event not only allowed to continue the MDT development (updates when MDT broke due to changes in the Half-Life engine), but also to improve and extend existing features (e.g. logarithmic depthdump) and to add new exciting features such as sound export.
 
 In August 2007 nemoic joined the team, who was mainly responsible for propelling and coding the idea of an MDT GUI.
 
