@@ -1,4 +1,4 @@
-This command is for aiming the camera at a target (i.e. a player or any other entity or a point on the map).
+This command is for aiming the camera at a target (e.g. a player, any other entity or a point on the map).
 
 # Supported Games
 
