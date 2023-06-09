@@ -2,5 +2,7 @@ The **Half-Life Advanced Effects Demo Tools** are a collection of tools integrat
 
 Those tools are standalone, meaning you don't need to have the game running in order to be able to use them. 
 
-You can access them from within the HLAE GUI form the menu:
-<tt> Menu -> Tools -> Demo Tools </tt>
+You can access them from within the HLAE GUI menu:
+<tt>Tools -> GoldSrc -> Demo Tools</tt>
+
+![DemoTools](https://github.com/advancedfx/advancedfx/assets/40070135/5c2b6376-3d97-4ce8-b79f-00c8ee71f2b3)
