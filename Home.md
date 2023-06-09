@@ -20,7 +20,7 @@ Frequently asked questions and answers, tips and tricks can be found in here.
 
 # Appendix
 
-* **[[Coordinate systems]]**<br />Lists references about various coordinate systems i.e. the ([[Half-Life coordinate system]])
+* **[[Coordinate systems]]**<br />Lists references about various coordinate systems, for example the [[Half-Life coordinate system]].
 * **[[HLAE Interfaces]]**<br />Interfaces HLAE can expose, that may be helpful for other tools wanting to interact with it. Includes example code.
 * **[[Translation]]**<br />Notes for people wanting to help with translations.
 
