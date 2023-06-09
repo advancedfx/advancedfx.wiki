@@ -38,7 +38,7 @@ bind "h" "localplayer"
 
 ## The display time of death notifications
 
-`mirv_deathmsg lifetime` // allows to set the display time of normal death notices in seconds. To clear notices set `mirv_deathmsg lifeTime default` (or even 0) and jump back to i.e. round start.
+`mirv_deathmsg lifetime` // allows to set the display time of normal death notices in seconds. To clear notices set `mirv_deathmsg lifeTime default` (or even 0) and rewind back to e.g. the round start.
 
 `mirv_deathmsg lifetimeMod` // a multiplier in seconds for the localPlayer (red border), so the display time of those notices is lifetime * lifetimeMod
 
@@ -91,7 +91,7 @@ For a full list of options, enter `mirv_deathmsg filter add` in the console.
 
 * `mirv_deathmsg fake attackerId=4 victimId=5 weapon=ak47 headshot=1` // will make a death notice for the player with userID 4 killing the player with userId 5 with a headshot from ak47, will only work if one death message has been shown already.
 * `mirv_deathmsg localPlayer xTrace` // sets the current POV player as localPlayer by their XUID.
-* `mirv_deathmsg lifeTime 100.5` // sets the next default death notice life time to 100.5 seconds, to clear notices set `mirv_deathmsg lifeTime default` (or even 0) and jump back to i.e. round start.
+* `mirv_deathmsg lifeTime 100.5` // sets the next default death notice life time to 100.5 seconds, to clear notices set `mirv_deathmsg lifeTime default` (or even 0) and rewind back to e.g. the round start.
 * `mirv_deathmsg lifeTimeMod 1.0` // sets the next default death notice life time multiplier for local player times 1.
 * `mirv_deathmsg lifeTimeMod default` // restores default life time multiplier.
 * `mirv_deathmsg filter add attackerMatch=!xTrace victimMatch=!xTrace block=1 lastRule=1` // block all death messages except of the player by XUID in the current POV.
