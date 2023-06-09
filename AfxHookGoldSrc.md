@@ -34,7 +34,7 @@ Frequently asked questions and answers, tips and tricks can be found in the [[FA
 
 # Guides
 
-* **[[Matte Effects|GoldSrc:Matte Effects]] :** The matte effects allow you to separate the game objects (i.e. players and level) into different image streams. This allows you to apply great effects in your video editor.
+* **[[Matte Effects|GoldSrc:Matte Effects]] :** The matte effects allow you to separate the game objects (e.g. players and the level) into different image streams. This allows you to apply great effects in your video editor.
 * **[[Tracking|GoldSrc:Tracking]] :** The tracking system allows you to automatically aim your camera on players and other objects.
 * **[[Zooming|GoldSrc:Zooming]] :** Covers various commands to get the action focused.
 * **[[Sampling System|GoldSrc:Sampling System]] :** Adding frame-blending / motion blur to your footage.
@@ -52,7 +52,7 @@ Overview with short descriptions of the many available console commands. Since t
 ## Other
 
 * **[[HLTV border removal|GoldSrc:HLTV border removal]]**
-* **[[Demo Tools|GoldSrc:Demo Tools]]**<br />Describes the available demo (.dem) file tools (i.e. DemoCleanUp and DemoFix).
+* **[[Demo Tools|GoldSrc:Demo Tools]]**<br />Describes the available demo (.dem) file tools.
 * **[[Render Settings|GoldSrc:Render Settings]]**<br />Description of the launcher rendering settings. This can be helpful in case the captured images are broken or incomplete.
 * **[[DemoEdit|GoldSrc:DemoEdit]]**<br />(Not related to HLAE) Description of Valve's Demo Edit tool that allows to create Camera Paths.
 
