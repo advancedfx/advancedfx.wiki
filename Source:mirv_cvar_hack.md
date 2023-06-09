@@ -8,7 +8,7 @@ Please use with caution!
 
 # Supported games
 
-Games with VEngineCvar007 interface are supported, currently that is CS:GO. AfxHookSource prints the used interface into the console when the game is started.
+Games with the VEngineCvar007 interface are supported, currently that is CS:GO. AfxHookSource prints the used interface into the console when the game is started.
 
 # Examples
 
