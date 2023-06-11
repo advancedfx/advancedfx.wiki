@@ -52,7 +52,7 @@ The meaning of these parameters is covered in [[GoldSrc:Render Settings]] and [[
 * **<tt>-autoStart</tt>** : If set HLAE will automatically launch AfxHookGoldSrc with the specified settings.
 * **<tt>-noGui</tt>**: If set, HLAE will only carry out the requested operation(s) and exit without showing the HLAE GUI. The process exit code 0 indicates no failure so far, any other exit code means a failure happened.
 * **<tt>-gamePath &lt;String&gt;</tt>** : Sets the following string as path to use for the hl.exe to be launched.
-* **<tt>-modification &lt;String&gt;</tt>** : modification to use, i.e. cstrike
+* **<tt>-modification &lt;String&gt;</tt>** : modification to use, e.g. cstrike
 * **<tt>-customCmdLine &lt;String&gt;</tt>** : the following string is added to the custom launch options which are passed to the game executable (hl.exe).
 * **<tt>-gfxForce &lt;Boolean&gt;</tt>** : Whether to force resolution or not (can be true/false).
 * **<tt>-gfxWidth &lt;UInt16&gt;</tt>** : Width of the resolution.
@@ -72,6 +72,6 @@ Specifying a parameter will overwrite the user's own settings in her/his config 
 * **<tt>-autoStart</tt>** : If set HLAE will automatically launch the CustomLoader with the specified settings.
 * **<tt>-noGui</tt>**: If set, HLAE will only carry out the requested operation(s) and exit without showing the HLAE GUI. The process exit code 0 indicates no failure so far, any other exit code means a failure happened.
 * **<tt>-hookDllPath &lt;String&gt;</tt>** : Sets the following string as path to use for the DLL to be injected into the process. It is possible to use this switch multiple times, the injection will happen in left to right (reading direction) order.
-* **<tt>-programPath &lt;String&gt;</tt>** : Sets the following string as path to use for the program (i.e. csgo.exe) to be launched.
-* **<tt>-cmdLine &lt;String&gt;</tt>** : the following string is added to the launch options which are passed to the program executable (i.e. csgo.exe).
-* **<tt>-addEnv &lt;String&gt;</tt>**: The following string is added to the environment variables passed to the program executable (i.e. csgo.exe). Can be used multiple times.
+* **<tt>-programPath &lt;String&gt;</tt>** : Sets the following string as path to use for the program (e.g. csgo.exe) to be launched.
+* **<tt>-cmdLine &lt;String&gt;</tt>** : the following string is added to the launch options which are passed to the program executable (e.g. csgo.exe).
+* **<tt>-addEnv &lt;String&gt;</tt>**: The following string is added to the environment variables passed to the program executable (e.g. csgo.exe). Can be used multiple times.
