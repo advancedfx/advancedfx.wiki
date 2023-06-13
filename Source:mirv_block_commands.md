@@ -1,4 +1,4 @@
-Allows to block commands recorded in demos for example, but can also be used to block other aspects.
+Allows to block commands recorded in demos for example, but can also be used to block commands from other sources.
 
 ## Supported Games
 
