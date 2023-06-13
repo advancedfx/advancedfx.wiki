@@ -23,7 +23,7 @@ Blocks all commands in demos starting with "volume" (e.g. volume change scripts)
 
 ## Built-in Help
 
-Enter `mirv_block_commands` in console for built-in command help.
+Enter `mirv_block_commands` in the console for built-in command help.
 
 # See also
 * [[Source:Commands]]
