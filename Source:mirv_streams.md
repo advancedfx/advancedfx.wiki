@@ -3,8 +3,8 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
 ### Beginner's section
 * [Supported games](#supported-games)
 * [Current limitations](#current-limitations)
-* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream
 * [Things you should know](#things-you-should-know)
+* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream
 * **Examples**
   * [Recording other games than CS:GO](#recording-other-games-than-csgo)
   * [Adding a normal stream](#1-adding-a-normal-stream)
