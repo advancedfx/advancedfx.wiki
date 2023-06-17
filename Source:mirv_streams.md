@@ -26,11 +26,9 @@ This command accesses the HLAE / AfxHookSource streams system, which will allow 
 
 # Supported Games
 
-Counter-Strike: Global Offensive supports the full extent of this feature. Other games or mods based on the Source engine (that HLAE can hook into) are limited to the screen recording feature.
+Counter-Strike: Global Offensive supports the full extent of this feature. Other games or mods based on the Source engine (that HLAE can hook into) are limited to the [screen recording](https://github.com/advancedfx/advancedfx/wiki/Source:mirv_streams#recording-other-games-than-csgo) feature.
 
 # Current Limitations
-
-* CS:GO only.
 
 * Special materials with special shaders can be problematic (inaccurate)
 * Due to breakage in HLAE replacement shaders with the February 17th 2016 CS:GO update, the streams are much less accurate than they used to be before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
@@ -48,8 +46,6 @@ If you mistype anything after mirv_streams, then it will print the most specific
 * You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
 
 # Priming the scene state
-
-* CS:GO only.
 
 (brightness / tonemap / bloom / flares / ...) with a normal stream:
 ```
@@ -80,8 +76,6 @@ The `mirv_streams record settings` command currently allows to set any setting t
 
 ## 1. Adding a normal stream
 
-* CS:GO only.
-
 A normal stream is simply a stream that doesn't have many possible settings, you can use it to record the view without special effects.
 
 Enter this in console to add a normal stream named _mynormal_:<br />
@@ -92,8 +86,6 @@ Preview that stream using:<br />
 Note: you probably won't see any difference because a normal stream basically looks the same as the base game.
 
 ## 2. Adding a depth stream, previewing it and editing it a bit
-
-* CS:GO only.
 
 To add a depth stream named _mydepth_ enter this:<br />
 <tt>mirv_streams add depth mydepth</tt>
@@ -110,8 +102,6 @@ To check if the value has been set properly enter:<br />
 It should display the _current value_.
 
 ## 3. Adding a matte entity stream and previewing it
-
-* CS:GO only.
 
 Enter this in console to add a matteEntity stream named _mymatte_:<br />
 <tt>mirv_streams add matteEntity mymatte</tt>
@@ -138,8 +128,6 @@ To stop previewing a stream there are two ways:<br />
 
 ## 6. A more complete example
 
-* CS:GO only.
-
 First lets remove the streams from the previous examples (you can skip that if you didn't add them):<br >
 <tt>mirv_streams remove mydepth</tt><br />
 <tt>mirv_streams remove mymatte</tt><br />
@@ -161,8 +149,6 @@ Now for extra fun (let's pretend we hate weapon stickers), let's add a stream wi
 
 ### Recording example:
 
-* CS:GO only.
-
 Here is a complete example how to record the streams set up above:
 
 First let's set the record name to _test_rec_ (default is _untitled_):<br />
@@ -182,8 +168,6 @@ If everything went well, you should now have the recorded image files and audio 
 
 ### How to make baseFx look like a normal stream
 
-* CS:GO only.
-
 Will add a baseFx stream that looks the same as "normal" stream template by default.  
 This is useful, since a baseFx stream supports more effects than a normal stream.
 
@@ -202,8 +186,6 @@ The depth value of the OpenEXR files will be between the stream's depthVal and d
 There are two methods to get high precision depth / OpenEXR support:
 
 ### OpenEXR depth stream - The latest way
-
-* CS:GO only.
 
 ```
 mirv_streams add depth depth
@@ -232,8 +214,6 @@ mirv_streams edit myDepthF captureType depthF
 If you want to have the OpenEXR files with ZIP compression (probably slower), then use <tt>depthFZIP</tt> instead of <tt>depthF</tt>.
 
 ## Quick viewmodel matte
-
-* CS:GO only.
 
 ```
 // Quick black and white viewmodel mask:
@@ -284,8 +264,6 @@ mirv_streams record end; host_framerate 0
 ```
 
 # Stream properties reference list
-
-* CS:GO only.
 
 These are all the stream properties that can be edited with `mirv_streams edit <streamName>` including their possible values / parameters. A value of `-1` or `default` uses the default engine setting.
 
@@ -346,11 +324,11 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 
 # Related tutorials
 
-* [[Source:Smoother-Demos]] (CS:GO)
-* [[Your first recording in CS:GO]] (CS:GO)
-* [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP (CS:GO)
-* [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming (CS:GO)
-* [[Tutorial: CS:GO Separate HUD Stream]] (CS:GO)
+* [[Source:Smoother-Demos]]
+* [[Your first recording in CS:GO]]
+* [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
+* [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming
+* [[Tutorial: CS:GO Separate HUD Stream]]
 
 # See also
 
