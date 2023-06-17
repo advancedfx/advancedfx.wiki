@@ -1,33 +1,37 @@
 This command accesses the HLAE / AfxHookSource streams system, which will allow you to set up a stream (or several) to record, as well as making both simple and complex changes to individual streams to suit your needs.
 
 ### Beginner's section
-* [Supported games](#supported-games)
-* [Current limitations](#current-limitations)
-* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream
-* [Things you should know](#things-you-should-know)
+* [Supported games](#supported-games) (CS:GO + ?)
+* [Current limitations](#current-limitations) (CS:GO)
+* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream (CS:GO)
+* [Things you should know](#things-you-should-know) (CS:GO)
 * **Examples**
-  * [Adding a normal stream](#1-adding-a-normal-stream)
-  * [Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit)
-  * [Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it)
-  * [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record)
-  * [Stop previewing a stream](#5-stop-previewing-a-stream)
-  * [A more complete example](#6-a-more-complete-example)
-  * [Recording](#recording-example)
-  * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream)
+  * [Recording other games than CS:GO](#recording-other-games-than-csgo) (CS:GO + ?)
+  * [Adding a normal stream](#1-adding-a-normal-stream) (CS:GO)
+  * [Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit) (CS:GO)
+  * [Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it) (CS:GO)
+  * [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record) (CS:GO)
+  * [Stop previewing a stream](#5-stop-previewing-a-stream) (CS:GO)
+  * [A more complete example](#6-a-more-complete-example) (CS:GO)
+  * [Recording](#recording-example) (CS:GO)
+  * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream) (CS:GO)
 
 ### Advanced section
-* [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr)
-* [Quick viewmodel matte](#quick-viewmodel-matte)
-* [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video)
-* [Sampling system](#sampling-system)
-* [Stream properties reference list](#stream-properties-reference-list)
-* [Related tutorials](#related-tutorials)
+* [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr) (CS:GO)
+* [Quick viewmodel matte](#quick-viewmodel-matte) (CS:GO)
+* [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video) (CS:GO + ?)
+* [Sampling system](#sampling-system) (CS:GO + ?)
+* [Stream properties reference list](#stream-properties-reference-list) (CS:GO)
+* [Related tutorials](#related-tutorials) (CS:GO)
 
 # Supported Games
 
-Only Counter-Strike: Global Offensive is supported.
+- Full features are only supported for Counter-Strike: Global Offensive.
+- The `mirv_streams record screen` related features might work in several Source 1 games (such as TF2), see .
 
 # Current Limitations
+
+* CS:GO only.
 
 * Special materials with special shaders can be problematic (inaccurate)
 * Due to breakage in HLAE replacement shaders with the February 17th 2016 CS:GO update, the streams are much less accurate than they used to be before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
@@ -36,12 +40,17 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Things you should know
 
-* You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
-* You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
 * The manual doesn't cover all the options available through the mirv_streams command. Basically enter the mirv_streams command or its sub-commands to get help for the current (sub-)command. If the help displays a sub-command with <tt>[...]</tt> behind it, then you can enter everything in front to get more help for that sub-command.
 If you mistype anything after mirv_streams, then it will print the most specific (sub-)command help it can find.
 
+## CS:GO only
+
+* You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
+* You should also follow the advice in the [[smoother demos guide|Source:Smoother-Demos]] to reduce jitter/lag in recordings.
+
 # Priming the scene state
+
+* CS:GO only.
 
 (brightness / tonemap / bloom / flares / ...) with a normal stream:
 ```
@@ -52,7 +61,27 @@ mirv_streams mainStream set norm
 
 # Examples
 
+## Recording other games than CS:GO
+
+This is not recommended for CS:GO, we recommend using the streams system instead (see other examples).
+
+For games other than CS:GO (e.g. TF2) the capturing process will often force mat_queue_mode 0 and will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
+
+Additionally to the host_framerate you will need to set mirv_streams record fps to the same value, because in most games we can not detect the host_framerate value currently.
+
+The example bellow assumes that [you have installed FFMPEG](#how-to-install-ffmpeg).
+
+```
+host_framerate 1200; mirv_streams record fps 1200; mirv_streams record screen enabled 1; mirv_streams record screen settings afxFfmpegYuv420p; mirv_streams record start // start recording
+// ... close console to record a bit ...
+mirv_streams record end // stop recording
+```
+
+The `mirv_streams record settings` command currently allows to set any setting that you can create in CS:GO, including [FFMPEG settings](#ffmpeg-image-stream-encoding-to-video) and [Sampler / motion blur settings](#sampling-system).
+
 ## 1. Adding a normal stream
+
+* CS:GO only.
 
 A normal stream is simply a stream that doesn't have many possible settings, you can use it to record the view without special effects.
 
@@ -64,6 +93,8 @@ Preview that stream using:<br />
 Note: you probably won't see any difference because a normal stream basically looks the same as the base game.
 
 ## 2. Adding a depth stream, previewing it and editing it a bit
+
+* CS:GO only.
 
 To add a depth stream named _mydepth_ enter this:<br />
 <tt>mirv_streams add depth mydepth</tt>
@@ -80,6 +111,8 @@ To check if the value has been set properly enter:<br />
 It should display the _current value_.
 
 ## 3. Adding a matte entity stream and previewing it
+
+* CS:GO only.
 
 Enter this in console to add a matteEntity stream named _mymatte_:<br />
 <tt>mirv_streams add matteEntity mymatte</tt>
@@ -106,6 +139,8 @@ To stop previewing a stream there are two ways:<br />
 
 ## 6. A more complete example
 
+* CS:GO only.
+
 First lets remove the streams from the previous examples (you can skip that if you didn't add them):<br >
 <tt>mirv_streams remove mydepth</tt><br />
 <tt>mirv_streams remove mymatte</tt><br />
@@ -127,6 +162,8 @@ Now for extra fun (let's pretend we hate weapon stickers), let's add a stream wi
 
 ### Recording example:
 
+* CS:GO only.
+
 Here is a complete example how to record the streams set up above:
 
 First let's set the record name to _test_rec_ (default is _untitled_):<br />
@@ -146,6 +183,8 @@ If everything went well, you should now have the recorded image files and audio 
 
 ### How to make baseFx look like a normal stream
 
+* CS:GO only.
+
 Will add a baseFx stream that looks the same as "normal" stream template by default.  
 This is useful, since a baseFx stream supports more effects than a normal stream.
 
@@ -164,6 +203,8 @@ The depth value of the OpenEXR files will be between the stream's depthVal and d
 There are two methods to get high precision depth / OpenEXR support:
 
 ### OpenEXR depth stream - The latest way
+
+* CS:GO only.
 
 ```
 mirv_streams add depth depth
@@ -193,6 +234,8 @@ If you want to have the OpenEXR files with ZIP compression (probably slower), th
 
 ## Quick viewmodel matte
 
+* CS:GO only.
+
 ```
 // Quick black and white viewmodel mask:
 mirv_streams add depth vmm
@@ -208,7 +251,7 @@ _[zip version]_ Follow the instructions in `ffmpeg/readme.advancedfx.txt` in the
 
 _[Setup version]_ The HLAE installer has an option to install ffmpeg for you.
 
-### Example usage
+### Example usage (CS:GO)
 ```
 host_framerate 120
 mirv_streams add normal norm
@@ -228,7 +271,7 @@ Note: Many video programs and browsers can not decode the depth streams, because
 # Sampling System
 There is a default 30 down-sampler setting named afxSampler30 in afxSettings. If you want to change settings (e.g. output fps, please add a new sampler using `mirv_streams settings add [...]` and edit that one.
 
-### Example usage
+### Example usage (CS:GO)
 ```
 mirv_streams settings edit afxSampler30 settings afxClassic // if you have FFMPEG installed for HLAE, you can use one of those settings (e.g. afxFfmpegYuv420p) instead of afxClassic
 mirv_streams settings edit afxDefault settings afxSampler30
@@ -242,6 +285,8 @@ mirv_streams record end; host_framerate 0
 ```
 
 # Stream properties reference list
+
+* CS:GO only.
 
 These are all the stream properties that can be edited with `mirv_streams edit <streamName>` including their possible values / parameters. A value of `-1` or `default` uses the default engine setting.
 
@@ -302,11 +347,11 @@ Tip: `<actionName>` can be `draw`, `noDraw`, `mask` or other actions set by `mir
 
 # Related tutorials
 
-* [[Source:Smoother-Demos]]
-* [[Your first recording in CS:GO]]
-* [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP
-* [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming
-* [[Tutorial: CS:GO Separate HUD Stream]]
+* [[Source:Smoother-Demos]] (CS:GO)
+* [[Your first recording in CS:GO]] (CS:GO)
+* [Removing Volumetric Lights from Depth Passes in HLAE (Picker Method)](https://youtu.be/7Mnbr-3RvPs) by xNWP (CS:GO)
+* [HLAE Picker Tool (Removing Players)](https://youtu.be/7gIPtqg-Gsg) by Alan Gaming (CS:GO)
+* [[Tutorial: CS:GO Separate HUD Stream]] (CS:GO)
 
 # See also
 
