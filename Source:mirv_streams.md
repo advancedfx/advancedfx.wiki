@@ -1,33 +1,32 @@
 This command accesses the HLAE / AfxHookSource streams system, which will allow you to set up a stream (or several) to record, as well as making both simple and complex changes to individual streams to suit your needs.
 
 ### Beginner's section
-* [Supported games](#supported-games) (CS:GO + ?)
-* [Current limitations](#current-limitations) (CS:GO)
-* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream (CS:GO)
-* [Things you should know](#things-you-should-know) (CS:GO)
+* [Supported games](#supported-games)
+* [Current limitations](#current-limitations)
+* [Priming the scene state](#priming-the-scene-state) (brightness / tonemap / bloom / flares / ...) with a normal stream
+* [Things you should know](#things-you-should-know)
 * **Examples**
-  * [Recording other games than CS:GO](#recording-other-games-than-csgo) (CS:GO + ?)
-  * [Adding a normal stream](#1-adding-a-normal-stream) (CS:GO)
-  * [Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit) (CS:GO)
-  * [Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it) (CS:GO)
-  * [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record) (CS:GO)
-  * [Stop previewing a stream](#5-stop-previewing-a-stream) (CS:GO)
-  * [A more complete example](#6-a-more-complete-example) (CS:GO)
-  * [Recording](#recording-example) (CS:GO)
-  * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream) (CS:GO)
+  * [Recording other games than CS:GO](#recording-other-games-than-csgo)
+  * [Adding a normal stream](#1-adding-a-normal-stream)
+  * [Adding a depth stream](#2-adding-a-depth-stream-previewing-it-and-editing-it-a-bit)
+  * [Adding a matte entity stream](#3-adding-a-matte-entity-stream-and-previewing-it)
+  * [Enable/disable recording on individual streams](#4-marking-streams-as-do-not-record-or-record)
+  * [Stop previewing a stream](#5-stop-previewing-a-stream)
+  * [A more complete example](#6-a-more-complete-example)
+  * [Recording](#recording-example)
+  * [Adding a basefx stream that looks normal](#how-to-make-basefx-look-like-a-normal-stream)
 
 ### Advanced section
-* [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr) (CS:GO)
-* [Quick viewmodel matte](#quick-viewmodel-matte) (CS:GO)
-* [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video) (CS:GO + ?)
-* [Sampling system](#sampling-system) (CS:GO + ?)
-* [Stream properties reference list](#stream-properties-reference-list) (CS:GO)
-* [Related tutorials](#related-tutorials) (CS:GO)
+* [OpenEXR depth streams](#adding-a-depth-stream-with-up-to-23bit-precision-openexr)
+* [Quick viewmodel matte](#quick-viewmodel-matte)
+* [FFMPEG video encoding](#ffmpeg-image-stream-encoding-to-video)
+* [Sampling system](#sampling-system)
+* [Stream properties reference list](#stream-properties-reference-list)
+* [Related tutorials](#related-tutorials)
 
 # Supported Games
 
-- Full features are only supported for Counter-Strike: Global Offensive.
-- The `mirv_streams record screen` related features might work in several Source 1 games (such as TF2), see .
+Counter-Strike: Global Offensive supports the full extent of this feature. Other games or mods based on the Source engine (that HLAE can hook into) are limited to the screen recording feature.
 
 # Current Limitations
 
@@ -67,9 +66,9 @@ This is not recommended for CS:GO, we recommend using the streams system instead
 
 For games other than CS:GO (e.g. TF2) the capturing process will often force mat_queue_mode 0 and will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
 
-Additionally to the host_framerate you will need to set mirv_streams record fps to the same value, because in most games we can not detect the host_framerate value currently.
+Additionally to the `host_framerate` you will need to set `mirv_streams record fps` to the same value, because in most games we can not detect the `host_framerate` value currently.
 
-The example bellow assumes that [you have installed FFMPEG](#how-to-install-ffmpeg).
+The example below assumes that [you have installed FFMPEG](#how-to-install-ffmpeg).
 
 ```
 host_framerate 1200; mirv_streams record fps 1200; mirv_streams record screen enabled 1; mirv_streams record screen settings afxFfmpegYuv420p; mirv_streams record start // start recording
