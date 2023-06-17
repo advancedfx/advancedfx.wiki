@@ -60,7 +60,7 @@ mirv_streams mainStream set norm
 
 This is not recommended for CS:GO, we recommend using the streams system instead (see other examples).
 
-For games other than CS:GO (e.g. TF2) the capturing process will often force mat_queue_mode 0 and will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
+For games other than CS:GO (e.g. TF2) the capturing process will often force `mat_queue_mode 0` and will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
 
 Additionally to the `host_framerate` you will need to set `mirv_streams record fps` to the same value, because in most games we can not detect the `host_framerate` value currently.
 
