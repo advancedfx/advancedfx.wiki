@@ -1,6 +1,7 @@
 Translations are welcome. The default program language is en-US, translations are based on that.  
 
 ## <strike>https://l10n.advancedfx.org</strike>
+We currently shut down our instance for translation, sorry.
 
 ## Wiki
 - The Wiki is currently not meant to be translatable, apart from custom Manual entry pages for various languages.
