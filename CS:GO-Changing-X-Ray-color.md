@@ -9,13 +9,13 @@
 mirv_streams actions add glowColorMap blastGlow
 
 mirv_streams actions edit blastGlow load "C:\Users\Dominik\Desktop\blast.afxlut" // update this path to yours.
-mirv_streams actions edit blastGlow normalize 1 // Needs HLAE 2.110.0.
+mirv_streams actions edit blastGlow normalize 1 // Needs HLAE 2.110.0 or a newer version.
 
 mirv_streams add baseFx blast
 mirv_streams edit blast forceBuildingCubeMaps 0
 mirv_streams edit blast doBloomAndToneMapping 1
 mirv_streams edit blast doDepthOfField 1
-mirv_streams edit blast actionFilter clear // Just in case someone execs this cfg multiple times (We don't want the list to grow larger and larger!).
+mirv_streams edit blast actionFilter clear // Just in case someone execs this cfg multiple times (We don't want the list to grow larger and larger!)
 mirv_streams edit blast actionFilter add "__utilwireframe" blastGlow
 mirv_streams edit blast actionFilter add "__utilwireframeignorez" blastGlow
 mirv_streams edit blast actionFilter add "__utilvertexcolor" blastGlow
@@ -77,7 +77,7 @@ mirv_streams edit example actionFilter clear
 mirv_streams edit example forceBuildingCubeMaps 0
 mirv_streams edit example doBloomAndToneMapping 1
 mirv_streams edit example doDepthOfField 1
-mirv_streams edit example actionFilter clear // Just in case someone execs this cfg multiple times (We don't want the list to grow larger and larger!).
+mirv_streams edit example actionFilter clear // Just in case someone execs this cfg multiple times (We don't want the list to grow larger and larger!)
 mirv_streams edit example actionFilter add "__utilwireframe" exampleGlow
 mirv_streams edit example actionFilter add "__utilwireframeignorez" exampleGlow
 mirv_streams edit example actionFilter add "__utilvertexcolor" exampleGlow
