@@ -6,7 +6,7 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 ## Other tutorials
 
 ### Beginner's section
-* [Your first recording in CS:GO](#Your-first-recording-in-csgo)
+* [Your first recording in CS:GO](Tutorials#your-first-recording-in-csgo)
 * [(CS:GO) Smoother demos](#Smoother-demos)
 * [(CS:GO) Flash removal](#flash-removal)
 * [(CS:GO) Remove smoke from smoke grenades](#remove-smoke-from-smoke-grenades)
