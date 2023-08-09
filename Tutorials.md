@@ -7,7 +7,7 @@ https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
 
 ### Beginner's section
 * [Your first recording in CS:GO](Tutorials#your-first-recording-in-csgo)
-* [(CS:GO) Smoother demos](#Smoother-demos)
+* [(CS:GO) Smoother demos](Tutorials#smoother-demos)
 * [(CS:GO) Flash removal](#flash-removal)
 * [(CS:GO) Remove smoke from smoke grenades](#remove-smoke-from-smoke-grenades)
 * [(CS:GO) Disable distance fading of props](#disable-distance-fading-of-props)
