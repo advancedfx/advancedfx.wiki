@@ -89,7 +89,9 @@ There are no plans to support CS2 at this time.
 
 ## Can HLAE get me VAC banned?
 
-HLAE will force `-insecure` when launching a game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned.
+HLAE will force `-insecure` when launching a (Source engine) game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned. 
+
+For GoldSrc games we recommend starting Steam in offline mode. See the next question for more info.
 
 ## Can I use HLAE with NOSTEAM or cracked versions?
 
