@@ -91,7 +91,7 @@ There are no plans to support CS2 at this time.
 
 HLAE will force `-insecure` when launching a (Source engine) game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned. 
 
-For GoldSrc games we recommend starting Steam in offline mode. See the next question for more info.
+For GoldSrc games we recommend starting Steam in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555).
 
 ## Can I use HLAE with NOSTEAM or cracked versions?
 
@@ -99,7 +99,7 @@ HLAE is developed for and tested with genuine Steam versions only.
 While you might find help on sites like http://www.movienations.com/
 the HLAE team does not support NOSTEAM or cracked versions.
 
-Instead we encourage you to use a genuine Steam version in [Offline Mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). Also for the purpose of movie making an old VAC banned account is more than enough.
+Instead we encourage you to use a genuine Steam version in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). Also for the purpose of movie making an old VAC banned account is more than enough.
 
 ## Do I have to keep HLAE updated?
 
