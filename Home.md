@@ -14,6 +14,10 @@ AfxHookGoldSrc is HLAE's traditional hook for the GoldSrc engine (includes Half-
 
 * **[[First Steps|GoldSrc:First Steps]]**
 
+# [[AfxHookSource2]]
+
+AfxHookSource2 is a tiny hook for the Counter-Strike 2 (beta), it doesn't have many features and we are not sure yet if we will pursue it.
+
 # [[FAQ]]
 
 Frequently asked questions and answers, tips and tricks can be found in here.
