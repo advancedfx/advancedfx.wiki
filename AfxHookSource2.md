@@ -1,7 +1,7 @@
 **Table of Contents**
 * [About](#about)
 * [Command list](#commands)
-* [Launching CS:GO](#launching-counter-strike-global-offensive)
+* [Launching CS2](#launching-counter-strike-2)
 
 # About
 
@@ -11,7 +11,7 @@ One of the hooks for HLAE is AfxHookSource2, which is a tiny hook for the Counte
 
 The command reference / list for AfxHookSource2.
 
-## Launching Counter-Strike: Global Offensive
+## Launching Counter-Strike 2
 
 Start HLAE.exe.
 
