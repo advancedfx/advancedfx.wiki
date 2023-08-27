@@ -1,0 +1,1 @@
+Similar to https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_campath - except drawing the path on-screen, which is currently not supported.
