@@ -4,13 +4,13 @@ This manual is work in progress, so you might want to check back from time to ti
 
 # [[AfxHookSource]]
 
-AfxHookSource is a hook mainly for Counter-Strike: Global Offensive (CS:GO) and for some other Source engine games.
+AfxHookSource is a hook mainly for Counter-Strike: Global Offensive (CS:GO) and some other Source engine games.
 
 * **[[Your first recording in CS:GO]]**
 
 # [[AfxHookGoldSrc]]
 
-AfxHookGoldSrc is HLAE's traditional hook for the GoldSrc engine (inlcudes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
+AfxHookGoldSrc is HLAE's traditional hook for the GoldSrc engine (includes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
 
 * **[[First Steps|GoldSrc:First Steps]]**
 
