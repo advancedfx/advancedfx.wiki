@@ -15,7 +15,7 @@ The command reference / list for AfxHookSource2.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource2.dll</tt> located in the <tt>x64</tt> sub-folder.
 * ProgramPath: select the cs2.exe in the `..\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64\` folder.
