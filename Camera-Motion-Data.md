@@ -10,10 +10,10 @@ The HLAE camera motion data format is similar but not compatible to BioVision (B
 
 ### Cinema 4D
 
-* **C4D 2 HLAE Camera Tutorial** (English) by msthavoc<br />http://www.youtube.com/view_play_list?p=86726D0E3D469EE5
-* **smooth Campath with Cinema 4D Tutorial** (English) by msthavoc<br />http://www.youtube.com/view_play_list?p=9D112CDAA0B0BCAE
-* **C4D 2 HLAE Kamera Tutorial** (German) by msthavoc<br />http://www.youtube.com/view_play_list?p=F67B7320E5240D43
-* **Campathanimation glätten C4D Tutorial** (German) by msthavoc<br />http://www.youtube.com/view_play_list?p=67DD827A7F31D5AD
+* **C4D 2 HLAE Camera Tutorial** (English) by msthavoc<br />https://www.youtube.com/playlist?list=PL86726D0E3D469EE5
+* **smooth Campath with Cinema 4D Tutorial** (English) by msthavoc<br />https://www.youtube.com/playlist?list=PL9D112CDAA0B0BCAE
+* **C4D 2 HLAE Kamera Tutorial** (German) by msthavoc<br />https://www.youtube.com/playlist?list=PLF67B7320E5240D43
+* **Campathanimation glätten C4D Tutorial** (German) by msthavoc<br />https://www.youtube.com/playlist?list=PL67DD827A7F31D5AD
 
 ## References
 
