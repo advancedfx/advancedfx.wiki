@@ -7,7 +7,6 @@ Command | Source 2 game support | Purpose
 [[mirv_campath\|Source2:mirv_campath]] | CS2 | Camera paths
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
 [[mirv_input\|Source2:mirv_input]] | CS2 | Override game camera and control
-[[mirv_suppress_disconnects\|Source2:mirv_suppress_disconnects]] | CS2 | Suppress next (e.g. 1) disconnects to allow (some) demos to be played back in the beta (very buggy, don't report bugs for demo system to Valve yet, officially it's not there yet)
 
 # Built in command help / navigation
 
