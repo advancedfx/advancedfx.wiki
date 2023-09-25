@@ -4,6 +4,7 @@ This page lists most of the HLAE ([[AfxHookSource2]]) console commands for the C
 
 Command | Source 2 game support | Purpose
 --- | --- | ---
+[[mirv_camio\|Source2:mirv_camio]] | CS2 | Camera import / export with FOV.
 [[mirv_campath\|Source2:mirv_campath]] | CS2 | Camera paths
 [[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick.
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
