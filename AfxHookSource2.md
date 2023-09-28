@@ -5,7 +5,7 @@
 
 # About
 
-One of the hooks for HLAE is AfxHookSource2, which is a tiny hook for the Counter-Strike 2. It doesn't have many features and we are not sure yet if we will pursue it.
+One of the hooks for HLAE is AfxHookSource2, which is a tiny hook for Counter-Strike 2. It doesn't have many features and we are not sure yet if we will pursue it.
 
 # [[Commands|Source2:Commands]]
 
