@@ -1,4 +1,4 @@
-This page lists most of the HLAE ([[AfxHookSource2]]) console commands for the Counter-Strike 2 beta.
+This page lists most of the HLAE ([[AfxHookSource2]]) console commands for Counter-Strike 2.
 
 # Command list
 
