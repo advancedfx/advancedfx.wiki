@@ -1,5 +1,7 @@
 Welcome to the [[Half-Life Advanced Effects]] (HLAE) manual.
 
+Each hook listed here is used to inject HLAE into a specific game engine, and they are all included with the latest version of HLAE. Visit the respective hook pages for more information about supported games, commands and features.
+
 This manual is work in progress, so you might want to check back from time to time.
 
 # [[AfxHookSource]]
@@ -16,7 +18,7 @@ AfxHookGoldSrc is HLAE's traditional hook for the GoldSrc engine (includes Half-
 
 # [[AfxHookSource2]]
 
-AfxHookSource2 is a tiny hook for the Counter-Strike 2 (beta), it doesn't have many features and we are not sure yet if we will pursue it.
+AfxHookSource2 is a tiny hook for Counter-Strike 2. It doesn't have many features and we are not sure yet if we will pursue it.
 
 # [[FAQ]]
 
