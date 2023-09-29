@@ -12,5 +12,5 @@
 * **[[Commands|GoldSrc:Commands]]**
 
 ## **[[AfxHookSource2]]**  
-(Counter-Strike 2 beta)
+(Counter-Strike 2)
 * **[[Commands|Source2:Commands]]**
