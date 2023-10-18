@@ -81,6 +81,7 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 [[mirv_fx_wh_xtendvis|GoldSrc:mirv_fx_wh_xtendvis]]<br />
 [[mirv_fx_xtendvis|GoldSrc:mirv_fx_xtendvis]]<br />
 [[mirv_gameoverlay|GoldSrc:mirv_gameoverlay]]<br />
+[[mirv_input|GoldSrc:mirv_input]]<br />
 [[mirv_listplayers|GoldSrc:mirv_listplayers]]<br />
 [[mirv_matte_entities|GoldSrc:mirv_matte_entities]]<br />
 [[mirv_matte_entityquads|GoldSrc:mirv_matte_entityquads]]<br />
