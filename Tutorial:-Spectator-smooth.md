@@ -1,9 +1,9 @@
-## mirv_input:
+## mirv_input cfg smooth
 
 - AfxHookGoldSrc / AfxHookSource / AfxHookSource2
 
 ```
-// Example for mirv_input smooth:
+// Example for mirv_input cfg smooth:
 // For key assignment see: https://github.com/advancedfx/advancedfx/wiki/Source%3Amirv_input#mirv_input-camera (New mouse buttons (left / right) + mousemove and mousewheel are not documented there yet.)
 
 mirv_input cfg ksens 1
