@@ -1,4 +1,4 @@
-## AfxHookSource / AfxHookSource2:
+## AfxHookGoldSrc / AfxHookSource / AfxHookSource2:
 
 - Since HLAE 2.150.0 (2023-10-08T16:44Z).
 
