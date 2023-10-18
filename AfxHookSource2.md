@@ -1,6 +1,3 @@
-# 📢❗❗❗CS2 HLAE users: Joining GOTV or VAC protected servers will get you VAC banned, despite using -insecure ❗❗❗
-https://discord.com/channels/335490982252511243/335490982252511243/1159470890946412594
-
 **Table of Contents**
 * [About](#about)
 * [Command list](#commands)
@@ -29,6 +26,3 @@ Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
-
-### 📢❗❗❗CS2 HLAE users: Joining GOTV or VAC protected servers will get you VAC banned, despite using -insecure ❗❗❗
-https://discord.com/channels/335490982252511243/335490982252511243/1159470890946412594
