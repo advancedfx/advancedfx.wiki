@@ -1,6 +1,6 @@
-## AfxHookGoldSrc / AfxHookSource / AfxHookSource2:
+## mirv_input:
 
-- Since HLAE 2.150.0 (2023-10-08T16:44Z).
+- AfxHookGoldSrc / AfxHookSource / AfxHookSource2
 
 ```
 // Example for mirv_input smooth:
@@ -26,7 +26,9 @@ afx_smooth_on
 echo "enter afx_smooth_off to turn smooth off"
 ```
 
-## AfxHookSource / CS:GO only:
+## mirv_calcs
+
+- AfxHookSource / CS:GO only.
 
 ```
 // Bonus config for smoothing the camera:
