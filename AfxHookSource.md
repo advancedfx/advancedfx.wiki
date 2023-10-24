@@ -31,9 +31,9 @@ One of the hooks for HLAE is AfxHookSource, which is targeted at Source (1) engi
 * [[Various demo fixes|Source:mirv_fix]]
 * And more: see the command list below.
 
-# [[Commands|Source:Commands]]
+# Commands
 
-The command reference / list for AfxHookSource.
+The command reference / list for AfxHookSource can be found [[here|Source:Commands]].
 
 # Tutorials
 
