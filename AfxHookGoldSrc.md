@@ -24,9 +24,9 @@ Installing HLAE and your first steps capturing images with sound!
 * [[Show more frags in Counter-Strike|GoldSrc:mirv_cstrike_deathmsg]]
 * And many more (see the command list below)
 
-# [[Commands|GoldSrc:Commands]]
+# Commands
 
-The full command reference / list.
+The full command reference / list for AfxHookGoldSrc can be found [[here|GoldSrc:Commands]].
 
 # [[FAQ]]
 
