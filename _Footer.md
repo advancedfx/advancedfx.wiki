@@ -4,5 +4,5 @@ A list of things missing is in the **[[Wanted article|Wanted]]**.
 
 ----
 
-:loudspeaker:  Roadmap / Planned End Of Support (October 2025)  
-https://github.com/advancedfx/advancedfx/issues/896
+## :loudspeaker:  Roadmap / Planned End Of Support (October 2025)
+See https://github.com/advancedfx/advancedfx/issues/896
