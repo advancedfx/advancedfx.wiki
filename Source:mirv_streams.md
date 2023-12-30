@@ -60,7 +60,17 @@ mirv_streams mainStream set norm
 
 This is not recommended for CS:GO, we recommend using the streams system instead (see other examples).
 
-For games other than CS:GO (e.g. TF2) the capturing process will often force `mat_queue_mode 0` and will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
+Currently the following games are supported for this option:
+- Alien Swarm
+- CS:GO
+- TF2
+- CSS
+- CSSV34
+- Insurgency2
+
+Further Source 1 games, _that alreardy work with HLAE (e.g. mirv_campath)_, can be added with reasonable effort, feel free to open a feature request and supply us with the materialsystem.dll of that Source 1 game.
+
+For games other than CS:GO (e.g. TF2) the capturing process will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
 
 Additionally to the `host_framerate` you will need to set `mirv_streams record fps` to the same value, because in most games we can not detect the `host_framerate` value currently.
 
