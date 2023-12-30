@@ -187,6 +187,8 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Left 4 Dead 2
 
+First make sure you launched the game at least once without HLAE.
+
 Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
