@@ -19,7 +19,7 @@ When using the [[mirv_movie_splitstreams|GoldSrc:mirv_movie_splitstreams]] ([[ma
 
 # Tip: 23 Bit precision OpenEXR streams
 
-See [[mirv_depth_exr|GoldSrc:mirv_depthexr]]
+See [[mirv_depth_exr|GoldSrc:mirv_depth_exr]]
 
 # Tip: Depth slicing
 
