@@ -13,10 +13,10 @@
 * [Launching DoD: Source](#launching-day-of-defeat-source)
 * [Launching Garry's Mod](#launching-garrys-mod)
 * [Launching Half-Life 2](#launching-half-life-2)
+* [Launching Half-Life 2: Deathmatch](#launching-half-life-2-deathmatch)
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Team Fortress 2](#launching-team-fortress-2)
-* [Launching Half-Life 2:Deathmatch](#launching-half-life-2-deathmatch)
 
 # About
 
@@ -169,6 +169,21 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+## Launching Half-Life 2: Deathmatch
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -game hl2mp -window -w 1280 -h 720 -console</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
 ## Launching Insurgency (stand-alone game) 32bit version
 
 Start HLAE.exe.
@@ -212,22 +227,6 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game tf</tt>
-
-Click okay.
-If launching was successful you should see a console message by advancedfx.org.
-
-Don't join any VAC protected servers, that might get you VAC banned.
-
-
-## Launching Half-Life 2: Deathmatch
-
-Start HLAE.exe.
-
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
-
-* HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -game hl2mp -window -w 1280 -h 720 -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
