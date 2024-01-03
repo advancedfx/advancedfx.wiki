@@ -1,7 +1,6 @@
 **Table of Contents**
 * **Frequently Asked Questions**
   * [How to install / uninstall HLAE?](#how-to-install--uninstall-hlae)
-  * [Does HLAE work on Windows Vista / 7?](#does-HLAE-work-on-windows-vista--windows-7)
   * [Which games does HLAE support?](#which-games-does-hlae-support)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
@@ -68,12 +67,6 @@ There are two methods to install:
 **Uninstalling HLAE**
 
 See this guide: [[How-to-completely-uninstall-HLAE]]
-
-## Does HLAE work on Windows Vista / Windows 7?
-
-Yes, both 32bit and 64bit versions. Just make sure to run HLAE and Steam with the same user account and access rights!
-
-Windows XP is the most recent OS that is no longer supported, however, older versions of HLAE could still work on XP.
 
 ## Which games does HLAE support?
 
