@@ -62,11 +62,13 @@ This is not recommended for CS:GO, we recommend using the streams system instead
 
 Currently the following games are supported for this option:
 - Alien Swarm
-- CS:GO
-- TF2
 - CSS
 - CSSV34
+- CS:GO
+- Half-Life 2: Deathmatch
 - Insurgency2
+- L4D2
+- TF2
 
 Further Source 1 games, _that alreardy work with HLAE (e.g. mirv_campath)_, can be added with reasonable effort, feel free to open a feature request and supply us with the materialsystem.dll of that Source 1 game.
 
