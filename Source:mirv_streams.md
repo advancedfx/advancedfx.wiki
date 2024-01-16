@@ -62,15 +62,15 @@ This is not recommended for CS:GO, we recommend using the streams system instead
 
 Currently the following games are supported for this option:
 - Alien Swarm
-- CSS
+- Counter-Strike: Source
 - CSSV34
 - CS:GO
 - Half-Life 2: Deathmatch
-- Insurgency2
-- L4D2
-- TF2
+- Insurgency 2
+- Left 4 Dead 2
+- Team Fortress 2
 
-Further Source 1 games, _that alreardy work with HLAE (e.g. mirv_campath)_, can be added with reasonable effort, feel free to open a feature request and supply us with the materialsystem.dll of that Source 1 game.
+Further Source 1 games, _that already work with HLAE (e.g. mirv_campath)_, can be added with reasonable effort, feel free to open a feature request and supply us with the materialsystem.dll of that Source 1 game.
 
 For games other than CS:GO (e.g. TF2) the capturing process will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
 
