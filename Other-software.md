@@ -11,6 +11,11 @@ https://github.com/crashfort/SourceDemoRender
 ####  CSGO Demo Manager
 https://csgo-demo-manager.com/
 
+#### Sparkly FX
+A video recording tool for Team Fortress 2, developed using xsdk-base.  
+https://github.com/cademtz/sparkly-fx
+
+
 ### GoldSrc engine
 
 #### hl-capture
