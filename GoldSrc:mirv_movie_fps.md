@@ -3,9 +3,8 @@
 * **Default:** 30
 * **Minimum:** 1
 
-Specifies the FPS to dump the images at.
+Specifies the FPS to export the recorded footage at.
 
-The minimum is 1.
 The tested maximum is 1000 fps.
 
 # See also
