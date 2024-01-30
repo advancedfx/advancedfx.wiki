@@ -2,3 +2,5 @@
 
 * **0 :** disabled (default)
 * **1 :** enabled
+
+Only works in HLTV demos and when <tt>[[mirv_cstrike_hltv_animation_fix|GoldSrc:mirv_cstrike_hltv_animation_fix]]</tt> is enabled.
