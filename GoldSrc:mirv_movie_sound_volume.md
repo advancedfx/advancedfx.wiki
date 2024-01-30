@@ -2,7 +2,7 @@
 
 * **Default:** 0.4
 
-Controlls the clamping of the sound before it is outputed (this is neccessary to avoid hitting the peaks).
+Controls the clamping of the sound before it is outputted (this is neccessary to avoid hitting the peaks).
 The default value should be ok.
 The recommended range is between 0.0 to 1.0.
 
