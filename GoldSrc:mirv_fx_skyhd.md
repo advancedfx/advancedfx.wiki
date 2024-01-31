@@ -33,14 +33,6 @@ You can use the [[HLAE Sky Manager|GoldSrc:Sky Manager]] to assist you with migr
 Tip: Since many cards do not support or not accelerate non power of two texture sizes, it's recommended to choose width and height to be a power of two, i.e.: 64, 128, 256, 512, 1024, 2048.
 (Width and height don't have to be of the same dimension, you can choose 1024x512 for example.)
 
-# Tutorials
-
-Some of these tutorials use the old HLAE Sky Format and thus you might need to use <tt>mirv_fx_skyhd 2</tt>.
-
-* [Russian tutorial by Vadoskin / MovieNations.com](http://www.movienations.com/article/60)
-* [English short tutorial by juGGaKNot](http://cm.cdhoom.com/?p=browse&action=tutorials&id=82) based on the Russian one
-* [Video tutorial](http://mst-gaming.de/index.php?site=tutorials&action=show&tutorialsID=18) (no voice) -&gt; click video-tutorial
-
 ## Creating custom skybox textures
 
 * **Blender 3D: Noob to Pro/Build a skyboxy**<br />http://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Build_a_skybox
