@@ -1,7 +1,7 @@
 # __mirv_demozoom
 
 This command allows to block or override DemoZoom / FOV (field of view) settings from in-eye demos.
-This is i.e. used in [[GoldSrc:Mod:cstrike]] when weapons are zoomed, thus this command can be useful when there is a problem with the zoom in a demo.
+This is e.g. used in [[GoldSrc:Mod:cstrike]] when weapons are zoomed, thus this command can be useful when there is a problem with the zoom in a demo.
 
 ## block
 
@@ -19,7 +19,7 @@ Syntax:
 __mirv_demozoom set <fov>
 ```
 
-Replace `<fov>` with a value (filed of view in degrees) that shall override values from the demo stream.
+Replace `<fov>` with a value (field of view in degrees) that shall override values from the demo stream.
 
 ## default
 
