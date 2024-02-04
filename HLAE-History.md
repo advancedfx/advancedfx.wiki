@@ -3,10 +3,10 @@ Please be aware that the following content was written by the HLAE team and thus
 
 # Up to 1.0
 
-The original **Mirv Demo Tool** (the old name of the HLAE tool) dates itself back to the 2nd of May 2004. The by now first known release date is one of the v0.2 updates in 11th of July 2005.
+The original **Mirv Demo Tool** (the old name of the HLAE tool) dates itself back to the 2nd of May 2004. The by now first known release date is one of the v0.2 updates on 11th of July 2005.
 
 Until version 1.0, MDT was developed by [Mirvin_Monkey](http://madabouthats.org) only.
-He began writing it for an IRC friend, who was going to do a movie about a Team Fortress Classic competition called ECTFC.
+He began writing it for an IRC friend, who was going to do a video about a Team Fortress Classic competition called ECTFC.
 The motivation was to make a plugin that would let the friend do effects that hadn't been seen before in a GoldSrc gaming video.
 
 He started off with a simple empty OpenGL hack example framework that he found, and wrote everything into that, but Valve kept changing things, so he had to keep rewriting the hacking/injection-related code.
@@ -33,4 +33,4 @@ In March 2008 the project changed its public name to Half-Life Advanced Effects 
 
 In September 2008 the HLAE team obtained the domain [advancedfx.org](http://advancedfx.org/) in order to get the project more organized and centralized.
 
-Along with the CS 1.6 player base, the GoldSrc-based movie-making scene saw a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 the primary development was focused on adding new features to CS:GO, and to this day HLAE still remains active for CS:GO, as well as supporting its roots in GoldSrc-based games.
+Along with the CS 1.6 player base, the GoldSrc-based movie-making scene saw a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 the primary development was focused on adding new features to CS:GO, and HLAE kept supporting CS:GO until the game was replaced by CS2.
