@@ -159,7 +159,7 @@ _[!] This section can be skipped if you recorded with FFmpeg._
 
 Once you have your scene recorded as an image sequence, you essentially have two options:
 
-1) Use a software (i.e., VirtualDub) to convert the images into video, which you then can import into your editing software
+1) Use a software (e.g., VirtualDub) to convert the images into video, which you then can import into your editing software
 2) Import the image sequence straight into your editing software (not all of them might have that feature)
 
 ## Related wiki pages
