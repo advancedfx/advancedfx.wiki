@@ -232,3 +232,5 @@ Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
+
+Also check out this alternative tool, made by others, called Sparkly FX: https://github.com/cademtz/sparkly-fx
