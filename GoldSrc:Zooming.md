@@ -10,7 +10,7 @@ There's only three cvars to worry about:
 * <tt>[[mirv_zoom_speed|GoldSrc:mirv_zoom_speed]]</tt> : The speed at which to zoom.
 
 
-Use <tt>[[GoldSrc:+mirv_zoom|+mirv_zoom]]</tt>  or <tt>[[GoldSrc:mirv_zoom_start|mirv_zoom_start]]</tt> / <tt>[[GoldSrc:mirv_zoom_stop|mirv_zoom_stop]]</tt>  to zoom into the maximum zoom level. It will zoom back out again when you stop zooming in.
+Use <tt>[[+mirv_zoom|GoldSrc:+mirv_zoom]]</tt>  or <tt>[[mirv_zoom_start|GoldSrc:mirv_zoom_start]]</tt> / <tt>[[mirv_zoom_stop|GoldSrc:mirv_zoom_stop]]</tt>  to zoom into the maximum zoom level. It will zoom back out again when you stop zooming in.
 
 
 You can find a list of zooming related commands in [[GoldSrc:Commands]].
