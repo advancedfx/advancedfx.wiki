@@ -10,11 +10,14 @@ and when releasing the key _-togglename_ will be called.
 
 For more information see various Half-Life 1 scripting sites on the net.
 
+## **Important notice:**<br />
 
-**Important notice for Team Fortress Classic mod (TFC) users:**<br />
-You may want to avoid binding toggles in TFC, because when resuming into the game
+You may want to avoid binding toggles under some conditions, because when resuming into the game
 it will call the key release event in case you bound the toggle to any key.<br />
-We suggest binding the non-toggling versions linked above instead.
+
+This is a problem e.g. with +mirv_recordmovie and the Optimize Visibility HLAE Launcher setting, because when recording the window is brought on-top the game loses focus and then the release version (-mirv_recordmovie) is triggered, causing the recording to stop again quickly and the process repeats while you keep the recordmovie key pressed.
+
+**We suggest binding the non-toggling versions linked above instead.**
 
 # List of toggles
 
