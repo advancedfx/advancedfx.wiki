@@ -10,6 +10,7 @@ Command | Source 2 game support | Purpose
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
 [[mirv_input\|Source2:mirv_input]] | CS2 | Override game camera and control
 [[mirv_skip\|Source2:mirv_skip]] | CS2 | Adjust the demo time with more precision
+[[mirv_streams\|Source2:mirv_streams]] | CS2 | Screen-recording feature
 
 # Built in command help / navigation
 
