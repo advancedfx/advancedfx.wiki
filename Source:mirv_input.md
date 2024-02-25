@@ -14,12 +14,12 @@ Currently the key / mouse bindings are hard-coded as follows:
 * **End input mode**: [ESC]
 * **Ignore and pass through next key**: [CTRL]
 * **Reset view and speed**: [HOME],[NUMPAD 5]
-* **Move forward**: [W],[NUMPAD 8]
-* **Move backward**: [S], [NUMPAD 2]
-* **Move left**: [A], [NUMPAD 4]
-* **Move right**: [D], [NUMPAD 6]
-* **Move up**: [R], [NUMPAD 9]
-* **Move down**: [F], [NUMPAD 3]
+* **Move forward**: [W],[NUMPAD 8], left mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Move backward**: [S], [NUMPAD 2], left mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Move left**: [A], [NUMPAD 4], left or right mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Move right**: [D], [NUMPAD 6], left or right mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Move up**: [R], [NUMPAD 9], right mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Move down**: [F], [NUMPAD 3], right mouse button [when mouseMoveSupport is enabled](#mirv_input-cfg)
 * **Zoom in** (decrease FOV): [PAGE UP], [NUMPAD 7], mouse scroll up [when mouseMoveSupport is enabled](#mirv_input-cfg)
 * **Zoom out** (increase FOV): [PAGE DOWN], [NUMPAD 1], mouse scroll down [when mouseMoveSupport is enabled](#mirv_input-cfg)
 * **Roll left**: [Z], [NUMPAD 0]
