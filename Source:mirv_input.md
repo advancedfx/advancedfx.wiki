@@ -20,8 +20,8 @@ Currently the key / mouse bindings are hard-coded as follows:
 * **Move right**: [D], [NUMPAD 6]
 * **Move up**: [R], [NUMPAD 9]
 * **Move down**: [F], [NUMPAD 3]
-* **Zoom in** (decrease FOV): [PAGE UP], [NUMPAD 7]
-* **Zoom out** (increase FOV): [PAGE DOWN], [NUMPAD 1]
+* **Zoom in** (decrease FOV): [PAGE UP], [NUMPAD 7], mouse scroll up [when mouseMoveSupport is enabled](#mirv_input-cfg)
+* **Zoom out** (increase FOV): [PAGE DOWN], [NUMPAD 1], mouse scroll down [when mouseMoveSupport is enabled](#mirv_input-cfg)
 * **Roll left**: [Z], [NUMPAD 0]
 * **Roll right**: [X], [NUMPAD . (decimal)]
 * **Look down**: [DOWN ARROW], move mouse backward
@@ -47,12 +47,11 @@ For POV demos we recommend to execute the following commands:<br />
 
 Access to input mode configuration.
 
-* **<tt>mirv_input cfg msens</tt>** : Get current mouse sensitivity
 * **<tt>mirv_input cfg msens _&lt;dValue&gt;_</tt>** : Set mouse sensitivity to floating point value _&lt;dValue&gt;_
-* **<tt>mirv_input cfg ksens</tt>** : Get current keyboard sensitivity
 * **<tt>mirv_input cfg ksens _&lt;dValue&gt;_</tt>** : Set keyboard sensitivity to floating point value _&lt;dValue&gt;_
+* **<tt>mirv_input cfg mouseMoveSupport _0|1_</tt>** : If enabled, use the mouse buttons for moving in the X/Y axis and zooming with the scroll
 
-There are many more fine grained options than those listed above, just enter only <tt>mirv_input cfg</tt> into console in order to list them.
+Enter <tt>mirv_input cfg</tt> into the console for a full list of options.
 
 ## <tt>mirv_input end</tt>
 
