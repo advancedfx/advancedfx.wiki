@@ -49,7 +49,7 @@ Access to input mode configuration.
 
 * **<tt>mirv_input cfg msens _&lt;dValue&gt;_</tt>** : Set mouse sensitivity to floating point value _&lt;dValue&gt;_
 * **<tt>mirv_input cfg ksens _&lt;dValue&gt;_</tt>** : Set keyboard sensitivity to floating point value _&lt;dValue&gt;_
-* **<tt>mirv_input cfg mouseMoveSupport _0|1_</tt>** : If enabled, use the mouse buttons for moving in the X/Y axis and zooming with the scroll
+* **<tt>mirv_input cfg mouseMoveSupport _0|1_</tt>** : If enabled, use the mouse buttons to adjust the camera
 
 Enter <tt>mirv_input cfg</tt> into the console for a full list of options.
 
