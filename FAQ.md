@@ -13,7 +13,7 @@
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
-  * **Source**
+  * **Source** (1)
     * [New user](#new-user)
     * **Frequently Asked Questions**
       * [How to fix laggy demos?](#how-to-fix-laggy--stuttering-demos-especially-when-recording)
@@ -165,7 +165,7 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 # Game (engine) specific problems
 
-# Source engine
+# Source (1) engine
 
 ## New user
 
