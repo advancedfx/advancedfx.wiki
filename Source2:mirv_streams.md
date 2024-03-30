@@ -64,4 +64,6 @@ Other available (built-in) presets (these cannot be edited):
 **Note**: Enabled by default. HLAE records the audio through the startmovie function.
 
 ## Start and stop recording respectively
+Once you have [applied](#set-the-fps) the [neccessary](#enable-the-feature) settings, you can start (and stop) recording:
+
 `mirv_streams record start` / `mirv_streams record end`
