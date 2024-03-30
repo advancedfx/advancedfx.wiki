@@ -1,24 +1,50 @@
+Information on how to set up and access the screen-recording feature.
+
+* [Supported games](#supported-games)
+  * [Enable the feature](#enable-the-feature)
+  * [Set the FPS](#set-the-fps)
+  * [Set the file path to record to](#set-the-file-path-to-record-to-optional)
+  * [Make a recording preset](#make-a-recording-preset)
+  * [Recording preset to use](#recording-preset-to-use)
+  * [Record sound](#record-sound)
+  * [Start and stop recording](#start-and-stop-recording-respectively)
+
+# Supported Games
+
+Only Counter-Strike 2 is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams#recording-other-games-than-csgo]].
+
 ## Enable the feature
 `mirv_streams record screen enabled 1`
 
-## Set the file path to record to (Optional)
-`mirv_streams record name "C:\example\path"`
-
-**Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
+**Note**: Disabled (0) by default.
 
 ## Set the FPS
 `mirv_streams record fps 300`
 
 Choose how many FPS that you want to record as. If using a sampler, this will be the input FPS.
 
-## Make a recording preset (Optional)
-* FFmpeg: `mirv_streams settings add ffmpeg presetName "settings"`
-* Sampler: `mirv_streams settings add sampler presetName2`
+## Set the file path to record to (Optional)
+`mirv_streams record name "C:\example\path"`
 
-After making a sampler, enter `mirv_streams settings edit presetName2` to get a list of options.
+**Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
+
+## Make a recording preset (Optional)
+* **FFmpeg**: `mirv_streams settings add ffmpeg FFmpegPresetName "enter codec/ffmpeg parameters here"`
+
+The FFmpeg parameters are too complicated to go through as the possibilities are nearly endless.<br>
+[See this example config](https://github.com/Purple-CSGO/CSGO-Config-Presets/blob/En-US/ffmpeg.cfg) with a few of those possibilities.
+
+* **Sampler**: `mirv_streams settings add sampler SamplerPresetName`
+
+After making a sampler, enter `mirv_streams settings edit SamplerPresetName` to get a list of options.<br>
+For example, the FPS setting will set the export FPS, while the [record fps](#set-the-fps) will be used as input FPS.
+
+When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler settings, like this:<br>
+`mirv_streams settings edit SamplerPresetName settings FFmpegPresetName`<br>
+Then use the sampler preset name as the recording preset to use (see below).
 
 ## Recording preset to use (Optional)
-`mirv_streams record screen settings presetName` // apply the preset that you made in the previous step
+`mirv_streams record screen settings presetName` // apply a pre-existing preset or one that you made
 
 **Note**: The default preset exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
