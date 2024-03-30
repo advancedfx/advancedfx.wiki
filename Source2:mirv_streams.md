@@ -4,7 +4,7 @@ Information on how to set up and access the screen-recording feature.
   * [Enable the feature](#enable-the-feature)
   * [Set the FPS](#set-the-fps)
   * [Set the file path to record to](#set-the-file-path-to-record-to-optional)
-  * [Make a recording preset](#make-a-recording-preset)
+  * [Make a recording preset](#make-a-recording-preset-optional)
   * [Recording preset to use](#recording-preset-to-use)
   * [Record sound](#record-sound)
   * [Start and stop recording](#start-and-stop-recording-respectively)
