@@ -41,7 +41,7 @@ For example, the FPS setting will set the export FPS, while the [record fps](#se
 
 When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler settings, like this:<br>
 `mirv_streams settings edit SamplerPresetName settings FFmpegPresetName`<br>
-Then use the sampler preset name as the recording preset to use (see below).
+Then use the sampler preset name as the recording preset (see below).
 
 ## Recording preset to use (Optional)
 `mirv_streams record screen settings presetName` // apply a pre-existing preset or one that you made
