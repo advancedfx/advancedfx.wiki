@@ -75,6 +75,8 @@ However, the game with the most amount of HLAE features is currently Counter-Str
 
 For the GoldSrc engine, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games based on the GoldSrc engine may have slightly fewer amount of features. See the [[AfxHookGoldSrc]] page for more information.
 
+The only Source 2 engine game that currently has limited support is Counter-Strike 2. (See [[AfxHookSource2]])
+
 ## Can HLAE get me VAC banned?
 
 HLAE will force `-insecure` when launching a (Source engine) game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned. 
