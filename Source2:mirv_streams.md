@@ -1,4 +1,4 @@
-Information on how to set up and access the screen-recording feature.
+Information on how to set up and access the screen recording feature.
 
 * [Supported games](#supported-games)
 * [Enable the feature](#enable-the-feature)
