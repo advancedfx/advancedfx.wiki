@@ -1,17 +1,17 @@
 Information on how to set up and access the screen-recording feature.
 
 * [Supported games](#supported-games)
-  * [Enable the feature](#enable-the-feature)
-  * [Set the FPS](#set-the-fps)
-  * [Set the file path to record to](#set-the-file-path-to-record-to-optional)
-  * [Make a recording preset](#make-a-recording-preset-optional)
-  * [Recording preset to use](#recording-preset-to-use-optional)
-  * [Record sound](#record-sound-optional)
-  * [Start and stop recording](#start-and-stop-recording-respectively)
+* [Enable the feature](#enable-the-feature)
+* [Set the FPS](#set-the-fps)
+* [Set the file path to record to](#set-the-file-path-to-record-to-optional)
+* [Make a recording preset](#make-a-recording-preset-optional)
+* [Recording preset to use](#recording-preset-to-use-optional)
+* [Record sound](#record-sound-optional)
+* [Start and stop recording](#start-and-stop-recording-respectively)
 
 # Supported Games
 
-Only Counter-Strike 2 is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams#recording-other-games-than-csgo]].
+Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams]].
 
 ## Enable the feature
 `mirv_streams record screen enabled 1`
