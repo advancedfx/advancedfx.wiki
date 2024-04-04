@@ -19,7 +19,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource2.dll</tt> located in the <tt>x64</tt> sub-folder.
 * ProgramPath: select the cs2.exe in the `..\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64\` folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -console -novid -sw -w 1920 -h 1080</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -console -novid -sw -w 1920 -h 1080 -afxDisableSteamStorage</tt>
 * Environment variables (optional): <tt>USRLOCALCSGO=C:\path\to\your\mmcfg\folder</tt> (adjust the path to your system / needs!)
 
 Click okay.
