@@ -3,7 +3,7 @@ Information on how to set up and access the screen recording feature.
 * [Supported games](#supported-games)
 * [Enable the feature](#enable-the-feature)
 * [Set the FPS](#set-the-fps)
-* [Set the file path to record to](#set-the-file-path-to-record-to-optional)
+* [Set the file path](#set-the-file-path-optional)
 * [Make a recording preset](#make-a-recording-preset-optional)
 * [Recording preset to use](#recording-preset-to-use-optional)
 * [Record sound](#record-sound-optional)
@@ -23,7 +23,7 @@ Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) eng
 
 Choose how many FPS that you want to record as. If using a sampler, this will be the input FPS.
 
-## Set the file path to record to (Optional)
+## Set the file path (Optional)
 `mirv_streams record name "C:\example\path"`
 
 **Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
