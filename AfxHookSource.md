@@ -225,8 +225,8 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game tf</tt>
+* ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2\bin</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
