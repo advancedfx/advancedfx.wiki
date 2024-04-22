@@ -79,10 +79,16 @@ Additionally to the `host_framerate` you will need to set `mirv_streams record f
 The example below assumes that [you have installed FFMPEG](#how-to-install-ffmpeg).
 
 ```
-engine_no_focus_sleep 0; snd_mute_losefocus 0 // to support recording properly while game is not focused (depends on game)
-host_framerate 1200; mirv_streams record fps 1200; mirv_streams record screen enabled 1; mirv_streams record screen settings afxFfmpegYuv420p; mirv_streams record start // start recording
+// These need to be entered before loading a demo:
+engine_no_focus_sleep 0; snd_mute_losefocus 0
+
+// To start recording:
+host_framerate 1200; mirv_streams record fps 1200; mirv_streams record screen enabled 1; mirv_streams record screen settings afxFfmpegYuv420p; mirv_streams record start
+
 // ... close console to record a bit ...
-mirv_streams record end // stop recording
+
+// To stop recording:
+mirv_streams record end
 ```
 
 The `mirv_streams record settings` command currently allows to set any setting that you can create in CS:GO, including [FFMPEG settings](#ffmpeg-image-stream-encoding-to-video) and [Sampler / motion blur settings](#sampling-system).
