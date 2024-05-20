@@ -46,6 +46,8 @@ The parameters pretty much reflect the available options in the Launch CS:GO dia
 
 ## <tt>-afxHookGoldSrc</tt>
 
+(Was non-functional, to be fixed and released in upcoming version.)
+
 This command-line parameter enables the following command line parameters, which are _optional_, meaning if not set, the default value is used (which is either the user's saved setting or if the user made no changes to the factory setting).
 Specifying a parameter will overwrite the user's own settings in her/his config file.
 
