@@ -13,6 +13,8 @@ hlae.exe -csgoLauncher -noGui -autoStart -csgoExe "C:\Program Files (x86)\Steam\
 
 ### AfxHookGoldSrc (Half-Life 1 / Counter-Strike 1.6 / ...)
 
+(Was non-functional, to be fixed and released in upcoming version.)
+
 ```
 hlae.exe -afxHookGoldSrc -noGui -autoStart -gamePath "C:\Program Files\Steam\steamapps\common\Half-Life\hl.exe" -modification cstrike -gfxWidth 640 -gfxHeight 480 -customCmdLine "+toggleconsole +echo \"Hello World\""
 ```
@@ -75,3 +77,9 @@ Specifying a parameter will overwrite the user's own settings in her/his config 
 * **<tt>-programPath &lt;String&gt;</tt>** : Sets the following string as path to use for the program (e.g. csgo.exe) to be launched.
 * **<tt>-cmdLine &lt;String&gt;</tt>** : the following string is added to the launch options which are passed to the program executable (e.g. csgo.exe).
 * **<tt>-addEnv &lt;String&gt;</tt>**: The following string is added to the environment variables passed to the program executable (e.g. csgo.exe). Can be used multiple times.
+
+## <tt>-noConfig</tt>
+
+(To be released in upcoming version.)
+
+If passed, then config file is not used and settings won't be saved. This parameter can be used with any launch option.
