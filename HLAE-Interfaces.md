@@ -13,8 +13,6 @@ hlae.exe -csgoLauncher -noGui -autoStart -csgoExe "C:\Program Files (x86)\Steam\
 
 ### AfxHookGoldSrc (Half-Life 1 / Counter-Strike 1.6 / ...)
 
-(Was non-functional, to be fixed and released in upcoming version.)
-
 ```
 hlae.exe -afxHookGoldSrc -noGui -autoStart -gamePath "C:\Program Files\Steam\steamapps\common\Half-Life\hl.exe" -modification cstrike -gfxWidth 640 -gfxHeight 480 -customCmdLine "+toggleconsole +echo \"Hello World\""
 ```
@@ -45,8 +43,6 @@ The parameters pretty much reflect the available options in the Launch CS:GO dia
 * **<tt>-customLaunchOptions &lt;String&gt;</tt>** : the following string is added to the custom launch options which are passed to the game executable (csgo.exe).
 
 ## <tt>-afxHookGoldSrc</tt>
-
-(Was non-functional, to be fixed and released in upcoming version.)
 
 This command-line parameter enables the following command line parameters, which are _optional_, meaning if not set, the default value is used (which is either the user's saved setting or if the user made no changes to the factory setting).
 Specifying a parameter will overwrite the user's own settings in her/his config file.
