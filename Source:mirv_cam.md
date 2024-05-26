@@ -6,6 +6,7 @@ Counter-Strike: Global Offensive, other Source-based games may have limited func
 * `mirv_cam source [...]` - Control camera location.
 * `mirv_cam fov [...]` - Control camera fov.
 * `mirv_cam offset [...]` - Control camera offset (in local space).
+* `mirv_cam order [...]` - Print and adjust the order of camera priorities
 
 Typing any of those in the console will give you more options and often tells you what they do.
 
