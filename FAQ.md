@@ -34,6 +34,7 @@
   * **Source 2**
     * **Frequently Asked Questions**
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
+    * [HLAE command list for the Source 2 engine](#source2commands)
   * **GoldSrc**
     * [First steps](#first-steps)
     * **Errors and problems**
@@ -257,6 +258,10 @@ A list of tutorials covering various workflows.
 ## How to launch Counter-Strike 2 with HLAE?
 
 Assuming you have the [latest](#how-to-install--uninstall-hlae) HLAE version, [[see these instructions|https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2#launching-counter-strike-2]].
+
+# [[Source2:Commands]]
+
+List of HLAE commands available in Counter-Strike 2.
 
 # GoldSrc engine
 
