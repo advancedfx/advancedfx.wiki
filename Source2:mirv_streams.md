@@ -50,13 +50,15 @@ Then use the sampler preset name as the recording preset (see below).
 
 Other available (built-in) presets (these cannot be modified):
 * `afxClassic` // tga image sequence
-* `afxFfmpeg`
-* `afxFfmpegHuffyuv`
-* `afxFfmpegLosslessBest`
-* `afxFfmpegLosslessFast`
-* `afxFfmpegRaw`
-* `afxFfmpegYuv420p`
+* `afxFfmpeg` // basic normal quality, low file size .mp4
+* `afxFfmpegHuffyuv` // basic lossless, high file size huffyuv .avi
+* `afxFfmpegLosslessBest` // basic lossless, large file size .mp4
+* `afxFfmpegLosslessFast` // basic lossless, extreme file size .mp4
+* `afxFfmpegRaw` // raw (uncompressed) .avi
+* `afxFfmpegYuv420p` // basic low quality, low file size .mp4
 * `afxSampler30` // basic sampler that exports to 30 FPS
+
+**Note**: Some programs may have trouble handling specific file formats, codecs and/or ffmpeg parameters.
 
 ## Record sound (Optional)
 `mirv_streams record startMovieWav 1`
