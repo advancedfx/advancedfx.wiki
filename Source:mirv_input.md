@@ -57,10 +57,6 @@ Enter <tt>mirv_input cfg</tt> into the console for a full list of options.
 
 Ends current input mode(s).
 
-## `mirv_input order`
-
-Allows to change order in which camera input of HLAE is applied.
-
 # See also
 
 * See also: [[Tutorial: Spectator smooth]]
