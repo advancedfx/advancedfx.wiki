@@ -9,7 +9,7 @@ Command | Source 2 game support | Purpose
 [[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick.
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
 [[mirv_input\|Source2:mirv_input]] | CS2 | Override game camera and control
-[[mirv_reshade\|Source2:mirv_reshade]] | CS2 | Control whether ReShade will be enabled or not
+[[mirv_reshade\|Source2:mirv_reshade]] | CS2 | Control whether [ReShade advancedfx plugin](https://github.com/advancedfx/ReShade_advancedfx) will be enabled or not
 [[mirv_script_exec\|Source2:mirv_script_exec]] | CS2 | Execute code in the scripting interface
 [[mirv_script_load\|Source2:mirv_script_load]] | CS2 | Load code from file to execute in the scripting interface
 [[mirv_skip\|Source2:mirv_skip]] | CS2 | Adjust the demo time with more precision
