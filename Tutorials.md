@@ -1,7 +1,6 @@
 ## Video tutorials
 
-You can find mostly CS:GO related video tutorials e.g. on<br>[Anthony Perfetto's YouTube channel](https://www.youtube.com/channel/UCKpQS61qeitDBhA-SjZZ2bA)<br>[Alan Gaming's YouTube channel](https://www.youtube.com/c/AlanGamingHD)<br>some of which we have linked in the advancedfx YouTube account:<br>
-https://www.youtube.com/user/advancedfx/playlists?view=50&sort=dd&shelf_id=1
+You can find mostly CS:GO-related video tutorials on<br>[Anthony Perfetto's YouTube channel](https://www.youtube.com/channel/UCKpQS61qeitDBhA-SjZZ2bA)<br>[Alan Gaming's YouTube channel](https://www.youtube.com/c/AlanGamingHD)
 
 ## Other tutorials
 
