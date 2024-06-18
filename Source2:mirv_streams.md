@@ -48,7 +48,7 @@ Then use the sampler preset name as the recording preset (see below).
 
 **Note**: The default preset exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
-Other available (built-in) presets (these cannot be modified):
+Other available (built-in) example presets (these cannot be modified):
 * `afxClassic` // tga image sequence
 * `afxFfmpeg` // normal quality, low file size .mp4
 * `afxFfmpegHuffyuv` // lossless, higher file size .avi (requires Huffyuv to be installed)
