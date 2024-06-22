@@ -8,7 +8,7 @@ All Source games supported by AfxHookSource.
 
 # Exporting camera data
 
-`mirv_camio export start <fileName> <fovScaling>` // fovScaling can be `none` or `alienSwarm` (CS:GO uses the latter). Both should work with most of the plugins, since it's noted in the file header which one is used.
+`mirv_camio export start <fileName>`
 
 `mirv_camio export end` // to stop exporting
 
