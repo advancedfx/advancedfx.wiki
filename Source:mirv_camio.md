@@ -12,7 +12,7 @@ All Source games supported by AfxHookSource.
 
 `mirv_camio export end` // to stop exporting
 
-An alternative option to export is to use `mirv_streams record cam enabled 1` and it will start exporting once recording starts through `mirv_streams` in supported games, and stop exporting once recording ends. It will use the same file path as chosen with `mirv_streams`.
+An alternative option to export is to use `mirv_streams record cam enabled 1` and it will start exporting once recording starts through `mirv_streams` in supported games, and stop exporting once recording ends. It will use the same file path as chosen with `mirv_streams record name`.
 
 # Importing camera data
 
