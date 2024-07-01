@@ -8,6 +8,7 @@
 * [Launching Alien Swarm](#launching-alien-swarm)
 * [Launching Black Mesa](#launching-black-mesa)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
+* [Launching CS:CO](#launching-classic-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
 * [Launching DoD: Source](#launching-day-of-defeat-source)
@@ -88,6 +89,21 @@ Open the CS:GO launcher: <tt>HLAE -&gt; Menu -&gt; File -&gt; Launch CS:GO</tt>
 * Custom command line options: allows to set custom command line options to be passed to the game
 
 Click Launch.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching Classic Offensive
+
+Start HLAE.exe.
+
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+
+* HookDLL: select the <tt>AfxHookSource.dll</tt>
+* ProgramPath: select the csgo.exe in the <tt>..\Steam\steamapps\common\Classic Offensive</tt> folder.
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game csco/csgo</tt>
+
+Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
