@@ -78,6 +78,4 @@ Specifying a parameter will overwrite the user's own settings in her/his config 
 
 ## <tt>-noConfig</tt>
 
-(To be released in upcoming version.)
-
 If passed, then config file is not used and settings won't be saved. This parameter can be used with any launch option.
