@@ -35,4 +35,5 @@ Don't join any VAC protected servers, that might get you VAC banned.
 * `-full`/`-fullscreen`: Starts the game in full-screen
 * `-novid`: Skips the intro video, which worked for CS:GO, but doesn't work in CS2 yet 
 * `-sw`: Starts the game in windowed mode
-* See https://developer.valvesoftware.com/wiki/Command_line_options#Source_2_Games for more. 
+
+See https://developer.valvesoftware.com/wiki/Command_line_options#Source_2_Games for more. 
