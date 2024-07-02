@@ -19,10 +19,19 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource2.dll</tt> located in the <tt>x64</tt> sub-folder.
 * ProgramPath: select the cs2.exe in the `..\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64\` folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -console -novid -sw -w 1920 -h 1080 -afxDisableSteamStorage</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -console -novid -sw -w 1920 -h 1080 -afxDisableSteamStorage</tt><br>
+_See the section below for command line descriptions._
 * Environment variables (optional): <tt>USRLOCALCSGO=C:\path\to\your\mmcfg\folder</tt> (adjust the path to your system / needs!)
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
+
+### Command line descriptions
+
+* `-afxDisableSteamStorage`: Disable Steam Cloud, to prevent config settings getting overwritten
+* `-full`/`-fullscreen`: Starts the game in full-screen
+* `-novid`: Skips the intro video, which worked for CS:GO, but doesn't work in CS2 yet 
+* `-sw`: Starts the game in windowed mode
+* See https://developer.valvesoftware.com/wiki/Command_line_options#Source_2_Games for more. 
