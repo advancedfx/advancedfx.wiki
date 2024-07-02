@@ -2,6 +2,7 @@
 * [About](#about)
 * [Command list](#commands)
 * [Launching CS2](#launching-counter-strike-2)
+* [Command line descriptions](#command-line-descriptions)
 
 # About
 
