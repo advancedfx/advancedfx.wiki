@@ -31,7 +31,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ### Command line descriptions
 
-* `-afxDisableSteamStorage`: Disables Steam Cloud, to prevent your normal config settings getting overwritten when using a custom config folder for HLAE with the `USRLOCALCSGO` environment variable
+* `-afxDisableSteamStorage`: Disables Steam cloud storage, to prevent your normal config settings getting overwritten when using a custom config folder for HLAE with the `USRLOCALCSGO` environment variable
 * `-full`/`-fullscreen`: Starts the game in full-screen
 * `-novid`: Skips the intro video, which worked for CS:GO, but doesn't work in CS2 yet 
 * `-sw`: Starts the game in windowed mode
