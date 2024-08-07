@@ -1,9 +1,3 @@
-----
-
-**Requires HLAE 2.169.0 or newer (not released yet)!**
-
-----
-
 This command allows to filter death notifications, control the death notification display time and more.
  
 **Table of Contents**
