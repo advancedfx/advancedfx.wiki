@@ -2,7 +2,7 @@ This command allows to filter death notifications, control the death notificatio
  
 **Table of Contents**
 * [Supported Games](#supported-games)
-* [Differences from CSGO](#differences-from-csgo-version)
+* [Differences from CS:GO](#differences-from-csgo-version)
 * [Command list reference](#currently-available-commands)
 * **Examples**
   * [Change players colors](#change-players-colors)
@@ -13,13 +13,13 @@ This command allows to filter death notifications, control the death notificatio
  
 Only Counter-Strike 2 is supported.
  
-# Differences from CSGO version
+# Differences from CS:GO version
  
-It works mostly the same as CSGO one, [see reference here.](https://github.com/advancedfx/advancedfx/wiki/Source:mirv_deathmsg)
+It works mostly the same as CS:GO one, [see reference here.](https://github.com/advancedfx/advancedfx/wiki/Source:mirv_deathmsg)
  
 Key differences:
 - deprecated commands were not ported (see list of available ones below)
-- `show numbers` was not ported due CS2 has same feature, use `cl_deathnotices_show_numbers`
+- `show numbers` was not ported due to CS2 has the feature already: `cl_deathnotices_show_numbers`
 - added `clear` feature
 - added `colors` feature
 - added `mirv_deathmsg help players` subcommand
@@ -48,12 +48,12 @@ mirv_deathmsg colors backgroundLocal <option> - Control background color of loca
 ```
 Where `<option>` it expect color in one of following formats:
 - `default` - use default game color for given element
-- `<0-255> <0-255> <0-255> <0-255>` - color in RGBA format e.g. `255 0 0 255` is solid red color
-- `<color>` - one of default provided colors e.g. `red`
+- `<0-255> <0-255> <0-255> <0-255>` - color in RGBA format, e.g. `255 0 0 255` is solid red color
+- `<color>` - one of default provided colors, e.g. `red`
  
 Available default colors:
  
-red, green, blue, yellow, cyan, magenta, white, black, 90black, 75black, 50black, 25black, 10black, transparent
+`red`, `green`, `blue`, `yellow`, `cyan`, `magenta`, `white`, `black`, `90black`, `75black`, `50black`, `25black`, `10black`, `transparent`
  
 # Examples
  
