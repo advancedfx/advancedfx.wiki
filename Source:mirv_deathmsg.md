@@ -11,6 +11,7 @@ This command allows to filter death notifications and to control the death notif
   * [Block everything except multiple players + highlight (red border)](#block-everything-except-specific-multiple-players--highlight-red-border)
   * [Highlight multiple players without blocking](#highlight-red-border-only-specific-multiple-players-without-blocking)
   * [Hiding icons](#hiding-icons)
+  * [Change attacker's name](#change-attackers-name)
   * [More examples](#more-examples)
 * [More options](#more-options)
 * [Selection of players](#selection-of-players)
@@ -86,6 +87,13 @@ mirv_deathmsg filter add victimMatch=x<XUID> victimIsLocal=1
 `mirv_deathmsg filter add noscope=0 thrusmoke=0 attackerblind=0`
 
 For a full list of options, enter `mirv_deathmsg filter add` in the console.
+
+## Change attacker's name
+```
+mirv_deathmsg filter add attackerMatch=<id> "attackerName=new name"
+```
+
+Note that you have to put the argument in quotes if you want spaces in the new name.
 
 ## More examples
 
