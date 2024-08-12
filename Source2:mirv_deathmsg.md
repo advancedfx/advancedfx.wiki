@@ -46,7 +46,7 @@ mirv_deathmsg colors border <option> - Control border color of local player.
 mirv_deathmsg colors background <option> - Control background color.
 mirv_deathmsg colors backgroundLocal <option> - Control background color of local player.
 ```
-Where `<option>` it expect color in one of following formats:
+Where `<option>` it expects a color in one of following formats:
 - `default` - use default game color for given element
 - `<0-255> <0-255> <0-255> <0-255>` - color in RGBA format, e.g. `255 0 0 255` is solid red color
 - `<color>` - one of default provided colors, e.g. `red`
