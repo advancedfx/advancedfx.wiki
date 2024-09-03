@@ -7,7 +7,7 @@ Command | Source 1 game support | Purpose
 [[afx_interop\|Source:afx_interop]] | CS:GO | Allows advanced interoperation between the game and own programs (more complex / complete than mirv_pgl) with emphasis on synchronized graphic / drawing related features
 [[mirv_aim\|Source:mirv_aim]] | CS:GO | aiming the camera
 [[mirv_agr\|Source:mirv_agr]] | CS:GO, CS:S, CS:SV34, TF2 | 3D motion data export
-[[mirv_block_commands \|Source:mirv_block_commands ]] | CS:GO | Block commands from being executed (e.g. commands recorded in demos).
+[[mirv_block_commands \|Source:mirv_block_commands ]] | CS:GO, TF2 | Block commands from being executed (e.g. commands recorded in demos).
 [[mirv_calcs\|Source:mirv_calcs]] | CS:GO | Re-usable function snippets mostly for advanced camera control
 [[mirv_cam\|Source:mirv_cam]] | CS:GO + ? | Advanced camera control, mostly with mirv_calcs
 [[mirv_camexport\|Source:mirv_camexport]] | several | old HLAE BVH camera motion data export
