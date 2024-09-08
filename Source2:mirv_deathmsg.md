@@ -5,7 +5,7 @@ This command allows to filter death notifications, control the death notificatio
 * [Differences from CS:GO](#differences-from-csgo-version)
 * [Command list reference](#currently-available-commands)
 * **Examples**
-  * [Change players colors](#change-players-colors)
+  * [Change player colors](#change-player-colors)
   * [Change border and background](#change-border-and-background)
   * [List players](#list-players)
  
@@ -57,7 +57,7 @@ Available default colors:
  
 # Examples
  
-## Change players colors
+## Change player colors
 ```
 mirv_deathmsg colors ct white
 mirv_deathmsg colors t red
