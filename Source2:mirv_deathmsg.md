@@ -5,7 +5,6 @@ This command allows to filter death notifications, control the death notificatio
 * [Differences from CS:GO](#differences-from-csgo-version)
 * [Command list reference](#currently-available-commands)
 * **Examples**
-  * [Disable red border (local player)](#disable-red-border-local-player)
   * [Change player colors](#change-player-colors)
   * [Change border and background](#change-border-and-background)
   * [List players](#list-players)
@@ -57,17 +56,6 @@ Available default colors:
 `red`, `green`, `blue`, `yellow`, `cyan`, `magenta`, `white`, `black`, `90black`, `75black`, `50black`, `25black`, `10black`, `transparent`
  
 # Examples
-
-## Disable red border (local player)
-There are two ways to achieve this (either should work).
-1) Using filters
-```
-mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
-```
-2) Using global setting (provide non existing id).
-```
-mirv_deathmsg localplayer -1
-```
  
 ## Change player colors
 ```
