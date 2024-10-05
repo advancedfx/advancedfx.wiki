@@ -12,6 +12,7 @@ This command allows to filter death notifications and to control the death notif
   * [Highlight multiple players without blocking](#highlight-red-border-only-specific-multiple-players-without-blocking)
   * [Hiding icons](#hiding-icons)
   * [Change attacker's name](#change-attackers-name)
+  * [Disable red border](#disable-red-border-local-player)
   * [More examples](#more-examples)
 * [More options](#more-options)
 * [Selection of players](#selection-of-players)
@@ -92,8 +93,18 @@ For a full list of options, enter `mirv_deathmsg filter add` in the console.
 ```
 mirv_deathmsg filter add attackerMatch=<id> "attackerName=new name"
 ```
-
 Note that you have to put the argument in quotes if you want spaces in the new name.
+
+## Disable red border (local player)
+There are two ways to achieve this (either should work).
+1) Using filters
+```
+mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
+```
+2) Using global setting (provide non existing id).
+```
+mirv_deathmsg localplayer -1
+```
 
 ## More examples
 
