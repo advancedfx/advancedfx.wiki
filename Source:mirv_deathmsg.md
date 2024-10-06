@@ -101,7 +101,7 @@ There are two ways to achieve this (either should work).
 ```
 mirv_deathmsg filter add attackerIsLocal=0 victimIsLocal=0
 ```
-2) Using global setting (provide non existing id).
+2) Using global setting (provide non-existing id).
 ```
 mirv_deathmsg localplayer -1
 ```
