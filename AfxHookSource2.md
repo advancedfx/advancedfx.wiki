@@ -35,4 +35,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 * `-full`/`-fullscreen`: Starts the game in full-screen
 * `-sw`: Starts the game in windowed mode
 
+### Other possible command line options
+* `-afxFixNetCon`: https://github.com/ValveSoftware/csgo-osx-linux/issues/3603#issuecomment-2163695087
+
 See https://developer.valvesoftware.com/wiki/Command_line_options#Source_2_Games for more. 
