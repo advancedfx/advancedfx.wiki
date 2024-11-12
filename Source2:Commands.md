@@ -4,16 +4,16 @@ This page lists most of the HLAE ([[AfxHookSource2]]) console commands for Count
 
 Command | Source 2 game support | Purpose
 --- | --- | ---
-[[mirv_camio\|Source2:mirv_camio]] | CS2 | Camera import / export with FOV.
+[[mirv_camio\|Source2:mirv_camio]] | CS2 | Camera import / export with FOV
 [[mirv_campath\|Source2:mirv_campath]] | CS2 | Camera paths
-[[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick.
+[[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
 [[mirv_deathmsg\|Source2:mirv_deathmsg]] | CS2 | Death notification related features
 [[mirv_fix\|Source2:mirv_fix]] | CS2 | Various game fixes
-[[mirv_fov\|Source2:mirv_fov]] | CS2 | Override Field Of View
+[[mirv_fov\|Source2:mirv_fov]] | CS2 | Override field of view
 [[mirv_input\|Source2:mirv_input]] | CS2 | Override game camera and control
-[[mirv_loadlibrary \|Source2:mirv_loadlibrary ]] | CS2 | Load DLLs.
-[[mirv_noflash\|Source2:mirv_noflash]] | CS2 | Suppress flashbangs
+[[mirv_loadlibrary \|Source2:mirv_loadlibrary ]] | CS2 | Load DLL files
+[[mirv_noflash\|Source2:mirv_noflash]] | CS2 | Suppress flashbang effect
 [[mirv_reshade\|Source2:mirv_reshade]] | CS2 | Control whether ReShade advancedfx plugin will be enabled or not
 [[mirv_script_exec\|Source2:mirv_script_exec]] | CS2 | Execute code in the scripting interface
 [[mirv_script_load\|Source2:mirv_script_load]] | CS2 | Load code from file to execute in the scripting interface
