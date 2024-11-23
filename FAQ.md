@@ -13,6 +13,13 @@
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
+  * **Source** (1) and **Source 2**
+    * **Frequently Asked Questions**
+      * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
+      * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
+      * [Why does my campath make sharp turns or fly through walls?](#why-does-my-campath-make-sharp-turns-or-fly-through-walls)
+      * [Why doesn't the fov change on my campaths?](#why-doesnt-the-fov-change-on-my-campaths)
+      * [Why do I only see floating arms?](#why-do-i-only-see-floating-arms)
   * **Source** (1)
     * [New user](#new-user)
     * **Frequently Asked Questions**
@@ -20,14 +27,9 @@
       * [How to remove flashes, smokes, or black molotov smoke?](#how-to-remove-flashes-smokes-or-black-molotov-smoke)
       * [Why can't I exec afx/wh or afx/updateWorkaround?](#why-cant-i-exec-afxwh-or-afxupdateworkaround)
       * [Why is my matte stream black?](#why-is-my-matte-stream-black)
-      * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
       * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
-      * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
-      * [Why does my campath make sharp turns or fly through walls?](#why-does-my-campath-make-sharp-turns-or-fly-through-walls)
-      * [Why doesn't the fov change on my campaths?](#why-doesnt-the-fov-change-on-my-campaths)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
       * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
-      * [Why do I only see floating arms?](#why-do-i-only-see-floating-arms)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
     * [HLAE command list for the Source engine](#sourcecommands)
     * [Tutorials](#tutorials)
@@ -174,6 +176,35 @@ Please try to add an exception for HLAE / temporarily disable or uninstall the a
 
 # Game (engine) specific problems
 
+# Source (1) and Source 2 engines
+
+## Is fov_cs_debug bugged with scopes?
+
+Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
+
+## How to make a campath?
+
+See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow examples|Source:mirv_campath#workflow-examples]] listed there.)
+
+## Why does my campath make sharp turns or fly through walls?
+
+You may have pushed the interpolation beyond its limits. Here are a few tips and tricks:
+* Use `mirv_campath draw enabled 1` to see a visual representation of the path
+* Create the keyframes in slowmotion rather than pausing the demo
+* Add more time between the keyframes, ideally a minimum of 1-2 seconds
+* If several keyframes are close to each other, try removing one of them
+* Adjust the position of the keyframe(s) slightly to see if it changes the curve(s)
+* The campath system is not ideal for sudden changes, such as switching directions or positions too quickly
+* As a last resort you could set the [[interpolation to linear|Source:mirv_campath#3-campath-with-only-2-keyframes-requires-linear-interpolation]], but that will disable the smooth movements
+
+## Why doesn't the fov change on my campaths?
+
+If `mirv_fov` is set to a value, it will override the campath fov values. Use `mirv_fov default` before playing the campath.
+
+## Why do I only see floating arms?
+
+You may have used `mirv_input camera` while spectating a player's point of view. Enter `spec_mode 6` to get the player back.
+
 # Source (1) engine
 
 ## New user
@@ -199,35 +230,12 @@ See the [[Tutorials#beginners-section]].
 
 See the question / answer above (special characters in the file path)
 
-## Is fov_cs_debug bugged with scopes?
-
-Use `mirv_fov` instead to adjust the fov and `mirv_fov handleZoom enabled 1` to fix scopes.
-
 ## Can I change weapon skins to their default skin?
 
 1. `mirv_cvar_unhide_all`
 2. `cl_custom_material_override 0`
 
 **Note:** If custom glove skins are present, those will turn black or glossy which is possibly a bug.
-
-## How to make a campath?
-
-See [[mirv_campath|Source:mirv_campath]] (there are also a few [[workflow examples|Source:mirv_campath#workflow-examples]] listed there.)
-
-## Why does my campath make sharp turns or fly through walls?
-
-You may have pushed the interpolation beyond its limits. Here are a few tips and tricks:
-* Use `mirv_campath draw enabled 1` to see a visual representation of the path
-* Create the keyframes in slowmotion rather than pausing the demo
-* Add more time between the keyframes, ideally a minimum of 1-2 seconds
-* If several keyframes are close to each other, try removing one of them
-* Adjust the position of the keyframe(s) slightly to see if it changes the curve(s)
-* The campath system is not ideal for sudden changes, such as switching directions or positions too quickly
-* As a last resort you could set the [[interpolation to linear|Source:mirv_campath#3-campath-with-only-2-keyframes-requires-linear-interpolation]], but that will disable the smooth movements
-
-## Why doesn't the fov change on my campaths?
-
-If `mirv_fov` is set to a value, it will override the campath fov values. Use `mirv_fov default` before playing the campath.
 
 ## How to record the viewmodel only on a matte stream?
 
@@ -236,10 +244,6 @@ See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 ## How to do a static gun camera?
 
 You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
-
-## Why do I only see floating arms?
-
-You may have used `mirv_input camera` while spectating a player's point of view. Enter `spec_mode 6` to get the player back.
 
 ## Why do firstperson sounds not follow the player?
 
