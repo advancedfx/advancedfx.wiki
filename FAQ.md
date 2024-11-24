@@ -152,6 +152,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * The path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * Make sure the game .exe is **not** running as admin
 * `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version, or by a recent game update if the latest version still gives this error (in which case you would have to wait for a new HLAE update to be released)
+* `AFXERROR: Failed writing image` usually appears in the console if you are trying to record using FFmpeg, then it has not been installed correctly. Scrolling up above those error messages there will usually be a more specific error. Sometimes it can also be related to using an incorrect `host_framerate` value, usually 0. See [What is FFmpeg?](#what-is-ffmpeg) for more information.
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
