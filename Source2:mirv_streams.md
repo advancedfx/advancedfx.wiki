@@ -29,7 +29,7 @@ Choose how many FPS that you want to record as. If using a sampler, this will be
 **Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
 
 ## Make a recording preset (Optional)
-_[!] Make sure FFmpeg is installed properly if you want to use that; using the HLAE installer gives you an option to install it along HLAE, or if you are using the .zip version then you need to follow the instructions found in the ffmpeg sub-folder in the HLAE folder._
+_[!] Make sure FFmpeg is installed properly if you want to use that; using the HLAE installer gives you an option to install it along HLAE, or if you are using the .zip version of HLAE then you need to follow the instructions found in the ffmpeg sub-folder in the HLAE folder._
 
 * **FFmpeg**: `mirv_streams settings add ffmpeg FFmpegPresetName "enter codec/ffmpeg parameters here"`
 
@@ -71,3 +71,5 @@ Other available (built-in) example presets (these cannot be modified):
 Once you have [applied](#set-the-fps) the [neccessary](#enable-the-feature) settings, you can start (and stop) recording:
 
 `mirv_streams record start` / `mirv_streams record end`
+
+_[!] If the console is getting spammed with `AFXERROR: Failed writing image ...` then it's likely you [haven't installed or extracted FFmpeg](#make-a-recording-preset-optional) properly. Above those errors there will usually be a more specific error._
