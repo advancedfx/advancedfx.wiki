@@ -29,7 +29,7 @@ Choose how many FPS that you want to record as. If using a sampler, this will be
 **Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
 
 ## Make a recording preset (Optional)
-_[!] Make sure FFmpeg is installed properly if you want to use that; using the HLAE installer gives you an option to install it along HLAE, or if you are using the .zip version of HLAE then you need to follow the instructions found in the ffmpeg sub-folder in the HLAE folder._
+_[!] Make sure FFmpeg is installed properly if you want to use that; using the HLAE installer gives you an option to install it along HLAE, or if you are using the .zip version then you need to follow the instructions found in the ffmpeg sub-folder in the HLAE folder. You have installed/extracted it correctly if ffmpeg.exe exists in the ffmpeg\bin folder._
 
 * **FFmpeg**: `mirv_streams settings add ffmpeg FFmpegPresetName "enter codec/ffmpeg parameters here"`
 
