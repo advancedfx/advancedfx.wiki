@@ -52,7 +52,7 @@ Then use the sampler preset name as the recording preset (see below).
 
 Other available (built-in) example presets (these cannot be modified):
 * `afxClassic` // tga image sequence
-* `afxFfmpeg` // normal quality, low file size .mp4
+* `afxFfmpeg` // average quality, low file size .mp4
 * `afxFfmpegHuffyuv` // lossless, higher file size .avi (requires Huffyuv to be installed)
 * `afxFfmpegLosslessBest` // lossless, high file size .mp4
 * `afxFfmpegLosslessFast` // lossless, higher file size .mp4
