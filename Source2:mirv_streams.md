@@ -72,4 +72,4 @@ Once you have [applied](#set-the-fps) the [neccessary](#enable-the-feature) sett
 
 `mirv_streams record start` / `mirv_streams record end`
 
-_[!] If the console is getting spammed with `AFXERROR: Failed writing image ...` then it's likely you [haven't installed or extracted FFmpeg](#make-a-recording-preset-optional) properly. Above those errors there will usually be a more specific error._
+_[!] If the console is getting spammed with `AFXERROR: Failed writing image ...` then it's likely you [haven't installed or extracted FFmpeg](#create-a-recording-preset-optional) properly. Above those errors there will usually be a more specific error._
