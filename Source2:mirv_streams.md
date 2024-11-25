@@ -4,7 +4,7 @@ Information on how to set up and access the screen recording feature.
 * [Enable the feature](#enable-the-feature)
 * [Set the FPS](#set-the-fps)
 * [Set the file path](#set-the-file-path-optional)
-* [Make a recording preset](#make-a-recording-preset-optional)
+* [Create a recording preset](#Create-a-recording-preset-optional)
 * [Recording preset to use](#recording-preset-to-use-optional)
 * [Record sound](#record-sound-optional)
 * [Start and stop recording](#start-and-stop-recording-respectively)
@@ -28,7 +28,7 @@ Choose how many FPS that you want to record as. If using a sampler, this will be
 
 **Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
 
-## Make a recording preset (Optional)
+## Create a recording preset (Optional)
 _[!] Make sure FFmpeg is installed properly if you want to use that; using the HLAE installer gives you an option to install it along HLAE, or if you are using the .zip version then you need to follow the instructions found in the ffmpeg sub-folder in the HLAE folder. You have installed/extracted it correctly if ffmpeg.exe exists in the ffmpeg\bin folder._
 
 * **FFmpeg**: `mirv_streams settings add ffmpeg FFmpegPresetName "enter codec/ffmpeg parameters here"`
@@ -38,7 +38,7 @@ The FFmpeg parameters are too complicated to go through as the possibilities are
 
 * **Sampler**: `mirv_streams settings add sampler SamplerPresetName`
 
-After making a sampler, enter `mirv_streams settings edit SamplerPresetName` to get a list of options.<br>
+After creating a sampler, enter `mirv_streams settings edit SamplerPresetName` to get a list of options.<br>
 For example, the FPS setting will set the export FPS, while the [record fps](#set-the-fps) will be used as input FPS.
 
 When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler settings, like this:<br>
