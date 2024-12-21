@@ -9,7 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
-  * [Common error codes with possible solutions](#common-error-codes-with-possible-solutions)
+  * [Common errors with possible solutions](#common-errors-with-possible-solutions)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
 * **Game (engine) specific problems**
@@ -31,7 +31,7 @@
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
-  * **Source** (1) and **Source 2**
+  * **Source** (1) **and Source 2**
     * **Frequently Asked Questions**
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
       * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
@@ -128,7 +128,7 @@ A few factors to consider:
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
 
-## Common error codes with possible solutions
+## Common errors with possible solutions
 
 * **12**
   * Try moving the HLAE folder closer to the root, if using the .zip version (e.g. C:\HLAE)
@@ -153,6 +153,11 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * Make sure the game .exe is **not** running as admin
 * `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version, or by a recent game update if the latest version still gives this error (in which case you would have to wait for a new HLAE update to be released)
 * `AFXERROR: Failed writing image` usually appears in the console if you are trying to record using FFmpeg, then it has not been installed correctly. Scrolling up above those error messages there will usually be a more specific error. Sometimes it can also be related to using an incorrect `host_framerate` value, usually 0. See [What is FFmpeg?](#what-is-ffmpeg) for more information.
+* `Error: Failed to create directories`
+  * HLAE may be lacking permission to the path you are trying to record to
+  * Avoid trying to record to an external drive (if you must, you may need to edit permission settings)
+  * Make sure you have entered a correct path format, e.g. `"C:\example\folder"`
+  * Ideally don't put any backslashes (`\`) at the end of the path
 
 ## The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook (I see no message in the console)
 
