@@ -151,8 +151,16 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * The file extension in the path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * The path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * Make sure the game .exe is **not** running as admin
-* `Problem in C:\source\advancedfx\[...]` is usually caused by an outdated HLAE version, or by a recent game update if the latest version still gives this error (in which case you would have to wait for a new HLAE update to be released)
-* `AFXERROR: Failed writing image` usually appears in the console if you are trying to record using FFmpeg, then it has not been installed correctly. Scrolling up above those error messages there will usually be a more specific error. Sometimes it can also be related to using an incorrect `host_framerate` value, usually 0. See [What is FFmpeg?](#what-is-ffmpeg) for more information.
+* `Problem in C:\source\advancedfx\[...]`
+  * Outdated HLAE version
+  * A recent game update broke the latest HLAE version
+  * If using an old game version, you may need to use an appropriate HLAE version
+* `AFXERROR: COutFFMPEGVideoStream: :COutFFMPEGVideoStream: CreateProcessW`
+  * FFmpeg is not installed properly. See [What is FFmpeg?](#what-is-ffmpeg) for more information
+* `AFXERROR: Failed writing image`
+  * FFmpeg may not be installed properly. See [What is FFmpeg?](#what-is-ffmpeg) for more information
+  * Scrolling up above those error messages there will usually be a more specific error
+  * Incorrect `host_framerate` value, it needs to be above `0` in some games
 * `Error: Failed to create directories`
   * HLAE may be lacking permission to the path you are trying to record to
   * Avoid trying to record to an external drive (if you must, you may need to edit permission settings)
