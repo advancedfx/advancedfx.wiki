@@ -7,6 +7,7 @@ Command | Source 2 game support | Purpose
 [[mirv_camio\|Source2:mirv_camio]] | CS2 | Camera import / export with FOV
 [[mirv_campath\|Source2:mirv_campath]] | CS2 | Camera paths
 [[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick
+[[mirv_colors\|Source2:mirv_colors]] | CS2 | Controls some game element colors
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
 [[mirv_deathmsg\|Source2:mirv_deathmsg]] | CS2 | Death notification related features
 [[mirv_fix\|Source2:mirv_fix]] | CS2 | Various game fixes
