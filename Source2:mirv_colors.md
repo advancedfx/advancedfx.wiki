@@ -1,8 +1,8 @@
 This command allows to set colors of certain game elements.
 
-## Not released yet
+## HLAE version pre-release
 
-Will be released soon with HLAE 2.178.0
+Requires the HLAE 2.178.0 pre-release or newer.
 
 ## Supported Games
 
