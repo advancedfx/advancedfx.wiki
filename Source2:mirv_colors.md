@@ -1,9 +1,5 @@
 This command allows to set colors of certain game elements.
 
-## HLAE version pre-release
-
-Requires the HLAE 2.178.0 pre-release or newer.
-
 ## Supported Games
 
 Only Counter-Strike 2 is supported.
