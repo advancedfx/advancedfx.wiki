@@ -52,9 +52,3 @@ When [[sampling|GoldSrc:Sampling System]] is enabled, HLAE will internally linea
 
 * [[GoldSrc:Commands]] for related debug commands
 * [[GoldSrc:Matte Effects]] for a manual entry about streams, matte and depthdump
-
-# External links
-
-* [Andre Kramer - After Effects Depth of Field](http://library.creativecow.net/articles/kramer_andrew/dof.php) - you can use the depth stream in place of the gradient in this tutorial (you don't need to pre-compose then).
-* [msthavoc - HLAE Cam 2 AE Tutorial](http://www.youtube.com/view_play_list?p=CE8192FD6342179D) - in part 3 the tutorial covers how to use depth for masking
-* (German) [msthavoc - Tiefenunsch&auml;rfe in CS mit Sony Vegas Tutorial](http://www.youtube.com/view_play_list?p=FF93E4E6717D0377)
