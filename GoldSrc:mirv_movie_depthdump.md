@@ -56,7 +56,7 @@ When [[sampling|GoldSrc:Sampling System]] is enabled, HLAE will internally linea
 # External links
 
 * **Andre Kramer - After Effects Depth of Field**  
-  https://www.youtube.com/watch?v=wgv8rYmf5RM
+  https://www.youtube.com/watch?v=wgv8rYmf5RM  
   You can use the depth stream in place of the gradient in this tutorial (you don't need to pre-compose then)
 * **msthavoc - HLAE Cam 2 AE Tutorial**  
   https://www.youtube.com/watch?v=PW3arUaRpQ8&list=PLCE8192FD6342179D  
