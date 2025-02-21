@@ -118,7 +118,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the cstrike.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Source</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame css -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -148,7 +148,7 @@ Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Cu
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the dod.exe in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
-* CommandLine: <code><nowiki>-steam -insecure +sv_lan 1 -force32bit -window -console</nowiki></code>
+* CommandLine: <code><nowiki>-steam -insecure +sv_lan 1 -force32bit -afxGame dod -window -console</nowiki></code>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -193,7 +193,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2mp.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -w 1280 -h 720 -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame hl2mp -window -w 1280 -h 720 -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -242,7 +242,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame tf -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
