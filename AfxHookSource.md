@@ -118,7 +118,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the cstrike.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Source</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame css -window -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -193,7 +193,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2mp.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame hl2mp -window -w 1280 -h 720 -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -w 1280 -h 720 -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
@@ -242,7 +242,7 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -afxGame tf -window -console</tt>
+* CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
