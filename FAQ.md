@@ -9,6 +9,7 @@
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
 * **General problems**
   * [Error when starting HLAE.exe](#error-when-starting-hlaeexe)
+  * [HlaeCore.msi cannot be found](#hlaecoremsi-cannot-be-found)
   * [Common error codes with possible solutions](#common-error-codes-with-possible-solutions)
   * [Common recording errors](#common-recording-errors)
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
@@ -128,6 +129,14 @@ A few factors to consider:
 ## Error when starting HLAE.exe
 
 If you are using the portable/zip version of HLAE, make sure to extract the archive contents and then run HLAE.exe. Trying to launch HLAE.exe without decompressing the archive will not work.
+
+## HlaeCore.msi cannot be found
+
+This is related to the HLAE_Setup.exe / [installer version](#how-to-install--uninstall-hlae) of HLAE. Under some circumstances the setup cannot find HlaeCore.msi, most likely because Windows Defender or anti-virus software flagged the file as malicious and quarantined or deleted it.
+
+To fix this, you will need to repair the install by using the HLAE_Setup.exe from the **same** version you were using previously. In the warning with HlaeCore.msi there should be a version number included. That is the version you will need to use. If you cannot find the version number, try checking the app list of installed programs. You can find the older versions [here](https://github.com/advancedfx/advancedfx/releases).
+
+You may need to add an exception to Windows Defender or the anti-virus software you use, or allow the file to run if it's being flagged.
 
 ## Common error codes with possible solutions
 
