@@ -2,7 +2,7 @@ Allows to block commands recorded in demos for example, but can also be used to 
 
 ## Supported Games
 
-Only Counter-Strike: Global Offensive is supported.
+Only Counter-Strike: Global Offensive is fully supported. Team Fortress 2 has partial support.
 
 # Usage
 
@@ -11,7 +11,7 @@ Only Counter-Strike: Global Offensive is supported.
 ### What do the values mean?
 
 * 0 = Engine code
-* 1 = Engine interface "ClientCommand"
+* 1 = Engine interface "ClientCommand" // TF2 only supports this value
 * 2 = User input
 * 3 = Net client (client.dll)
 * 4 = Net server (server.dll)
