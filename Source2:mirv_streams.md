@@ -80,7 +80,10 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 ### Example: recording a depth and before Panorama UI captured normal stream
 
 ```
-mirv_streams add depth d; mirv_streams add normal n; mirv_streams edit n capture beforeUi; mirv_streams settings edit afxDefault settings afxFfmpegYuv420p
+mirv_streams add depth d
+mirv_streams add normal n
+mirv_streams edit n capture beforeUi
+mirv_streams settings edit afxDefault settings afxFfmpegYuv420p
 ...
 host_framerate 30; demo_resume; mirv_streams record start
 ...
@@ -92,7 +95,8 @@ mirv_streams record end; demo_pause; host_framerate 0
 ```
 mirv_streams add depth exr
 mirv_streams edit exr depthMode linear // alternatively use pyramidalLinear for not using spherical correction
-mirv_streams edit exr depthVal 0; mirv_streams edit exr depthValMax 0 // when both are 0 HLAE uses the game live used values as the absolute output value, alternatively use e.g. 7 for depthVal and 4200 for depthValMax
+mirv_streams edit exr depthVal 0
+mirv_streams edit exr depthValMax 0 // when both depthVal and depthValMax are 0, HLAE uses the game live used values as the absolute output value, alternatively use e.g. 7 for depthVal and 4200 for depthValMax
 mirv_streams edit exr depthChannels gray
 mirv_streams edit exr captureType depthF
 mirv_streams edit exr settings afxClassic
