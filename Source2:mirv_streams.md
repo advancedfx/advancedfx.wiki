@@ -77,7 +77,7 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 
 ## Multiple streams
 
-### Example: recording a depth and Panorama UI captured normal stream
+### Example: recording a depth and before Panorama UI captured normal stream
 
 ```
 mirv_streams add depth d; mirv_streams add normal n; mirv_streams edit n capture beforeUi; mirv_streams settings edit afxDefault settings afxFfmpegYuv420p
