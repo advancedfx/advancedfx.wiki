@@ -20,7 +20,7 @@ Command | Source 2 game support | Purpose
 [[mirv_script_exec\|Source2:mirv_script_exec]] | CS2 | Execute code in the scripting interface
 [[mirv_script_load\|Source2:mirv_script_load]] | CS2 | Load code from file to execute in the scripting interface
 [[mirv_skip\|Source2:mirv_skip]] | CS2 | Adjust the demo time with more precision
-[[mirv_streams\|Source2:mirv_streams]] | CS2 | Screen recording which also supports FFmpeg
+[[mirv_streams\|Source2:mirv_streams]] | CS2 | Recording which also supports FFmpeg
 [[mirv_viewmodel\|Source2:mirv_viewmodel]] | CS2 | Adjust the viewmodel position and behavior
 
 # Built in command help / navigation
