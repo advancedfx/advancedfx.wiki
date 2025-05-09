@@ -95,6 +95,10 @@ https://handbrake.fr/
 A powerful, free design tool
 https://inkscape.org/
 
+### Kdenlive
+Free and Open Source Video Editor
+https://kdenlive.org/
+
 #### LibreOffice
 LibreOffice is a free and powerful office suite, and a successor to OpenOffice.org (commonly known as OpenOffice).
 https://www.libreoffice.org/
