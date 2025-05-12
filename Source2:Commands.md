@@ -9,7 +9,7 @@ Command | Source 2 game support | Purpose
 [[mirv_cmd\|Source2:mirv_cmd]] | CS2 | Execute commands on a specific time or tick
 [[mirv_colors\|Source2:mirv_colors]] | CS2 | Controls some game element colors
 [[mirv_cvar_unhide_all\|Source2:mirv_cvar_unhide_all]] | CS2 | Make hidden console commands and variables accessible
-[[mirv_cvar_unlock_sv_cheats\|Source2:mirv_cvar_unlock_sv_cheats]] | CS2 | Unlocks sv_cheats protection as much as possible.
+[[mirv_cvar_unlock_sv_cheats\|Source2:mirv_cvar_unlock_sv_cheats]] | CS2 | Unlocks client-side sv_cheats protection as much as possible.
 [[mirv_deathmsg\|Source2:mirv_deathmsg]] | CS2 | Death notification related features
 [[mirv_endofmatch\|Source2:mirv_endofmatch]] | CS2 | Disable end of match/demo overlay scene
 [[mirv_fix\|Source2:mirv_fix]] | CS2 | Various game fixes
