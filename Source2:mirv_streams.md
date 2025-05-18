@@ -35,7 +35,7 @@ _[!] Make sure FFmpeg is installed properly if you want to use that; using the H
 * **FFmpeg**: `mirv_streams settings add ffmpeg FFmpegPresetName "enter codec/ffmpeg parameters here"`
 
 The FFmpeg parameters are too complicated to go through as the possibilities are nearly endless.<br>
-[See this example config](https://github.com/Purple-CSGO/CSGO-Config-Presets/blob/En-US/ffmpeg.cfg) with a few of those possibilities.
+[See this example config](https://github.com/Purple-CSGO/CS2-Config-Presets/blob/en/ffmpeg.cfg) with a few of those possibilities.
 
 * **Sampler**: `mirv_streams settings add sampler SamplerPresetName`
 
