@@ -1,16 +1,16 @@
 Information on how to set up and access the screen recording feature. The previous stream system from CS:GO is also available in a more primitive form, see [multiple streams](#multiple-streams).
 
 * [Supported games](#supported-games)
-* [Enable the feature](#enable-the-feature)
-* [Set the FPS](#set-the-fps)
-* [Set the file path](#set-the-file-path-optional)
-* [Create a recording preset](#Create-a-recording-preset-optional)
-* [Recording preset to use](#recording-preset-to-use-optional)
-* [Record sound](#record-sound-optional)
-* [Start and stop recording](#start-and-stop-recording-respectively)
+  * [Enable the feature](#enable-the-feature)
+  * [Set the FPS](#set-the-fps)
+  * [Set the file path](#set-the-file-path-optional)
+  * [Create a recording preset](#Create-a-recording-preset-optional)
+  * [Recording preset to use](#recording-preset-to-use-optional)
+  * [Record sound](#record-sound-optional)
+  * [Start and stop recording](#start-and-stop-recording-respectively)
 * [Multiple streams](#multiple-streams)
 
-# Supported Games
+# Supported games
 
 Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams]].
 
@@ -75,7 +75,7 @@ Once you have [applied](#set-the-fps) the [neccessary](#enable-the-feature) sett
 
 _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...` then it's likely you [haven't installed or extracted FFmpeg](#create-a-recording-preset-optional) properly. Above those errors there will usually be a more specific error._
 
-## Multiple streams
+# Multiple streams
 
 This section is separate from the *record screen* feature seen above, but streams can used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a *record screen* output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
 
