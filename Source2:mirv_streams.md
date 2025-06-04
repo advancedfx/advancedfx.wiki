@@ -85,7 +85,7 @@ This section is separate from the *record screen* feature seen above, but stream
 mirv_streams add depth d
 mirv_streams add normal n
 mirv_streams edit n capture beforeUi
-mirv_streams settings edit afxDefault settings afxFfmpegYuv420p
+mirv_streams settings edit afxDefault settings afxFfmpegYuv420p // afxDefault affects all streams, but changing a specific stream's settings will ignore the afxDefault so you can record in multiple different outputs
 ...
 host_framerate 300; demo_resume; mirv_streams record start
 ...
