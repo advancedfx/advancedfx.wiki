@@ -1,4 +1,4 @@
-Information on how to set up and access the screen recording feature.
+Information on how to set up and access the screen recording feature. The previous stream system from CS:GO is also available in a more primitive form, see [multiple streams](#multiple-streams).
 
 * [Supported games](#supported-games)
 * [Enable the feature](#enable-the-feature)
@@ -87,7 +87,7 @@ mirv_streams add normal n
 mirv_streams edit n capture beforeUi
 mirv_streams settings edit afxDefault settings afxFfmpegYuv420p
 ...
-host_framerate 30; demo_resume; mirv_streams record start
+host_framerate 300; demo_resume; mirv_streams record start
 ...
 mirv_streams record end; demo_pause; host_framerate 0
 ```
