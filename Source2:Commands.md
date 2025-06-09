@@ -17,7 +17,7 @@ Command | Source 2 game support | Purpose
 [[mirv_input\|Source2:mirv_input]] | CS2 | Override game camera and control
 [[mirv_loadlibrary \|Source2:mirv_loadlibrary ]] | CS2 | Load DLL files
 [[mirv_noflash\|Source2:mirv_noflash]] | CS2 | Suppress flashbang effect
-[[mirv_replace_name\|Source2:mirv_replace_name]] | CS2 | Change names of players in all parts of the HUD
+[[mirv_replace_name\|Source2:mirv_replace_name]] | CS2 | Change names of players in most parts of the HUD
 [[mirv_reshade\|Source2:mirv_reshade]] | CS2 | Control whether ReShade advancedfx plugin will be enabled or not
 [[mirv_script_exec\|Source2:mirv_script_exec]] | CS2 | Execute code in the scripting interface
 [[mirv_script_load\|Source2:mirv_script_load]] | CS2 | Load code from file to execute in the scripting interface
