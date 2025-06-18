@@ -26,6 +26,7 @@ This article is focused on Source engine, for GoldSrc additionally see [[GoldSrc
 * Counter-Strike: Source
 * Counter-Strike: Source v34
 * Team Fortress 2
+* Garry's Mod
 
 # What does it do?
 
@@ -54,7 +55,7 @@ mirv_streams record agr recordPlayerCameras -1|0|<PlayerIndex> - should be used 
 mirv_streams record agr recordViewmodels -1|0|<PlayerIndex> - should be used in freecam view
 ```
 
-## CS:GO, CS:S, CS:S v34, TF2
+## CS:GO, CS:S, CS:S v34, TF2, GMod
 ```
 host_timescale 0 
 host_framerate 30
@@ -83,8 +84,6 @@ In order to import an AGR file to [Blender](https://www.blender.org), you have t
 Requires Blender 2.8 or later:
 - [AFX-Blender-Scripts](https://github.com/advancedfx/afx-blender-scripts/releases/)
 - [Blender Source Tools](http://steamreview.org/BlenderSourceTools)
-or
-- [Blender Source Tools 3.1.1 AGR Edition](https://github.com/Devostated/BlenderSourceTools/releases/) - Disables collection creation for cleaner project files.
 
 # Example (CSGO)
 
