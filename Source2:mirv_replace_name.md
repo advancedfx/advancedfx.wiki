@@ -1,4 +1,4 @@
-This can replace the names of players in some parts of the HUD, such as the killfeed and [...?]
+This can replace the names of players in some parts of the HUD, unfortunately not everything though, see [[this post|https://github.com/advancedfx/advancedfx/issues/1063#issuecomment-2989102250]] for more information.
 
 # Supported Games
 
