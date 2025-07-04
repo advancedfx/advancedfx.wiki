@@ -25,3 +25,8 @@ Gets or sets options on the given stream:
 ```
 mirv_movie_ffmpeg main|mainRight|world|worldRight|entity|entityRight|depthMain|depthMainRight|depthWorld|depthWorldRight|hudColor|hudAlpha|debug options <sOptions>
 ```
+
+**In short**, if you'd want to simply record everything with FFmpeg:
+
+`mirv_movie_ffmpeg all enabled 1`<br>
+`mirv_movie_ffmpeg all options "-c:v rawvideo {QUOTE}{AFX_STREAM_PATH}\video.avi{QUOTE}"` // Example settings for uncompressed .avi, you can find more examples in [[this config|https://github.com/Purple-CSGO/CSGO-Config-Presets/blob/En-US/ffmpeg.cfg]].
