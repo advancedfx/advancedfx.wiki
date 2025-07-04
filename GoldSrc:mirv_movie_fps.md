@@ -5,8 +5,6 @@
 
 Specifies the FPS to export the recorded footage at.
 
-The tested maximum is 1000 fps.
-
 # See also
 
 * [[GoldSrc:Commands]]
