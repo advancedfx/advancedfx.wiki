@@ -20,7 +20,7 @@ This command allows to filter death notifications and to control the death notif
 
 # Supported Games
 
-Counter-Strike: Global Offensive. For Counter-Strike 2, see [Source2:mirv_deathmsg](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_deathmsg); most things on this page should work in CS2, except `mirv_listentities`.
+Counter-Strike: Global Offensive. For Counter-Strike 2, see [Source2:mirv_deathmsg](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_deathmsg); most things on this page should work in CS2, except `mirv_deathmsg fake` and `mirv_listentities`.
 
 
 # Script by Chet Jong
