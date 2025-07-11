@@ -44,7 +44,7 @@ List of optionally available script snippet commands:
 
 Optional script command | Source 2 game support | Purpose
 --- | --- | ---
-mirv_script_aim | CS2 | Somewhat mimics old mirv_aim commands and can aim atentities by index or static points.
+mirv_script_aim | CS2 | Somewhat mimics old mirv_aim commands and can aim at entities by index or static points.
 mirv_script_fov | CS2 | Just use mirv_fov instead actually, maybe we should remove this one :-)
 mirv_script_point | CS2 | Allows using mirv_campath keyframes as reference and applying them to mirv_input (including approximate time).
 mirv_script_voice | CS2 | Easier frontend to tv_listen_voice_indices / tv_listen_voice_indices_h. (Allows selecting which players voices can be heard in case they are present in a demo (e.g. FaceIT demos.))
