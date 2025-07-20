@@ -1,7 +1,7 @@
 Information on how to set up and access the screen recording feature. The previous stream system from CS:GO is also available in a more primitive form, see [multiple streams](#multiple-streams).
 
 * [Supported games](#supported-games)
-  * [Enable the feature](#enable-the-feature)
+  * [Enable screen recording](#enable-screen-recording)
   * [Set the FPS](#set-the-fps)
   * [Set the file path](#set-the-file-path-optional)
   * [Create a recording preset](#Create-a-recording-preset-optional)
@@ -14,7 +14,7 @@ Information on how to set up and access the screen recording feature. The previo
 
 Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams]].
 
-## Enable the feature
+## Enable screen recording
 `mirv_streams record screen enabled 1`
 
 **Note**: Disabled (0) by default.
@@ -69,7 +69,7 @@ Other available (built-in) example presets (these cannot be modified):
 **Note**: Enabled by default. HLAE records the audio through the startmovie function.
 
 ## Start and stop recording respectively
-Once you have [applied](#set-the-fps) the [neccessary](#enable-the-feature) settings, you can start (and stop) recording:
+Once you have [applied](#set-the-fps) the [neccessary](#enable-screen-recording) settings, you can start (and stop) recording:
 
 `mirv_streams record start` / `mirv_streams record end`
 
@@ -77,7 +77,7 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 
 # Multiple streams
 
-This section is separate from the *record screen* feature seen above, but streams can used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a *record screen* output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
+This section is separate from the screen recording feature seen above, but streams can used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
 
 ### Example: recording a depth and before Panorama UI captured normal stream
 
