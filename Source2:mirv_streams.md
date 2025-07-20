@@ -77,7 +77,7 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 
 # Multiple streams
 
-This section is separate from the screen recording feature seen above, but streams can used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
+This section is separate from the screen recording feature seen above, but streams can be used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
 
 ### Example: recording a depth and before Panorama UI captured normal stream
 
