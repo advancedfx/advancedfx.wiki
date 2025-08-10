@@ -31,6 +31,6 @@ Also the connection between the movie-making community and the MDT team grew clo
 
 In March 2008 the project changed its public name to Half-Life Advanced Effects (HLAE) in order to reflect the changes in the past and to express the targets for the future.
 
-In September 2008 the HLAE team obtained the domain [advancedfx.org](http://advancedfx.org/) in order to get the project more organized and centralized.
+In September 2008 the HLAE team obtained the domain [advancedfx.org](http://advancedfx.org/) in order to get the project more organized and centralized. (As of July 2025, traffic is now re-directed to the [github repository](https://github.com/advancedfx/advancedfx) instead.)
 
-Along with the CS 1.6 player base, the GoldSrc-based movie-making scene saw a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 the primary development was focused on adding new features to CS:GO, and HLAE kept supporting CS:GO until the game was replaced by CS2.
+Along with the CS 1.6 player base, the GoldSrc-based movie-making scene saw a decline in popularity in the late 2000s. The HLAE project started supporting CS:S with limited camera motion data features in late 2009, and CS:GO later on in 2013. In late 2014 the primary development was focused on adding new features to CS:GO, and HLAE kept supporting CS:GO until the game was eventually replaced by CS2. HLAE still works with the `csgo_legacy` build today.
