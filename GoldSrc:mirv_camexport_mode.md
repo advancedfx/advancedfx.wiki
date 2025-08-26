@@ -2,7 +2,7 @@
 
 * **Default:** 0
 
-On the advancedfx.org download page you can find several plugins / scripts that assist you with importing in 3ds Max, Cinema4D and so on.
+[In the related tools download page](https://github.com/advancedfx/advancedfx/blob/main/related-tools.md#hlae-camera-motion-data-old) you can find several plugins / scripts that assist you with importing in 3ds Max, Cinema4D and so on.
 
 The file will contain a skeleton with only one single bone.
 The bone origin (head) is the view origin and the bone's end site (tip) points 1 Unit into the forward direction.
