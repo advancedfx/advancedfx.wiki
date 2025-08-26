@@ -2,7 +2,7 @@
 
 # Download
 
-The download is in the tools section on the download page of the official HLAE web site: http://advancedfx.org/
+https://github.com/advancedfx/advancedfx/blob/main/related-tools.md#hlae-camera-motion-data-old
 
 
 # About
