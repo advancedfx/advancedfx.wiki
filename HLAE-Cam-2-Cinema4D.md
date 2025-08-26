@@ -3,7 +3,7 @@ HLAE Cam 2 Cinema4D Import dialog screenshot:<br />
 
 # Download
 
-You can retrive the latest HLAE Cam 2 Cinema4D Version from the tool section on the HLAE download page on  http://advancedfx.org
+You can retrive the latest HLAE Cam 2 Cinema4D Version [here](https://github.com/advancedfx/advancedfx/blob/main/related-tools.md#hlae-camera-motion-data-old).
 
 
 # About
@@ -17,18 +17,6 @@ The plugin is written in C4D's Scripting Language C.O.F.F.E.E.
 It is developed and maintained by msthavoc
 
 **Note: The current version(1.0) only works with Cinema 4D R10.**
-
-# History
-
-18th october 2007 MDT gets the function mirv_movie_export_cammotion 0|1
-
-21h october 2007 MDT BVH 2 Cinema4D R10 Expression was published [download](http://mst-gaming.de/index.php?site=files&file=158)
-
-1st february 2008 MDT BVH 2 Cinema4D R9 Expression was published [download](http://mst-gaming.de/index.php?site=files&file=159)
-
-19th june 2008 hlcam2c4d was published (current version 1.0)
-
-Then current version is 1.0, developed for Cinema 4D R10.
 
 # Manual
 
