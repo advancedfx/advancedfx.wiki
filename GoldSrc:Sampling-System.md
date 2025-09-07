@@ -1,6 +1,6 @@
 # Motivation
 
-The example test images show a scene from a Counter-Strike 1.6 mod match where the player we are watching in-eye is turning to the left:
+The example test images show a scene from a Counter-Strike 1.6 match where the player we are watching in-eye is turning to the left:
 
 no sampling | sps 180 -&gt; fps 30 |  sps 1200 -&gt; fps 30
 --- | --- | ---
@@ -14,12 +14,12 @@ The sampling systems allows to approximate what you'd get from a real camera by 
 
 # Quickstart
 
-The default settings allow getting started instantly, so just enter <tt>[[mirv_sample_enable|GoldSrc:mirv_sample_enable]] 1</tt> to enable the sampling system and then you can proceed working as usual, except that you are currently limited to the mainstream (see _Limitations_ bellow).
+The default settings allow getting started instantly, so just enter <tt>[[mirv_sample_enable|GoldSrc:mirv_sample_enable]] 1</tt> to enable the sampling system and then you can proceed working as usual, except that you are currently limited to the mainstream (see _Limitations_ below).
 
 
 # Limitations
 
-Not all streams support sampling, those streams will be outputted unsampled, this applies i.e. to camera motion data, and HUD streams.
+Not all streams support sampling, those streams will be outputted unsampled, this applies e.g. to camera motion data, and HUD streams.
 
 # Mattes and sampling
 
@@ -44,9 +44,9 @@ Obviously color matte keying is no good for sampling, thus we recommend the alph
 
 ## Cons
 * Slow: Probably not as slow as when writing all frames unsampled to disk, but still slow.
-* Lossy: Down-sampling is of course a lossy process, information get lost upon down-sampling. Ideally you would want to compose your video at the sampling rate instead and do the down-sampling upon the final render. This especially could get a problem with alpha compositing (A over B).
-* Inaccurate: HLAE currently does not apply band-with limiters before down-sampling. This can cause artefacts.
-* Artefacts: Especially alpha compositing ([A over B](http://en.wikipedia.org/wiki/File:Alpha_compositing.svg)) could become a problem, because the result is not independent from the background (keep in mind the clamped RGB space is neither distributive nor commutative).
+* Lossy: Down-sampling is of course a lossy process, information get lost upon down-sampling. Ideally you would want to compose your video at the sampling rate instead and do the down-sampling upon the final render. This especially could become a problem with alpha compositing (A over B).
+* Inaccurate: HLAE currently does not apply band-with limiters before down-sampling. This can cause artifacts.
+* Artifacts: Especially alpha compositing ([A over B](http://en.wikipedia.org/wiki/File:Alpha_compositing.svg)) could become a problem, because the result is not independent from the background (keep in mind the clamped RGB space is neither distributive nor commutative).
 
 ## Pros
 * It's cool: You even have a [[virtual shutter / exposure control|GoldSrc:mirv_sample_exposure]].
