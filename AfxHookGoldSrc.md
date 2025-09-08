@@ -58,8 +58,12 @@ Overview with short descriptions of the many available console commands. Since t
 
 ## [[Other software]]
 
-# Special Old Releases
+# Special Old Releases (Unsupported)
 
-## Release compatible with the Steam version from July 2009 (unsupported) ("NOSTEAM"):
+## HLAE version compatible with the steam_legacy pre-25th anniversary build:
+
+[HLAE 2.153.1 (2024-01-05T19:45Z)](https://github.com/advancedfx/advancedfx/releases/tag/v2.153.1)
+
+## HLAE version compatible with the Steam version from July 2009 ("NOSTEAM"):
 
 [HLAE 2.2.21.14 (2013-02-09T14:16Z)](https://github.com/advancedfx/advancedfx-prop/releases/tag/v2.2.21.14)
