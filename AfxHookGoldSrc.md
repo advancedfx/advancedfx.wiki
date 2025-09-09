@@ -43,13 +43,7 @@ Frequently asked questions and answers, tips and tricks can be found in the [[FA
 
 * **[[Camera Motion Data]]**
 
-# References
-
-## [[Command Reference|GoldSrc:Commands]]
-
-Overview with short descriptions of the many available console commands. Since the manual cannot cover every single feature and its details, you might have fun digging in the command reference and finding some small gems now and then.
-
-## Other
+# Other
 
 * **[[HLTV border removal|GoldSrc:HLTV border removal]]**
 * **[[Demo Tools|GoldSrc:Demo Tools]]**<br />Describes the available demo (.dem) file tools.
