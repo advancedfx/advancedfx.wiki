@@ -31,7 +31,7 @@ This only shows the entities, and the rest is the matte colour you specified.
 ```
 ] mirv_movie_splitstreams 3
 ```
-This alternates between the world and entities, and is probably the one you'll be using more often (but maybe not).
+This outputs the world and entities separately.
 
 
 By default MDT will do image dumping itself, so you don't need to faff around with startmovie. MDT will automatically name your images (you can specify filenames) as well as take numbers and stuff like that. See [[GoldSrc:First Steps]] for more information. Plus it can do snazzy effects like depth dumping.
