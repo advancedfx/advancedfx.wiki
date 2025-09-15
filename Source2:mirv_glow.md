@@ -23,4 +23,7 @@ mirv_glow projectiles smokes CT 0
 ```
 mirv_glow players set x76561198106931330 0
 ```
-Tip: you can get list of players by entering `mirv_glow players help`
+Tip: You can get a list of player IDs by entering `mirv_glow players help`
+
+# See also
+* [Source2:mirv_colors](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_colors)
