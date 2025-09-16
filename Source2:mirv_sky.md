@@ -18,8 +18,10 @@ Using [Source2Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat
 
 ## How to make custom material
 
-You can create your custom material using CS2 Workshop Tools. First you would need to create an addon folder, then in that folder create a `materials` folder and drop your HDRI environment map texture there. You can find you addon folder at `content\csgo_addons\YOUR_ADDON_NAME`. For textures you can use any image with 2:1 aspect ratio.
+You can create your custom material using CS2 Workshop Tools. 
 
-In workshop tools open the material editor and create a new material using a sky shader. Save the material to the same folder as your texture. Then you can select your texture in the material editor and save again. Workshop tools should automatically compile it. You can find compiled files in `game\csgo_addons\YOUR_ADDON_NAME\materials`.
+First you would need to create an addon in tools launch menu. This would automatically create addon folder, which you can find at `path-to-cs2\content\csgo_addons\YOUR_ADDON_NAME`. Then in that folder create a `materials` folder and drop your HDRI environment map texture there. For the texture you can use any image with 2:1 aspect ratio.
 
-In `HLAE_FOLDER\resources\AfxHookSource2` create `cs2` folder and then `materials` folder. So you would have `HLAE_FOLDER\resources\AfxHookSource2\cs2\materials`. Copy and paste the compiled files there, and then in-game you can reference them like this: `mirv_sky "materials/my_cool_material.vmat_c"`
+In workshop tools open the material editor and create a new material using a sky shader. Save the material to the same folder as your texture. Then you can select your texture in the material editor and save again. Workshop tools should automatically compile it. You can find compiled files in `path-to-cs2\game\csgo_addons\YOUR_ADDON_NAME\materials`.
+
+In `path-to-HLAE\resources\AfxHookSource2` create `cs2` folder and then `materials` folder. So you would have `path-to-HLAE\resources\AfxHookSource2\cs2\materials`. Copy and paste the compiled files there, and then in-game you can reference them like this: `mirv_sky "materials/my_cool_material.vmat_c"`
