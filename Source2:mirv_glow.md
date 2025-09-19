@@ -8,6 +8,7 @@ Only Counter-Strike 2 is supported.
 ```
 mirv_glow projectiles [...] - Control glow per projectiles.
 mirv_glow players [...] - Control glow per player.
+mirv_glow entities [...] - Control glow per entity.
 ```
 Enter commands in console without arguments to see more information.
 
@@ -25,5 +26,12 @@ mirv_glow players set x76561198106931330 0
 ```
 Tip: You can get a list of player IDs by entering `mirv_glow players help`
 
+3) Force glow for specific entity
+```
+mirv_glow entities set 3471718 1
+```
+This command takes handle as id, you can get it from `mirv_listentities`<br>
+Also this could lead into bugged behavior by game e.g. wrong glow color. To resolve this just rewind to the beginning of the round and let it play, so it takes correct color as events happen to given entity.
 # See also
+* [Source2:mirv_listentities](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_listentities)
 * [Source2:mirv_colors](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_colors)
