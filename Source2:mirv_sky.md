@@ -1,4 +1,4 @@
-This command allows some sky manipulation. **This command will be featured in upcoming HLAE release.**
+This command allows some sky manipulation.
 
 ## Supported Games
 Only Counter-Strike 2 is supported.
@@ -20,8 +20,14 @@ Using [Source2Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat
 
 You can create your custom material using CS2 Workshop Tools. 
 
-First you would need to create an addon in tools launch menu. This would automatically create an addon folder, which you can find at `path-to-cs2\content\csgo_addons\YOUR_ADDON_NAME`. Then in that folder create a `materials` folder and drop your HDRI environment map texture there. For the texture you can use any image with 2:1 aspect ratio.
+First you would need to create an addon in tools launch menu.<br>
+This would automatically create an addon folder, which you can find at `path-to-cs2\content\csgo_addons\YOUR_ADDON_NAME`.<br>
+Then in that folder create a `materials` folder and drop your HDRI environment map texture there. For the texture you can use any image with 2:1 aspect ratio.
 
-In workshop tools open the material editor and create a new material using a sky shader. Save the material to the same folder as your texture. Then you can select your texture in the material editor and save again. Workshop tools should automatically compile it. You can find compiled files in `path-to-cs2\game\csgo_addons\YOUR_ADDON_NAME\materials`.
+In workshop tools open the material editor and create a new material using a sky shader. Save the material to the same folder as your texture.<br>
+Then you can select your texture in the material editor and save again. Workshop tools should automatically compile it.<br>
+You can find compiled files in `path-to-cs2\game\csgo_addons\YOUR_ADDON_NAME\materials`.
 
-In `path-to-HLAE\resources\AfxHookSource2` create a `cs2` folder and then a `materials` sub-folder. So you would have `path-to-HLAE\resources\AfxHookSource2\cs2\materials`. Copy and paste the compiled files there, and then in-game you can reference them like this: `mirv_sky "materials/my_cool_material.vmat_c"`
+In `path-to-HLAE\resources\AfxHookSource2` create a `cs2` folder and then a `materials` sub-folder.<br>
+So you would have `path-to-HLAE\resources\AfxHookSource2\cs2\materials`. Copy and paste the compiled files there.<br>
+Then in-game you can reference them like this: `mirv_sky "materials/my_cool_material.vmat_c"`
