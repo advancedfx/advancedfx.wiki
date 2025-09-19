@@ -18,7 +18,7 @@ AfxHookSource is a hook mainly for Counter-Strike: Global Offensive (CS:GO) and 
 
 # [[AfxHookSource2]]
 
-AfxHookSource2 is a tiny hook for Counter-Strike 2. It doesn't have many features and we are not sure yet if we will pursue it.
+AfxHookSource2 is a hook for Counter-Strike 2.
 
 # [[FAQ]]
 
