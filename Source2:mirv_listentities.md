@@ -13,7 +13,7 @@ entryIndex / handle / debugName / className / clientClassName / [ x , y , z , rX
 
 Output of this command can be customized with following options:
 
-- `isPlayer=1` - Show only player entities (controllers and pawns). Unless you need handles it's better to use "mirv_deathmsg help players"
+- `isPlayer=1` - Print only player entities (controllers and pawns). Unless you need handles it's better to use "mirv_deathmsg help players"
 - `sort=distance` - Sort entities by distance relative to current position, from closest to most distant.
 - `limit=<i>` - Limit number of printed entries.
 
