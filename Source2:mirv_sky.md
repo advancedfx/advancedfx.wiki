@@ -6,8 +6,8 @@ Only Counter-Strike 2 is supported.
 ## Currently available commands
 ```
 mirv_sky color <iR> <iG> <iB> <iA> | default - Set color override. RGBA format, values from 0 to 255.
-mirv_sky material <sRelativePathToFile> | default - Set skybox material.
-mirv_sky clouds color <iR> <iG> <iB> | default - Set color override. RGB format, values from 0 to 255. Currently it has to be re-applied if map changes.
+mirv_sky material <sRelativePathToFile> | default - Set skybox material. It has to be re-applied if map changes.
+mirv_sky clouds color <iR> <iG> <iB> | default - Set color override. RGB format, values from 0 to 255. It has to be re-applied if map changes.
 mirv_sky clouds draw 0|1 - Enable (1) / disable (0) drawing of clouds.
 ```
 
