@@ -1,5 +1,7 @@
 This command allows some sky manipulation.
 
+There is also video tutorial for this command: https://youtu.be/72enNR9rosc
+
 ## Supported Games
 Only Counter-Strike 2 is supported.
 
