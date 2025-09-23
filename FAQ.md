@@ -85,13 +85,13 @@ However, the game with the most amount of HLAE features is currently Counter-Str
 
 For the GoldSrc engine, the game with the most amount of HLAE features is Counter-Strike 1.6, while other games based on the GoldSrc engine may have slightly fewer amount of features. See the [[AfxHookGoldSrc]] page for more information.
 
-The only Source 2 engine game that currently has limited support is Counter-Strike 2. (See [[AfxHookSource2]])
+The only Source 2 engine game that is supported currently is Counter-Strike 2. (See [[AfxHookSource2]])
 
 ## Can HLAE get me VAC banned?
 
-HLAE will force `-insecure` when launching a (Source engine) game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned. 
+HLAE will force `-insecure` when launching a [Source/Source 2 engine] game, which prevents you from joining VAC-protected servers. As long as you only watch demos with HLAE, you will **not** get banned. 
 
-For GoldSrc games we recommend starting Steam in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555).
+For GoldSrc games we recommend starting Steam in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). However, even if were you to launch a game through HLAE when connected to Steam, a VAC ban is only possible if you were to connect to any VAC-protected servers in-game.
 
 ## Can I use HLAE with NOSTEAM or cracked versions?
 
