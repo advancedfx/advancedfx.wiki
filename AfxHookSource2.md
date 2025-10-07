@@ -48,15 +48,15 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+Note: since HLAE 2.187.0 if `USRLOCALCSGO` is set, then it will also be added to game's search paths.
+
 ### Command line descriptions
 
 * `-afxDisableSteamStorage`: Disables Steam cloud storage, to prevent your normal config settings getting overwritten when using a custom config folder for HLAE with the `USRLOCALCSGO` environment variable
 * `-full`/`-fullscreen`: Starts the game in full-screen
 * `-sw`: Starts the game in windowed mode
 
-Note: since HLAE 2.187.0 if `USRLOCALCSGO` is set, then it will also be added to game's search paths.
+See https://developer.valvesoftware.com/wiki/Command_line_options_(Source_2) for more. 
 
 ### Other possible command line options
 * `-afxFixNetCon`: https://github.com/ValveSoftware/csgo-osx-linux/issues/3603#issuecomment-2163695087
-
-See https://developer.valvesoftware.com/wiki/Command_line_options#Source_2_Games for more. 
