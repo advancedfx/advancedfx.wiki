@@ -10,6 +10,7 @@
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:CO](#launching-classic-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
+* [Launching CSSV84](#launching-cssv84)
 * [Launching CSSV34](#launching-cssv34-old-counter-strike-source)
 * [Launching DoD: Source](#launching-day-of-defeat-source)
 * [Launching Garry's Mod](#launching-garrys-mod)
@@ -124,6 +125,19 @@ Click okay.
 If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching CSSV84
+
+Start HLAE.exe.
+
+Open the custom loader: `HLAE -> Menu -> Tools -> Developer -> Customloader`
+
+* HookDLL: select the `AfxHookSource.dll`
+* ProgramPath: select the hl2.exe of CSSV84.
+* CommandLine: `-steam -insecure +sv_lan 1 -window -console -game cstrike -afxGame css_v84`
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
 
 ## Launching CSSV34 (old Counter-Strike: Source)
 
