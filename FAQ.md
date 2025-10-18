@@ -162,7 +162,7 @@ You may need to add an exception to Windows Defender or the anti-virus software 
   * The file extension in the path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * The path to the game .exe is incomplete or incorrect in the HLAE launcher settings
   * Make sure the game .exe is **not** running as admin
-* `Problem in C:\source\advancedfx\[...]`
+* `Problem in C:\...\advancedfx\[...]`
   * Outdated HLAE version
   * A recent game update broke the latest HLAE version
   * If using an old game version, you may need to use an appropriate HLAE version
