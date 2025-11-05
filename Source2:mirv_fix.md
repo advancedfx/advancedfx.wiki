@@ -3,6 +3,8 @@
 Fixes Panorama UI and Scene System (e.g. water shader) time when recording with [[mirv_streams|Source2:mirv_streams]].
 Default is auto enabled when recording.
 
-## mirv_fix animations 0|1
+## mirv_fix animations 0|1`*`
 
 Enable (1) / disable (0) fix for smooth animations (Default: 0).
+
+`*` This command has been removed as of HLAE [2.187.5](https://github.com/advancedfx/advancedfx/releases/tag/v2.187.5), since Valve [fixed third-person animation smoothness in demos](https://store.steampowered.com/news/app/730/view/578276333072678914).
