@@ -32,9 +32,9 @@
     * **Frequently Asked Questions**
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
-      * [Can HLAE fix laggy animations in CS2?](#can-hlae-fix-laggy-animations-in-cs2)
+      * [How to remove the smoke effect in CS2?](#how-to-remove-the-smoke-effect-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
-  * **Source** (1) **and Source 2**
+  * **Source (1) and Source 2**
     * **Frequently Asked Questions**
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
       * [How to make a campath / "cine" / "smooth"?](#how-to-make-a-campath)
@@ -269,11 +269,10 @@ Assuming you have the [latest](#how-to-install--uninstall-hlae) HLAE version, [[
 
 Use `mirv_noflash 1` with HLAE version 2.176.0 or newer.
 
-## Can HLAE fix laggy animations in CS2?
+## How to remove the smoke effect in CS2?
 
-With HLAE version 2.185.0 or newer:
-
-`mirv_fix animations 1` // The most noticeable improvement is when the FPS is higher than 64.
+`sc_setclassflags SmokeVolumeObject 8`<br>
+`sc_setclassflags SmokeVolumeObject 0` // to bring it back
 
 # [[Source2:Commands]]
 
