@@ -34,6 +34,7 @@
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
       * [How to remove the smoke effect in CS2?](#how-to-remove-the-smoke-effect-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
+    * [CS2 Tutorials](#tutorials-cs2)
   * **Source (1) and Source 2**
     * **Frequently Asked Questions**
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
@@ -277,6 +278,10 @@ Use `mirv_noflash 1` with HLAE version 2.176.0 or newer.
 # [[Source2:Commands]]
 
 List of HLAE commands available in Counter-Strike 2.
+
+# [[Tutorials (CS2)]]
+
+Tutorials for Counter-Strike 2.
 
 # Source (1) and Source 2 engines
 
