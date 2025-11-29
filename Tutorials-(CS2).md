@@ -1,4 +1,4 @@
-For CS:GO tutorials, see the [[Tutorials]] wiki page.
+**Table of Contents**
 
 * **Counter-Strike 2 tutorials**
   * [Remove smoke effects](#remove-smoke-effects-in-cs2)
@@ -7,3 +7,8 @@ For CS:GO tutorials, see the [[Tutorials]] wiki page.
 
 `sc_setclassflags SmokeVolumeObject 8`<br>
 `sc_setclassflags SmokeVolumeObject 0` // to bring it back
+
+# See also
+
+* [[FAQ]]
+* [[Tutorials]] (Old page that has CS:GO and HLAE tutorials)
