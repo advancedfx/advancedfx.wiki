@@ -1,8 +1,15 @@
 **Table of Contents**
 
 * **Counter-Strike 2 Tutorials**
+  * [Launch CS2 with HLAE](#launch-cs2-with-hlae)
   * [Remove the flashbang effect](#remove-the-flashbang-effect-in-cs2)
   * [Remove smoke effects](#remove-smoke-effects-in-cs2)
+
+## Launch CS2 with HLAE
+
+See the [AfxHookSource2](https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2#launching-counter-strike-2) page.
+
+If you are using an older HLAE version that doesn't have the dedicated CS2 launcher, you need to use the custom loader method instead.
 
 ## Remove the flashbang effect in CS2
 
