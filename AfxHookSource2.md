@@ -20,7 +20,7 @@ Start HLAE.exe.
 
 Open the CS2  launcher: `HLAE -> Menu -> File -> Launch CS2`
 
-* Game: select the cs2.exe in the `..\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64` folder here.
+* Game: select the cs2.exe in the `..\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64` folder.
 * Moviemaking config parent folder: allows to select the parent folder where your `cfg` folder will be created / located. Click the `What's this?` button for more help.<br> 
 This basically adds `-afxDisableSteamStorage` to command line to disable cloud sync and sets `USRLOCALCSGO` environment variable to specified path, and also adds it to game's search paths. It behaves the same as it was in CS:GO, so no need to set these parameters additionally.
 * Graphic Resolution: allows to set resolution easily (this will just be added as command-line arguments to the game, so the actual results depend on the game).
