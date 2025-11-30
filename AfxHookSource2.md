@@ -1,6 +1,7 @@
 **Table of Contents**
 * [About](#about)
 * [Command list](#commands)
+* [Tutorials](#tutorials)
 * [Launching CS2](#launching-counter-strike-2)
 * [Command line descriptions](#command-line-descriptions)
 
@@ -11,6 +12,10 @@ One of the hooks for HLAE is AfxHookSource2, which is a small hook for Counter-S
 # Commands
 
 The command reference / list for AfxHookSource2 can be found [[here|Source2:Commands]].
+
+# Tutorials
+
+You can find tutorials for Counter-Strike 2 [[here|Tutorials-(CS2)]].
 
 # Launching Counter-Strike 2
 
