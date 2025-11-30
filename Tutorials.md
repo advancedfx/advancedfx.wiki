@@ -4,7 +4,7 @@ You can find mostly CS:GO-related video tutorials on<br>[Anthony Perfetto's YouT
 
 ## Other tutorials
 
-Most of these are specifically made for CS:GO. See [this page](https://github.com/advancedfx/advancedfx/wiki/Tutorials-%28CS2%29) for Counter-Strike 2 tutorials.
+Most of these are specifically made for CS:GO. See [[this page|Tutorials-(CS2)]] for Counter-Strike 2 tutorials.
 
 ### Beginner's section
 * [Your first recording in CS:GO](Tutorials#your-first-recording-in-csgo)
