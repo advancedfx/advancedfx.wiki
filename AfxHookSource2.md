@@ -1,5 +1,6 @@
 **Table of Contents**
 * [About](#about)
+* [Features](#features)
 * [Command list](#commands)
 * [Tutorials](#tutorials)
 * [Launching CS2](#launching-counter-strike-2)
@@ -8,6 +9,18 @@
 # About
 
 One of the hooks for HLAE is AfxHookSource2, which is a small hook for Counter-Strike 2.
+
+# Features
+
+* [[Record game footage of any quality (without frame drops)|Source2:mirv_streams]]
+* [Apply and record ReShade effects](https://github.com/advancedfx/ReShade_advancedfx)
+* [[Create smooth camera paths|Source2:mirv_campath]]
+* [[Move the camera freely when a demo is paused|Source:mirv_input]]
+* [[Block specific deathnotices (and more)|Source2:mirv_deathmsg]]
+* [[Manipulate the skybox|Source2:mirv_sky]]
+* [[Adjust the viewmodel|Source2:mirv_viewmodel]]
+* [Scripting system that lets users create their own features](https://github.com/advancedfx/advancedfx/tree/main/misc/mirv-script)
+* And more; see the command list below.
 
 # Commands
 
