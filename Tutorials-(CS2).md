@@ -16,7 +16,7 @@ If you are using an older HLAE version that doesn't have the dedicated CS2 launc
 
 ## Hide the end match screen
 
-`mirv_endofmatch 0` // Default is `1` which shows the end screen.
+`mirv_endofmatch 0` with HLAE version 2.181.1 or newer. Default is `1` which shows the end screen.
 
 ## Remove the flashbang effect
 
