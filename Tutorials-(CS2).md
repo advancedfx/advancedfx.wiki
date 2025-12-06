@@ -2,6 +2,7 @@
 
 * **Basic Counter-Strike 2 Tutorials**
   * [Launch CS2 with HLAE](#launch-cs2-with-hlae)
+  * [Hide the end match screen](#hide-the-end-match-screen-in-cs2)
   * [Remove the flashbang effect](#remove-the-flashbang-effect-in-cs2)
   * [Remove smoke effects](#remove-smoke-effects-in-cs2)
 * **Advanced CS2 Tutorials**
@@ -12,6 +13,10 @@
 See the [AfxHookSource2](https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2#launching-counter-strike-2) page.
 
 If you are using an older HLAE version that doesn't have the dedicated CS2 launcher, you need to use the custom loader method instead.
+
+## Hide the end match screen in CS2
+
+`mirv_endofmatch 0` // Default is `1` which shows the end screen.
 
 ## Remove the flashbang effect in CS2
 
