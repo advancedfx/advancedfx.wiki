@@ -7,6 +7,7 @@
   * [Remove smoke effects](#remove-smoke-effects)
 * **Advanced CS2 Tutorials**
   * [Change the skybox](#change-the-skybox)
+  * [How to use ReShade with HLAE in CS2](#how-to-use-reshade-with-hlae-in-cs2)
 
 ## Launch CS2 with HLAE
 
@@ -32,6 +33,10 @@ If you are using an older HLAE version that doesn't have the dedicated CS2 launc
 Video tutorial: https://www.youtube.com/watch?v=72enNR9rosc
 
 See [[Source2:mirv_sky]] for a text version.
+
+## How to use ReShade with HLAE in CS2
+
+https://github.com/advancedfx/ReShade_advancedfx/wiki
 
 # See also
 
