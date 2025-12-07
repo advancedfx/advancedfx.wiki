@@ -74,4 +74,8 @@ It will make border of "local" player yellow and background of "local" player 75
  
 ## List players
 Use `mirv_deathmsg help players` to print table of available players and their ids.
+
+# See also
+
+* [[Source:mirv_deathmsg]]
  
