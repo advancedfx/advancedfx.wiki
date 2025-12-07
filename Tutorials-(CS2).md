@@ -41,4 +41,5 @@ https://github.com/advancedfx/ReShade_advancedfx/wiki
 # See also
 
 * [[FAQ]]
+* [[Source2:Commands]]
 * [[Tutorials]] (Old page that has CS:GO and HLAE tutorials)
