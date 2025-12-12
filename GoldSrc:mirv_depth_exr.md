@@ -2,12 +2,11 @@
 
 Allows exporting depth images with 23-bit precision depth to OpenEXR format.
 
-; 0: **default** / old
-; 1: OpenEXR
-; 2: Compressed OpenEXR (slower but smaller than 1)
+- **0** - **default** / old
+- **1** - OpenEXR (or FFMPEG if using [[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]] for the depth stream(s)).
+- **2** - Compressed OpenEXR (slower but smaller than 1) (or FFMPEG if using [[mirv_movie_ffmpeg|GoldSrc:mirv_movie_ffmpeg]] for the depth stream(s)).
 
 The image has header stored correctly as far as we know, but it might still appear mirrored up-side-down in several programs
-
 
 # See also
 
