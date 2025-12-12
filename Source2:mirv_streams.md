@@ -103,3 +103,42 @@ mirv_streams edit exr depthChannels gray
 mirv_streams edit exr captureType depthF
 mirv_streams edit exr settings afxClassic
 ```
+
+### Separate HUD on alpha
+```
+mirv_streams add normal n;
+mirv_streams edit n capture beforeUi;
+
+mirv_streams add normal hud;
+mirv_streams edit hud captureType rgba;
+mirv_streams edit hud clearBeforeUI 0.5 0.5 0.5 0;
+
+// Using ffmpeg with codec that supports alpha channel
+mirv_streams settings add ffmpeg prores4444alpha "-c:v prores_ks -profile:v 4 -pix_fmt yuva444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
+mirv_streams settings edit afxDefault settings prores4444alpha;
+```
+**Note:** this method is not perfect and has some flaws, the perfect hud separation could be achieved in next example.
+
+### Separate HUD (white/black method)
+Since HLAE 2.187.7 it's possible to do the same hud compositing [using this tutorial](https://github.com/advancedfx/advancedfx/wiki/Tutorial%3A-CS%3AGO-Separate-HUD-Stream).
+Note that in CS2 hud can be disabled using stream settings:
+```
+mirv_streams add normal n;
+mirv_streams edit n capture beforeUi;
+```
+
+### Depth based matte (since HLAE 2.187.7)
+```
+mirv_cvar_unhide_all;
+
+mirv_streams add normal n;
+mirv_streams edit n capture beforeUi;
+
+mirv_streams add depth d;
+
+mirv_streams add depth dNoEnts;
+mirv_streams edit dNoEnts beforeCommands clear;
+mirv_streams edit dNoEnts beforeCommands add sc_setclassflags SkinnedObject 8;
+mirv_streams edit dNoEnts afterCommands clear;
+mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
+```
