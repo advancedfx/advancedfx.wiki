@@ -58,5 +58,5 @@ You can find a list of all tracking related commands in [[GoldSrc:Commands]].
 
 # See also
 
+* [[AfxHookGoldSrc]]
 * [[GoldSrc:Commands]]
-* [[GoldSrc:Tutorials]]
