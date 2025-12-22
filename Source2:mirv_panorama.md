@@ -16,12 +16,12 @@ When using `mirv_panorama panelStyle` at least 2 arguments are required: `panelI
 
 ### Hide TrueView telemetry text
 ```
-mirv_panorama panelstyle panelId=trueview_row opacity=0
+mirv_panorama panelStyle panelId=trueview_row opacity=0
 ```
 
 ### Hide bomb planted alert
 ```
-mirv_panorama panelstyle panelClassName=CSGOHudHintText opacity=0
+mirv_panorama panelStyle panelClassName=CSGOHudHintText opacity=0
 ```
 
 ## Notes
