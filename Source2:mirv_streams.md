@@ -120,14 +120,14 @@ mirv_streams settings edit afxDefault settings prores4444alpha;
 **Note:** this method is not perfect and has some flaws, the perfect hud separation could be achieved in next example.
 
 ### Separate HUD (white/black method)
-Since HLAE 2.187.7 it's possible to do the same hud compositing [using this tutorial](https://github.com/advancedfx/advancedfx/wiki/Tutorial%3A-CS%3AGO-Separate-HUD-Stream).
+Since HLAE 2.188.0 it's possible to do the same hud compositing [using this tutorial](https://github.com/advancedfx/advancedfx/wiki/Tutorial%3A-CS%3AGO-Separate-HUD-Stream).
 Note that in CS2 hud can be disabled using stream settings:
 ```
 mirv_streams add normal n;
 mirv_streams edit n capture beforeUi;
 ```
 
-### Depth based matte (since HLAE 2.187.7)
+### Depth based matte (since HLAE 2.188.0)
 ```
 mirv_cvar_unhide_all;
 
