@@ -145,7 +145,7 @@ mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 
 ### Advanced depth based matte with median filter to filter out speckles (since HLAE 2.188.0)
 ```
-// This one requires ffmpeg 8.1 or newer. We use Prores4444 codec for example.
+// This one requires ffmpeg 8 or newer. We use Prores4444 codec for example.
 
 mirv_streams settings add ffmpeg Prores4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
 
