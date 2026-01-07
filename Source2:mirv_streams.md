@@ -142,3 +142,44 @@ mirv_streams edit dNoEnts beforeCommands add sc_setclassflags SkinnedObject 8;
 mirv_streams edit dNoEnts afterCommands clear;
 mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 ```
+
+### Advanced depth based matte with median filter to filter out speckles (since HLAE 2.188.0)
+```
+// This one requires ffmpeg 8.1 or newer. We use Prores4444 codec for example.
+
+mirv_streams settings add ffmpeg Prores4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
+
+mirv_streams settings add ffmpegEx ffInterMaskEx "";
+mirv_streams settings edit ffInterMaskEx options "{QUOTE}{FFMPEG_PATH}{QUOTE} -vsync 0 -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0";
+mirv_streams settings edit ffInterMaskEx options+ " -filter_complex {QUOTE}[0:v]setsar=sar=1/1,geq=lum_expr='p(X,Y)/4096'[s];[s]select=n=2:e='mod(n,2)+1'[s0][s1];[s0]setpts=(PTS/2-STARTPTS/2)[s0s];[s1]setpts=(PTS/2-STARTPTS/2)[s1s];[s0s][s1s]blend=all_expr='clip(abs(A-B)*2048,0,1)',median[out]{QUOTE}";
+mirv_streams settings edit ffInterMaskEx options+ " -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le -map {QUOTE}[out]{QUOTE} {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
+
+mirv_streams settings add interleave myInter myInter2;
+mirv_streams settings edit myInter settings ffInterMaskEx;
+
+mirv_streams add normal normal;
+mirv_streams edit normal capture beforeUi;
+mirv_streams edit normal settings Prores4444;
+
+mirv_streams add normal depth;
+mirv_streams edit depth capture beforeUi;
+mirv_streams edit depth captureType depthF;
+mirv_streams edit depth depthChannels gray;
+mirv_streams edit depth depthMode pyramidalLinear;
+mirv_streams edit depth depthVal 0;
+mirv_streams edit depth depthValMax 4096;
+mirv_streams edit depth settings myInter;
+
+mirv_streams add normal depthNoEnts;
+mirv_streams edit depthNoEnts capture beforeUi;
+mirv_streams edit depthNoEnts captureType depthF;
+mirv_streams edit depthNoEnts depthChannels gray;
+mirv_streams edit depthNoEnts depthMode pyramidalLinear;
+mirv_streams edit depthNoEnts depthVal 0;
+mirv_streams edit depthNoEnts depthValMax 4096;
+mirv_streams edit depthNoEnts beforeCommands clear;
+mirv_streams edit depthNoEnts beforeCommands add sc_setclassflags SkinnedObject 8;
+mirv_streams edit depthNoEnts afterCommands clear;
+mirv_streams edit depthNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
+mirv_streams edit depthNoEnts settings myInter2;
+```
