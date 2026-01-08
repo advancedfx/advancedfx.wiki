@@ -53,7 +53,7 @@ When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler s
 Then use the sampler preset name as the recording preset (see below).
 
 ## Recording preset to use (Optional)
-`mirv_streams record screen settings presetName` // apply a pre-existing preset or one that you made
+`mirv_streams settings edit afxDefault settings presetName` // apply a pre-existing preset or one that you made
 
 **Note**: The default preset exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
@@ -72,7 +72,7 @@ Other available (built-in) example presets (these cannot be modified):
 ## Record sound (Optional)
 `mirv_streams record startMovieWav 1`
 
-**Note**: Enabled by default. HLAE records the audio through the startmovie function.
+**Note**: Enabled (1) by default. HLAE records the audio through the startmovie function.
 
 ## Start and stop recording respectively
 Once you have [applied](#set-the-fps) the [neccessary](#enable-screen-recording) settings, you can start (and stop) recording:
@@ -85,6 +85,8 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 
 This section is separate from the screen recording feature seen above, but streams can be used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
 
+The previous section still applies, so it is recommended to read through it for more information.
+
 ### Example: recording a depth and before Panorama UI captured normal stream
 
 ```
@@ -93,9 +95,9 @@ mirv_streams add normal n
 mirv_streams edit n capture beforeUi
 mirv_streams settings edit afxDefault settings afxFfmpegYuv420p // afxDefault affects all streams, but changing a specific stream's settings will ignore the afxDefault so you can record in multiple different outputs
 ...
-host_framerate 300; demo_resume; mirv_streams record start
+mirv_streams record fps 300; demo_resume; mirv_streams record start
 ...
-mirv_streams record end; demo_pause; host_framerate 0
+mirv_streams record end; demo_pause
 ```
 
 ### Settings for OpenEXR depth:
