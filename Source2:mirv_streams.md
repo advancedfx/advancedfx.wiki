@@ -23,7 +23,7 @@ Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) eng
 ## Enable screen recording
 `mirv_streams record screen enabled 1`
 
-**Note**: Disabled (0) by default.
+**Note**: Disabled (0) by default. This command is **not** required to record through the [stream system](#multiple-streams).
 
 ## Set the FPS
 `mirv_streams record fps 300`
