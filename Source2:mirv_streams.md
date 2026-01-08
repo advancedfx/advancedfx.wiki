@@ -83,9 +83,9 @@ _[!] If the console is getting spammed with `AFXERROR: Failed writing image ...`
 
 # Multiple streams
 
-This section is separate from the screen recording feature seen above, but streams can be used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
+This feature is separate from the screen recording feature seen above, but streams can be used in combination with it, although it's not mandatory. A "normal" stream should in practice behave and look similar to a screen-recorded output. Unlike screen recording, this stream system can record multiple streams (layers) at the same time.
 
-The previous section still applies, so it is recommended to read through it for more information.
+The previous section still applies here, so it is recommended to read through it for more information on how to set up the FPS, output folder, FFmpeg, how to start recording and so on.
 
 ### Example: recording a depth and before Panorama UI captured normal stream
 
@@ -195,3 +195,9 @@ mirv_streams edit depthNoEnts afterCommands clear;
 mirv_streams edit depthNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 mirv_streams edit depthNoEnts settings myInter2;
 ```
+
+# See also
+
+* [[FAQ]]
+* [[Source2:Commands]]
+* [[Tutorials-(CS2)]]
