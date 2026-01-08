@@ -9,6 +9,12 @@ Information on how to set up and access the screen recording feature. The previo
   * [Record sound](#record-sound-optional)
   * [Start and stop recording](#start-and-stop-recording-respectively)
 * [Multiple streams](#multiple-streams)
+  * [Example: recording a depth and before Panorama UI captured normal stream](#example-recording-a-depth-and-before-panorama-ui-captured-normal-stream)
+  * [Settings for OpenEXR depth](#settings-for-openexr-depth)
+  * [Separate HUD on alpha](#separate-hud-on-alpha)
+  * [Separate HUD (white/black method)](#separate-hud-whiteblack-method)
+  * [Depth based matte](#depth-based-matte)
+  * [Advanced depth based matte with median filter](#advanced-depth-based-matte-with-median-filter-to-filter-out-speckles)
 
 # Supported games
 
@@ -127,7 +133,9 @@ mirv_streams add normal n;
 mirv_streams edit n capture beforeUi;
 ```
 
-### Depth based matte (since HLAE 2.188.0)
+### Depth based matte
+
+Requires HLAE 2.188.0 or newer.
 ```
 mirv_cvar_unhide_all;
 
@@ -143,7 +151,9 @@ mirv_streams edit dNoEnts afterCommands clear;
 mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 ```
 
-### Advanced depth based matte with median filter to filter out speckles (since HLAE 2.188.0)
+### Advanced depth based matte with median filter to filter out speckles
+
+Requires HLAE 2.188.0 or newer.
 ```
 // This one requires ffmpeg 8 or newer. We use Prores4444 codec for example.
 
