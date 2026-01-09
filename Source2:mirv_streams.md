@@ -93,7 +93,8 @@ The previous section still applies here, so it is recommended to read through it
 mirv_streams add depth d
 mirv_streams add normal n
 mirv_streams edit n capture beforeUi
-mirv_streams settings edit afxDefault settings afxFfmpegYuv420p // afxDefault affects all streams, but changing a specific stream's settings will ignore the afxDefault so you can record in multiple different outputs
+mirv_streams settings edit afxDefault settings afxFfmpegYuv420p // afxDefault affects all streams, but changing a specific stream's settings will ignore the afxDefault so you can record in multiple different outputs, see the next command below
+mirv_streams edit d settings afxFfmpegRaw // optional example command; this will output the depth layer to an uncompressed .avi
 ...
 mirv_streams record fps 300; demo_resume; mirv_streams record start
 ...
