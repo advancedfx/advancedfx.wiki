@@ -28,10 +28,10 @@ If to reset roll to 0 and fov to 90 (unscaled) after ending a view override (CS:
 
 `mirv_cfg mirvForceSpectatorToolsMapOverviewShowAll 0|1` // Default 1
 
-If to extend map overview in mirv_force_spectatortools.
+If to extend map overview in mirv_force_spectatortools (CS:GO only).
 
 ## mirvPov 
 
 `mirv_cfg mirvPov [...]`
 
-Allows to tamper with the interp to get more accurate POV view on average (or turn that behavior off).
+Allows to tamper with the interp to get more accurate POV view on average (or turn that behavior off) (CS:GO only).
