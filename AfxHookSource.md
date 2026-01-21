@@ -19,6 +19,7 @@
 * [Launching Insurgency](#launching-insurgency-stand-alone-game-32bit-version)
 * [Launching Left 4 Dead 2](#launching-left-4-dead-2)
 * [Launching Team Fortress 2](#launching-team-fortress-2)
+* [Launching Team Fortress 2 (x64)](#launching-team-fortress-2-x64)
 
 # About
 
@@ -257,6 +258,23 @@ Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custo
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
+
+Click okay.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
+## Launching Team Fortress 2 (x64)
+
+HLAE 2.188.1 or newer is required.
+
+Start HLAE.exe.
+
+Open the custom loader: `HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader`
+
+* HookDLL: select the `AfxHookSource.dll` from the **x64 sub-folder**.
+* ProgramPath: select the `tf_win64.exe` in the `..\Steam\steamapps\common\Team Fortress 2` folder.
+* CommandLine: `-steam -insecure +sv_lan 1 -window -console`
 
 Click okay.
 If launching was successful you should see a console message by advancedfx.org.
