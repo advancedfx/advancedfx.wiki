@@ -266,7 +266,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Team Fortress 2 (x64)
 
-HLAE 2.188.1 or newer is required.
+HLAE 2.189.0 or newer is required.
 
 Start HLAE.exe.
 
