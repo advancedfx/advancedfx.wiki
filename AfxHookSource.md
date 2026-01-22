@@ -270,7 +270,7 @@ HLAE 2.189.0 or newer is required.
 
 Start HLAE.exe.
 
-Open the custom loader: `HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader`
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
 
 * HookDLL: select the `AfxHookSource.dll` from the **x64 sub-folder**.
 * ProgramPath: select the `tf_win64.exe` in the `..\Steam\steamapps\common\Team Fortress 2` folder.
