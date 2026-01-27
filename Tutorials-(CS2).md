@@ -40,7 +40,7 @@ See [[Source2:mirv_panorama]] for more information.
 
 `mirv_cvar_unhide_all` is required to unlock the following commands.
 
-Mute end round radio:
+**Mute end round radio**:
 ```
 snd_remove_soundevent Announcer.CTWin.CS2_Classic
 snd_remove_soundevent Announcer.TWin.CS2_Classic
@@ -48,7 +48,7 @@ snd_remove_soundevent Event.CTWin
 snd_remove_soundevent Event.TERWin
 ```
 
-Mute bomb planted/defused radio:
+**Mute bomb planted**/**defused radio**:
 ```
 snd_remove_soundevent Event.BombDefused
 snd_remove_soundevent Event.BombDefused_Legacy1
@@ -59,7 +59,7 @@ snd_remove_soundevent Announcer.BombDefused.CS2_Classic
 snd_remove_soundevent Announcer.BombPlanted.CS2_Classic
 ```
 
-To get a list of all sounds: `snd_list_soundevents` // This command will spam the console with around 20 000 sounds, which are too many to reveal in the console. One way to read them all would be to add the `-condebug` launch option to HLAE, which will export everything from the console into a file that gets saved to the `...\Counter-Strike Global Offensive\game\csgo` sub-folder.
+To get a list of all sounds: `snd_list_soundevents` // This command will spam the console with around 20 000 sounds, which are too many to reveal properly in the console. One way to read them all would be to add the `-condebug` launch option to HLAE, which will export everything from the console into a file that gets saved to the `...\Counter-Strike Global Offensive\game\csgo` sub-folder.
 
 Unfortunately there is no known way to use wildcards with this feature.
 
