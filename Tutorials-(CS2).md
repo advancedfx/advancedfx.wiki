@@ -6,6 +6,7 @@
   * [Hide the bomb planted alert](#hide-the-bomb-planted-alert)
   * [Remove the flashbang effect](#remove-the-flashbang-effect)
   * [Remove smoke effects](#remove-smoke-effects)
+  * [Mute specific sounds (radio examples)](#Mute-specific-sounds)
 * **Advanced CS2 Tutorials**
   * [Change the skybox](#change-the-skybox)
   * [How to use ReShade with HLAE in CS2](#how-to-use-reshade-with-hlae-in-cs2)
@@ -34,6 +35,31 @@ See [[Source2:mirv_panorama]] for more information.
 
 `sc_setclassflags SmokeVolumeObject 8`<br>
 `sc_setclassflags SmokeVolumeObject 0` // to bring it back
+
+## Mute specific sounds
+
+Mute end round radio:
+```
+snd_remove_soundevent Announcer.CTWin.CS2_Classic
+snd_remove_soundevent Announcer.TWin.CS2_Classic
+snd_remove_soundevent Event.CTWin
+snd_remove_soundevent Event.TERWin
+```
+
+Mute bomb planted/defused radio:
+```
+snd_remove_soundevent Event.BombDefused
+snd_remove_soundevent Event.BombDefused_Legacy1
+snd_remove_soundevent Event.BombDefused_Legacy2
+snd_remove_soundevent Event.BombDefused_Legacy3
+snd_remove_soundevent Event.BombPlanted
+snd_remove_soundevent Announcer.BombDefused.CS2_Classic
+snd_remove_soundevent Announcer.BombPlanted.CS2_Classic
+```
+
+`snd_list_soundevents` to get a list of all sounds. P.S. This command will spam the console with around 20 000 sounds.
+
+Unfortunately there is no known way to use wildcards with this feature.
 
 ## Change the skybox
 
