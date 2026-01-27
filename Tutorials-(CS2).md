@@ -3,6 +3,7 @@
 * **Basic Counter-Strike 2 Tutorials**
   * [Launch CS2 with HLAE](#launch-cs2-with-hlae)
   * [Hide the end match screen](#hide-the-end-match-screen)
+  * [Hide the bomb planted alert](#hide-the-bomb-planted-alert)
   * [Remove the flashbang effect](#remove-the-flashbang-effect)
   * [Remove smoke effects](#remove-smoke-effects)
 * **Advanced CS2 Tutorials**
@@ -18,6 +19,12 @@ If you are using an older HLAE version that doesn't have the dedicated CS2 launc
 ## Hide the end match screen
 
 `mirv_endofmatch 0` with HLAE version 2.181.1 or newer. Default is `1` which shows the end screen.
+
+## Hide the bomb planted alert
+
+`mirv_panorama panelstyle panelClassName=CSGOHudHintText opacity=0`
+
+See [[Source2:mirv_panorama]] for more information.
 
 ## Remove the flashbang effect
 
