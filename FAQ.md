@@ -139,7 +139,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * If using the custom loader and multiple .dll files, make sure AfxHook[...].dll is loaded first (being on top)
 * **13**
   * Make sure HLAE has been installed/extracted properly and that antivirus hasn't quarantined anything
-  * The wrong .dll is selected in the custom loader, or the game is not supported (e.g. TF2 64bit)
+  * The wrong .dll is selected in the custom loader, or the game is not supported
   * _[ReShade 5+]_ A `ReShade.ini` file (can be empty) may be required in the game .exe folder
   * _[ReShade]_ Make sure you have [copied the correct injector.exe](https://github.com/advancedfx/ReShade_advancedfx/wiki) to your ReShade folder
 * **1002**
