@@ -24,7 +24,7 @@
       * [Why is my matte stream black?](#why-is-my-matte-stream-black)
       * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
-      * [How to do a static gun camera?](#how-to-do-a-static-gun-camera)
+      * [How to do a static gun camera in CS:GO?](#how-to-do-a-static-gun-camera-in-csgo)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
     * [HLAE command list for the Source engine](#sourcecommands)
     * [Tutorials](#tutorials)
@@ -158,7 +158,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 * `Problem in C:\...\advancedfx\[...]`
   * Outdated HLAE version
   * A recent game update broke the latest HLAE version
-  * If using an old game version, you may need to use an appropriate HLAE version
+  * If using an old game version, you may need to use an [appropriate](https://github.com/advancedfx/advancedfx?tab=readme-ov-file#past-releases) HLAE version
 
 ## Common recording errors 
 
@@ -166,6 +166,7 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
   * FFmpeg is not installed properly. See [What is FFmpeg?](#what-is-ffmpeg) for more information
 * `AFXERROR: Failed writing image`
   * FFmpeg may not be installed properly. See [What is FFmpeg?](#what-is-ffmpeg) for more information
+  * The FFmpeg codec parameters may be incorrectly set
   * Incorrect `host_framerate` value, it needs to be above `0` in some games
   * Scrolling up above those error messages there will usually be a more specific error
 * `Error: Failed to create directories`
@@ -242,7 +243,7 @@ See the question / answer above (special characters in the file path)
 
 See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 
-## How to do a static gun camera?
+## How to do a static gun camera in CS:GO?
 
 You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
 
