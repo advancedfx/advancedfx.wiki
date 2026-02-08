@@ -136,7 +136,7 @@ mirv_streams add normal n;
 mirv_streams edit n capture beforeUi;
 ```
 
-### Depth based matte
+### Depth-based matte
 
 Requires HLAE 2.188.0 or newer.
 ```
@@ -154,7 +154,7 @@ mirv_streams edit dNoEnts afterCommands clear;
 mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 ```
 
-### Advanced depth based matte with median filter to filter out speckles
+### Advanced depth-based matte with median filter to filter out speckles
 
 Requires HLAE 2.188.0 or newer.
 ```
