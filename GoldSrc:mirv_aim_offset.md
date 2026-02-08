@@ -4,7 +4,7 @@
 
 Allows to set a offset relative to the entities origin and orientation (floating point values).
 
-Example: mirv_aim_offset 0 16.5 -8 would aim behind a players neck.
+Example: `mirv_aim_offset 0 16.5 -8` would aim behind a players neck.
 
 # See also
 
