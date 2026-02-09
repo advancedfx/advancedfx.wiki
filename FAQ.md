@@ -33,6 +33,7 @@
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
       * [How to remove the smoke effect in CS2?](#how-to-remove-the-smoke-effect-in-CS2)
+      * [How to do a static gun camera in CS2?](#how-to-do-a-static-gun-camera-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
     * [CS2 Tutorials](#tutorials-cs2)
   * **Source (1) and Source 2**
@@ -275,6 +276,13 @@ Use `mirv_noflash 1` with HLAE version 2.176.0 or newer.
 
 `sc_setclassflags SmokeVolumeObject 8`<br>
 `sc_setclassflags SmokeVolumeObject 0` // to bring it back
+
+## How to do a static gun camera in CS2?
+
+As we have [no plans](https://github.com/advancedfx/advancedfx/issues/873) to implement [[mirv_calcs|Source:mirv_calcs]] for CS2 natively into HLAE, here are some other options:
+* Source 2 Filmmaker
+* Custom [mirv-script](https://github.com/advancedfx/advancedfx/tree/main/misc/mirv-script) that users would need to code themselves
+* [paper's HLAE Observer Tool](https://github.com/papesgit/hot/releases)
 
 # [[Source2:Commands]]
 
