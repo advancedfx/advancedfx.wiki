@@ -282,7 +282,7 @@ Use `mirv_noflash 1` with HLAE version 2.176.0 or newer.
 As we have [no plans](https://github.com/advancedfx/advancedfx/issues/873) to implement [[mirv_calcs|Source:mirv_calcs]] for CS2 natively into HLAE, here are some other options:
 * Source 2 Filmmaker
 * Custom [mirv-script](https://github.com/advancedfx/advancedfx/tree/main/misc/mirv-script) that users would need to code themselves
-* [paper's HLAE Observer Tool](https://github.com/papesgit/hot/releases)
+* [paper's HLAE Observer Tool](https://github.com/papesgit/hot)
 
 # [[Source2:Commands]]
 
