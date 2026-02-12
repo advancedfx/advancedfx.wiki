@@ -217,8 +217,8 @@ How to separate the HUD from the game footage and composite it again in AE/Vegas
 
 ## CS:GO ReShade with HLAE
 
-ReShade Setup with HLAE (2022) by Alan Gaming  
-[https://youtu.be/88xcZJfMwdU](https://youtu.be/88xcZJfMwdU)
+We recommend this method:<br>
+https://github.com/advancedfx/ReShade_advancedfx/wiki#counter-strike-global-offensive
 
 ## Recording streams and depth effects in After Effects
 
