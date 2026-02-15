@@ -24,7 +24,7 @@
       * [Why is my matte stream black?](#why-is-my-matte-stream-black)
       * [Can I change weapon skins to their default skin?](#can-i-change-weapon-skins-to-their-default-skin)
       * [How to record the viewmodel only on a matte stream?](#how-to-record-the-viewmodel-only-on-a-matte-stream)
-      * [How to do a static gun camera in CS:GO?](#how-to-do-a-static-gun-camera-in-csgo)
+      * [How to do a weapon-mounted camera in CS:GO?](#how-to-do-a-weapon-mounted-camera-in-csgo)
       * [Why do firstperson sounds not follow the player?](#why-do-firstperson-sounds-not-follow-the-player)
     * [HLAE command list for the Source engine](#sourcecommands)
     * [Tutorials](#tutorials)
@@ -33,7 +33,7 @@
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
       * [How to remove the smoke effect in CS2?](#how-to-remove-the-smoke-effect-in-CS2)
-      * [How to do a static gun camera in CS2?](#how-to-do-a-static-gun-camera-in-CS2)
+      * [How to do a weapon-mounted camera in CS2?](#how-to-do-a-weapon-mounted-camera-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
     * [CS2 Tutorials](#tutorials-cs2)
   * **Source (1) and Source 2**
@@ -244,7 +244,7 @@ See the question / answer above (special characters in the file path)
 
 See this tutorial: [[CS:GO POV weapon only stream|CS:GO-POV-weapon-only-stream]]
 
-## How to do a static gun camera in CS:GO?
+## How to do a weapon-mounted camera in CS:GO?
 
 You are probably referring to [[mirv_calcs|Source:mirv_calcs]] (see example #2 on that page for a video example).
 
@@ -277,7 +277,7 @@ Use `mirv_noflash 1` with HLAE version 2.176.0 or newer.
 `sc_setclassflags SmokeVolumeObject 8`<br>
 `sc_setclassflags SmokeVolumeObject 0` // to bring it back
 
-## How to do a static gun camera in CS2?
+## How to do a weapon-mounted camera in CS2?
 
 As we have [no plans](https://github.com/advancedfx/advancedfx/issues/873) to implement [[mirv_calcs|Source:mirv_calcs]] for CS2 natively into HLAE, here are some other options:
 * Source 2 Filmmaker
