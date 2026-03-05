@@ -4,6 +4,7 @@
   * [Which games does HLAE support?](#which-games-does-hlae-support)
   * [Can HLAE get me VAC banned?](#can-hlae-get-me-vac-banned)
   * [Can I use HLAE with NOSTEAM or cracked version?](#can-i-use-hlae-with-nosteam-or-cracked-versions)
+  * [Does HLAE work on Linux?](#does-hlae-work-on-linux)
   * [Do I have to keep HLAE updated?](#do-i-have-to-keep-hlae-updated)
   * [What is FFmpeg?](#what-is-ffmpeg)
   * [Can I speed up the recording process?](#can-i-speed-up-the-recording-process)
@@ -102,6 +103,10 @@ While you might find help on sites like http://www.movienations.com/
 the HLAE team does not support NOSTEAM or cracked versions.
 
 Instead we encourage you to use a genuine Steam version in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555). Also for the purpose of movie making an old VAC banned account is more than enough.
+
+## Does HLAE work on Linux?
+
+While we currently don't plan to support Linux natively, some games may work through Wine or Proton. However, we cannot guarantee that every game will work.
 
 ## Do I have to keep HLAE updated?
 
