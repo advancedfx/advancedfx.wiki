@@ -41,7 +41,13 @@ They often come with a built-in command help, just like the normal HLAE commands
 
 They are delivered with each HLAE install in the resources/AfxHookSource2/snippets folder **can be activated by loading them using `mirv_script_load`** and giving the full path to them, example:
 ```
-mirv_script_load "C:\Program Files (x86)\HLAE\resources\AfxHookSource2\snippets\mirv_script_point.js".
+mirv_script_load "C:\Program Files (x86)\HLAE\resources\AfxHookSource2\snippets\mirv_script_point.js"
+```
+OR
+
+**Since HLAE 2.187.2** `mirv_script_load` supports relative path to HLAE snippets folder, example:
+```
+mirv_script_load "mirv_script_point.js"
 ```
 
 List of optionally available script snippet commands:
