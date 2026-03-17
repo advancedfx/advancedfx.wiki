@@ -4,7 +4,7 @@ Other option is [Valve's demoui PlayCommands](https://developer.valvesoftware.co
 
 ## Built in command help / navigation
 
-The manual doesn't cover all the options available through the mirv_cmd command. Basically enter the mirv_cmd command to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
+The manual doesn't cover all the options available through the `mirv_cmd` command. Basically enter the `mirv_cmd` command to get help for the current (sub-)command. If the help displays a subcommand with <tt>[...]</tt> behind it, then you can enter everything in-front to get more help for that sub-command.
 
 ## Save as / load from xml file
 
@@ -17,7 +17,7 @@ Files are stored relative to the game .exe folder.
 
 ## Animated commands / command curves
 
-Example:
+Example (for CS:GO specifically):
 
 ```
 // Example config for driving time with mirv_cmd curves:
@@ -28,7 +28,7 @@ mirv_cmd addAtTick 4000 "mirv_time drive default"
 
 The example adds two commands:
 
-The first command is executed between tick 1000 and 4000 with two curves that can be used inside the command: The first curve referred to by `{0}` is set to be interpolated cubicaly (needs at least 4 key-value pairs) and the key times are given in absolute space, the second referred to by `{1}` is interpolated linearly (needs at least 2 key-value pairs) and the key times are given in default relative space.
+The first command is executed between tick 1000 and 4000 with two curves that can be used inside the command: The first curve referred to by `{0}` is set to be interpolated cubically (needs at least 4 key-value pairs) and the key times are given in absolute space, the second referred to by `{1}` is interpolated linearly (needs at least 2 key-value pairs) and the key times are given in default relative space.
 
 The second command is set to be executed at (approximately) tick 4000 in order to restore the default mirv_time drive.
 
