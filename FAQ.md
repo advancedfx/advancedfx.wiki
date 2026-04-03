@@ -15,6 +15,7 @@
   * [The game crashes / crashes upon recording / HLAE crashes / doesn't seem to hook](#the-game-crashes--crashes-upon-recording--hlae-crashes--doesnt-seem-to-hook-i-see-no-message-in-the-console)
   * [Image injection failed / Launch failed](#image-injection-failed--launch-failed)
   * [HlaeCore.msi cannot be found](#hlaecoremsi-cannot-be-found)
+  * [HLAE doesn't record anything except audio (and not giving any errors)](#hlae-doesnt-record-anything-except-audio-and-not-giving-any-errors)
 * **Game (engine) specific problems**
   * **Source** (1)
     * [New user](#new-user)
@@ -210,6 +211,12 @@ This is related to the HLAE_Setup.exe / [installer version](#how-to-install--uni
 To fix this, you will need to repair the install by using the HLAE_Setup.exe from the **same** version you were using previously. In the warning with HlaeCore.msi there should be a version number included. That is the version you will need to use. If you cannot find the version number, try checking the app list of installed programs. You can find the older versions [here](https://github.com/advancedfx/advancedfx/releases).
 
 You may need to add an exception to Windows Defender or the anti-virus software you use, or allow the file to run if it's being flagged.
+
+## HLAE doesn't record anything except audio (and not giving any errors)
+
+We have had a rare report of third-party overlays that could interfere with HLAE recording, and we have managed to reproduce it in Counter-Strike 2 with the overlay from RTSS (RivaTuner Statistics Server). There may be other overlays that could affect it as well.
+
+If you do get errors in the console, see [common recording errors](#common-recording-errors) instead.
 
 # Game (engine) specific problems
 
