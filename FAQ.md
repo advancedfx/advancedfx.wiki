@@ -191,6 +191,9 @@ If you are using the portable/zip version of HLAE, make sure to extract the arch
 * In Steam, verify that your game installation is not corrupted by clicking _Verify Integrity of Game Files_ under the _Local Files_ tab of the game's properties
 * _[CS:GO]_ If you have an addons folder in the Counter-Strike Global Offensive\csgo folder, either rename, move or delete it
 * Changing `mat_queue_mode` can cause demo crashes, make sure it's set to the same value in your cfg/video.txt as in-game
+* In case you use FACEIT Anti-Cheat, the driver needs to be disabled:  
+Go to the Anti-cheat tray icon and choose “disable driver”. This will allow you to unload the driver without uninstalling the Anti-cheat. Please keep in mind that if you do disable the driver, you will be asked to restart your PC before being able to play any of the games they protect.  
+https://support.faceit.com/hc/en-us/articles/9394666828188-What-is-FACEIT-Anti-cheat-and-how-does-it-work
 
 ## Image injection failed / Launch failed
 
