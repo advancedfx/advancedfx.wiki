@@ -70,8 +70,6 @@ Currently the following games are supported for this option:
 - Left 4 Dead 2
 - Team Fortress 2
 
-Further Source 1 games, _that already work with HLAE (e.g. mirv_campath)_, can be added with reasonable effort, feel free to open a feature request and supply us with the materialsystem.dll of that Source 1 game.
-
 For games other than CS:GO (e.g. TF2) the capturing process will only record when the console is closed (just like startmovie, because we detour startmovie for the audio).
 
 Additionally to the `host_framerate` you will need to set `mirv_streams record fps` to the same value, because in most games we can not detect the `host_framerate` value currently.
