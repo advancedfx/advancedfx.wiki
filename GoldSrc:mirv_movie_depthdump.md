@@ -23,6 +23,16 @@ When using the [[mirv_movie_splitstreams|GoldSrc:mirv_movie_splitstreams]] ([[ma
 
 See [[mirv_depth_exr|GoldSrc:mirv_depth_exr]]
 
+# Tip: 10 Bit precision FFMPEG streams
+
+```
+mirv_depth_exr 1
+mirv_movie_ffmpeg allDepth options "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}"
+mirv_movie_ffmpeg allDepth enabled 1
+```
+
+Requires FFMPEG to be installed and configured with HLAE, see [[GoldSrc:mirv_movie_ffmpeg]].
+
 # Tip: Depth slicing
 
 The debug commands [[__mirv_depth_slice_lo|GoldSrc:__mirv_depth_slice_lo]] and [[__mirv_depth_slice_hi|GoldSrc:__mirv_depth_slice_hi]] allow to output only a slice of the depth buffer. This is useful in case your output format has way lower precision than your graphic card buffer, which is usually the case in the default settings ([[__mirv_depth_bpp|GoldSrc:__mirv_depth_bpp]]).
