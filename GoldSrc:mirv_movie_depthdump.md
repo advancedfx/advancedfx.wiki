@@ -1,3 +1,5 @@
+For this feature to work correctly make sure to use the default value `r_mirroralpha 1`, otherwise the depth buffer might appear black
+
 # Syntax
 
 <tt>mirv_movie_depthdump _**0**|1|2|3_</tt>
