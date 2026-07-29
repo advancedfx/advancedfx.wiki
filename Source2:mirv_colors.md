@@ -47,3 +47,7 @@ It will make CT and T colors blue and red respectively in multiple places.
 ## About updating colors
 
 The game doesn't update these values instantly: Glow updates when switching spectate mode or when changing spectated player. Same applies to teamid_overhead, but it can also be updated by switching `sv_teamid_overhead` off/on. Trails color applies only on it's creation, same for smokes.
+
+# See also
+
+* [[Source2:mirv_glow]]
