@@ -32,6 +32,8 @@ mirv_glow entities set 3471718 1
 ```
 This command takes handle as id, you can get it from `mirv_listentities`<br>
 Also this could lead into bugged behavior by game e.g. wrong glow color. To resolve this just rewind to the beginning of the round and let it play, so it takes correct color as events happen to given entity.
+
 # See also
+
 * [Source2:mirv_listentities](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_listentities)
 * [Source2:mirv_colors](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_colors)
