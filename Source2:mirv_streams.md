@@ -216,7 +216,7 @@ mirv_streams edit viewModel settings afxFfmpegProresAlpha;
 mirv_streams edit particlesBlack settings afxFfmpegProres;
 mirv_streams edit particlesWhite settings afxFfmpegProres;
 ```
-#### Composing the streams
+#### Compositing the streams
 
 This should could be composed in the video editor as follows from bottom layer left to top layer right:<br/>
 `aSolidBlackLayerHere | (world | players | weapons | viewmodel) * (particlesWhite - particlesBlack) + particlesBlack`<br/>
@@ -228,9 +228,9 @@ This should could be composed in the video editor as follows from bottom layer l
 See video tutorial demonstrating it: https://youtu.be/MueAj5j4XtU
 
 Notes:
-- weaponsMatte/playersMatte/viewModelMatte are normal streams with predefined settings and they could be edited with `mirv_streams edit`
-- Question: Why do some zOnly things flicker between black and transparent with custom settings, based on e.g. distance.<br/>
-Answer: This depends on the drawing order of things and is not really a bug, the background might be really black there (drawn early) or transparent (drawn after world). 
+- `weaponsMatte`/`playersMatte`/`viewModelMatte` are normal streams with predefined settings and they could be edited with `mirv_streams edit`
+- **Question**: _Why do some zOnly things flicker between black and transparent with custom settings, based on e.g. distance?_<br/>
+**Answer**: _This depends on the drawing order of things and is not really a bug, the background might be really black there (drawn early) or transparent (drawn after world)._ 
 
 
 # See also
