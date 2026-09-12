@@ -218,7 +218,7 @@ mirv_streams edit particlesWhite settings afxFfmpegProres;
 ```
 #### Composing the streams
 
-This should could be composed in the video editor as follows from bottom layer left to top layer right:
+This should could be composed in the video editor as follows from bottom layer left to top layer right:<br/>
 `aSolidBlackLayerHere | (world | players | weapons | viewmodel) * (particlesWhite - particlesBlack) + particlesBlack`<br/>
 `|` = normal compositing (straight alpha-blending if any)<br/>
 `+` = Add<br/>
