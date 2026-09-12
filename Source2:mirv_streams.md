@@ -15,7 +15,7 @@ Information on how to set up and access the screen recording feature. The previo
   * [Separate HUD (white/black method)](#separate-hud-whiteblack-method)
   * [Depth based matte](#depth-based-matte)
   * [Advanced depth based matte with median filter](#advanced-depth-based-matte-with-median-filter-to-filter-out-speckles)
-  * [Multi stream recording](#multi-stream-recording)
+  * [Alpha matte streams](#alpha-matte-stream-examples)
 
 # Supported games
 
