@@ -198,7 +198,7 @@ mirv_streams edit depthNoEnts afterCommands add sc_setclassflags SkinnedObject 0
 mirv_streams edit depthNoEnts settings myInter2;
 ```
 
-### Multi stream recording
+### Alpha matte stream examples
 
 Requires HLAE 2.192.2 or newer and ffmpeg
 ```
