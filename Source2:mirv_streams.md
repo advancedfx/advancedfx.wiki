@@ -15,6 +15,7 @@ Information on how to set up and access the screen recording feature. The previo
   * [Separate HUD (white/black method)](#separate-hud-whiteblack-method)
   * [Depth based matte](#depth-based-matte)
   * [Advanced depth based matte with median filter](#advanced-depth-based-matte-with-median-filter-to-filter-out-speckles)
+  * [Multi stream recording](#multi-stream-recording)
 
 # Supported games
 
@@ -196,6 +197,41 @@ mirv_streams edit depthNoEnts afterCommands clear;
 mirv_streams edit depthNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 mirv_streams edit depthNoEnts settings myInter2;
 ```
+
+### Multi stream recording
+
+Requires HLAE 2.192.2 or newer and ffmpeg
+```
+mirv_streams add world world;
+mirv_streams add weaponsMatte weapons;
+mirv_streams add playersMatte players;
+mirv_streams add viewModelMatte viewModel;
+mirv_streams add particlesBlack particlesBlack;
+mirv_streams add particlesWhite particlesWhite;
+
+mirv_streams edit world settings afxFfmpegProres;
+mirv_streams edit weapons settings afxFfmpegProresAlpha;
+mirv_streams edit players settings afxFfmpegProresAlpha;
+mirv_streams edit viewModel settings afxFfmpegProresAlpha;
+mirv_streams edit particlesBlack settings afxFfmpegProres;
+mirv_streams edit particlesWhite settings afxFfmpegProres;
+```
+#### Composing the streams
+
+This should could be composed in the video editor as follows from bottom layer left to top layer right:
+`aSolidBlackLayerHere | (world | players | weapons | viewmodel) * (particlesWhite - particlesBlack) + particlesBlack`<br/>
+`|` = normal compositing (straight alpha-blending if any)<br/>
+`+` = Add<br/>
+`-` = Subtract<br/>
+`*` = Multiply<br/>
+
+See video tutorial demonstrating it: https://youtu.be/MueAj5j4XtU
+
+Notes:
+- weaponsMatte/playersMatte/viewModelMatte are normal streams with predefined settings and they could be edited with `mirv_streams edit`
+- Question: Why do some zOnly things flicker between black and transparent with custom settings, based on e.g. distance.<br/>
+Answer: This depends on the drawing order of things and is not really a bug, the background might be really black there (drawn early) or transparent (drawn after world). 
+
 
 # See also
 
