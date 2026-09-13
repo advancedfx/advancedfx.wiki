@@ -159,7 +159,7 @@ mirv_streams edit dNoEnts afterCommands add sc_setclassflags SkinnedObject 0;
 
 Requires HLAE 2.188.0 or newer.
 ```
-// This one requires ffmpeg 8 or newer. We use Prores4444 codec for example.
+// This one requires FFmpeg 8 or newer. We use Prores4444 codec for example.
 
 mirv_streams settings add ffmpeg Prores4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
 
@@ -200,7 +200,7 @@ mirv_streams edit depthNoEnts settings myInter2;
 
 ### Alpha matte stream examples
 
-Requires HLAE 2.192.2 or newer and ffmpeg
+Requires HLAE 2.192.2 or newer and FFmpeg
 ```
 mirv_streams add world world;
 mirv_streams add weaponsMatte weapons;
