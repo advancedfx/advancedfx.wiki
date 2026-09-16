@@ -1,3 +1,7 @@
+## mirv_fix forceClInterpRatio 0|1
+
+By default (1), this forces `cl_interp_ratio 1` automatically after loading a demo, which can help to reduce player stuttering when recording.
+
 ## mirv_fix time [...]
 
 Fixes Panorama UI and Scene System (e.g. water shader) time when recording with [[mirv_streams|Source2:mirv_streams]].
