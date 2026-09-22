@@ -64,6 +64,8 @@ Other available (built-in) example presets (these cannot be modified):
 * `afxFfmpegHuffyuv` // lossless, higher file size .avi (requires Huffyuv to be installed)
 * `afxFfmpegLosslessBest` // lossless, high file size .mp4
 * `afxFfmpegLosslessFast` // lossless, higher file size .mp4
+* `afxFfmpegProres` // high quality, high file size .mov
+* `afxFfmpegProresAlpha` // same as above, but supports alpha channel
 * `afxFfmpegRaw` // raw (uncompressed) .avi
 * `afxFfmpegYuv420p` // low quality, low file size .mp4
 * `afxSampler30` // basic sampler that exports to 30 FPS
