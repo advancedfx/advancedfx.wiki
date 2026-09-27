@@ -38,6 +38,7 @@
       * [How to do a weapon-mounted camera in CS2?](#how-to-do-a-weapon-mounted-camera-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
     * [CS2 Tutorials](#tutorials-cs2)
+    * [[CS2: Old versions for breaking changes]]
   * **Source (1) and Source 2**
     * **Frequently Asked Questions**
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
