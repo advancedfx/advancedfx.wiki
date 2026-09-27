@@ -5,6 +5,7 @@
 * [Tutorials](#tutorials)
 * [Launching CS2](#launching-counter-strike-2)
 * [Command line descriptions](#command-line-descriptions)
+* [Old versions for breaking changes](#old-versions-for-breaking-changes)
 
 # About
 
@@ -78,3 +79,7 @@ See https://developer.valvesoftware.com/wiki/Command_line_options_(Source_2) for
 
 ### Other possible command line options
 * `-afxFixNetCon`: https://github.com/ValveSoftware/csgo-osx-linux/issues/3603#issuecomment-2163695087
+
+# Old versions for breaking changes
+
+See [[CS2: Old versions for breaking changes]]
