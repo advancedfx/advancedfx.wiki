@@ -10,7 +10,8 @@ Information on how to set up and access the screen recording feature. The previo
   * [Start and stop recording](#start-and-stop-recording-respectively)
 * [Multiple streams](#multiple-streams)
   * [Example: recording a depth and before Panorama UI captured normal stream](#example-recording-a-depth-and-before-panorama-ui-captured-normal-stream)
-  * [Settings for OpenEXR depth](#settings-for-openexr-depth)
+  * [Settings for OpenEXR depth (23 Bit)](#settings-for-openexr-depth)
+  * [10 Bit precision depth](#10-bit-precision-depth)
   * [Separate HUD on alpha](#separate-hud-on-alpha)
   * [Separate HUD (white/black method)](#separate-hud-whiteblack-method)
   * [Depth based matte](#depth-based-matte)
@@ -106,6 +107,8 @@ mirv_streams record end; demo_pause
 
 ### Settings for OpenEXR depth:
 
+(up to 23 Bit precision)
+
 ```
 mirv_streams add depth exr
 mirv_streams edit exr depthMode linear // alternatively use pyramidalLinear for not using spherical correction
@@ -114,6 +117,30 @@ mirv_streams edit exr depthValMax 0 // when both depthVal and depthValMax are 0,
 mirv_streams edit exr depthChannels gray
 mirv_streams edit exr captureType depthF
 mirv_streams edit exr settings afxClassic
+```
+
+
+### 10-bit precsison depth:
+
+Requires HLAE 2.188.0 or newer.
+
+```
+// This one requires FFmpeg 8 or newer. We use Prores4444 codec for example.
+// Hint: adjust both times 4096 appears to your wanted maximum depth value.
+
+mirv_streams settings add ffmpegEx ffDepth "";
+mirv_streams settings edit ffDepth options "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0";
+mirv_streams settings edit ffDepth options+ " -filter_complex {QUOTE}[0:v]setsar=sar=1/1,geq=lum_expr='p(X,Y)/4096'[out]{QUOTE}";
+mirv_streams settings edit ffDepth options+ " -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le -map {QUOTE}[out]{QUOTE} {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
+
+mirv_streams add normal depth;
+mirv_streams edit depth capture beforeUi;
+mirv_streams edit depth captureType depthF;
+mirv_streams edit depth depthChannels gray;
+mirv_streams edit depth depthMode pyramidalLinear;
+mirv_streams edit depth depthVal 0;
+mirv_streams edit depth depthValMax 4096;
+mirv_streams edit depth settings ffDepth;
 ```
 
 ### Separate HUD on alpha
@@ -166,9 +193,9 @@ Requires HLAE 2.188.0 or newer.
 mirv_streams settings add ffmpeg Prores4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
 
 mirv_streams settings add ffmpegEx ffInterMaskEx "";
-mirv_streams settings edit ffInterMaskEx options "{QUOTE}{FFMPEG_PATH}{QUOTE} -vsync 0 -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0";
+mirv_streams settings edit ffInterMaskEx options "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0";
 mirv_streams settings edit ffInterMaskEx options+ " -filter_complex {QUOTE}[0:v]setsar=sar=1/1,geq=lum_expr='p(X,Y)/4096'[s];[s]select=n=2:e='mod(n,2)+1'[s0][s1];[s0]setpts=(PTS/2-STARTPTS/2)[s0s];[s1]setpts=(PTS/2-STARTPTS/2)[s1s];[s0s][s1s]blend=all_expr='clip(abs(A-B)*2048,0,1)',median[out]{QUOTE}";
-mirv_streams settings edit ffInterMaskEx options+ " -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le -map {QUOTE}[out]{QUOTE} {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
+mirv_streams settings edit ffInterMaskEx options+ " -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le -map {QUOTE}[out]{QUOTE} -fps_mode passthrough {QUOTE}{AFX_STREAM_PATH}\\video.mov{QUOTE}";
 
 mirv_streams settings add interleave myInter myInter2;
 mirv_streams settings edit myInter settings ffInterMaskEx;
