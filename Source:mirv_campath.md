@@ -19,6 +19,7 @@ This command allows to make campaths easily.
   * [Scaling the duration](#scaling-the-duration-of-the-path)
   * [Further editing tools](#further-editing-tools)
 * [Selecting keyframes](#keyframe-selection-tools)
+* [Hold the campath view in place before and after](#hold-the-campath-view-in-place-before-and-after)
 * [Workflow examples](#workflow-examples)
   * [#1: Adding keyframes in slowed demo time](#1-adding-keyframes-in-slowed-demo-time)
   * [#2: Using mirv_input camera in a paused demo](#2-using-mirv_input-camera-in-a-paused-demo)
@@ -140,9 +141,17 @@ When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_c
 
 Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabled.
 
+# Hold the campath view in place before and after
+
+`mirv_campath hold 0|1`
+
+When setting this to `1`, the current view will move to the first campath before it begins, and after the campath ends, the camera will stay on the last campath.
+
+`0` to disable it.
+
 # Workflow examples
 
-With what we have learned from the commands above, listed below are some example workflows using the campath feature.
+With what we have learned from some of the commands above, listed below are some example workflows using the campath feature.
 
 ## #1: Adding keyframes in slowed demo time
 
