@@ -27,6 +27,12 @@ https://code.google.com/archive/p/coldemoplayer/
 
 ### Other tools
 
+### Source 2 Viewer
+
+Browse VPK archives, view, export, and decompile Source 2 assets, including maps, models, materials, textures, sounds.  
+_Fully open-source and reverse-engineered._  
+https://s2v.app/
+
 ### io_import_vmf 
 A Valve Map Format (.vmf) and Valve Material Type (.vmt) importer for Blender.  
 https://github.com/lasa01/io_import_vmf
