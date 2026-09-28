@@ -10,8 +10,8 @@ Information on how to set up and access the screen recording feature. The previo
   * [Start and stop recording](#start-and-stop-recording-respectively)
 * [Multiple streams](#multiple-streams)
   * [Example: recording a depth and before Panorama UI captured normal stream](#example-recording-a-depth-and-before-panorama-ui-captured-normal-stream)
-  * [Settings for OpenEXR depth (23 Bit)](#settings-for-openexr-depth)
-  * [10 Bit precision depth](#10-bit-precision-depth)
+  * [Settings for OpenEXR depth (23-bit)](#settings-for-openexr-depth)
+  * [10-bit precision depth](#10-bit-precision-depth)
   * [Separate HUD on alpha](#separate-hud-on-alpha)
   * [Separate HUD (white/black method)](#separate-hud-whiteblack-method)
   * [Depth based matte](#depth-based-matte)
@@ -107,7 +107,7 @@ mirv_streams record end; demo_pause
 
 ### Settings for OpenEXR depth:
 
-(up to 23 Bit precision)
+(Up to 23-bit precision)
 
 ```
 mirv_streams add depth exr
@@ -120,13 +120,13 @@ mirv_streams edit exr settings afxClassic
 ```
 
 
-### 10-bit precsison depth:
+### 10-bit precision depth:
 
 Requires HLAE 2.188.0 or newer.
 
 ```
 // This one requires FFmpeg 8 or newer. We use Prores4444 codec for example.
-// Hint: adjust both times 4096 appears to your wanted maximum depth value.
+// Hint: adjust both "4096" values to your wanted maximum depth value.
 
 mirv_streams settings add ffmpegEx ffDepth "";
 mirv_streams settings edit ffDepth options "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0";
@@ -247,7 +247,7 @@ mirv_streams edit particlesWhite settings afxFfmpegProres;
 ```
 #### Compositing the streams
 
-This should could be composed in the video editor as follows from bottom layer left to top layer right:<br/>
+This should be composed in the video editor as follows from bottom layer left to top layer right:<br/>
 `aSolidBlackLayerHere | (world | players | weapons | viewmodel) * (particlesWhite - particlesBlack) + particlesBlack`<br/>
 `|` = normal compositing (straight alpha-blending if any)<br/>
 `+` = Add<br/>
