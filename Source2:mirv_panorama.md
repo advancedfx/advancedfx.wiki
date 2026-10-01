@@ -24,7 +24,17 @@ mirv_panorama panelStyle panelId=trueview_row opacity=0
 mirv_panorama panelStyle panelClassName=CSGOHudHintText opacity=0
 ```
 
+### Hide scoreboard
+```
+mirv_panorama panelStyle panelId=Scoreboard opacity=0
+```
+
+### Hide end of match stats
+```
+mirv_panorama panelStyle panelId=EndOfMatch opacity=0
+```
+
 ## Notes
 - The scope is limited to panels defined in `panorama/layout/hud/hud.xml` and their children.
 - Currently when matching panels by class name, the property is applied to all instances.
-- When reloading demo, the commands have to be re-applied.
+- When reloading a demo, the commands have to be re-applied.
