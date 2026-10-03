@@ -135,8 +135,8 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 
 The HLAE team is not responsible for maintaining the translations. If there is a problem please contact the people that wrote it.
 
-* **[Russian translation](http://www.movienations.com/mirv_hlae_tool/)** by [MovieNations.com](http://www.movienations.com)
-* **[Japanese translation](http://www13.atwiki.jp/cstrikemovie/pages/15.html)** by [23 productions](http://s1.shard.jp/manabyu/index.html)
+* **[Russian translation](http://www.movienations.com/mirv_hlae_tool/)** by **MovieNations.com**
+* **[Japanese translation](http://www13.atwiki.jp/cstrikemovie/pages/15.html)** by **23 productions**
 
 # See also
 
