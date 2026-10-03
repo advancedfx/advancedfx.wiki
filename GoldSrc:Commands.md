@@ -123,13 +123,13 @@ This page lists most of the HLAE ([[AfxHookGoldSrc]]) console commands for GoldS
 [[mirv_tas_mode|GoldSrc:mirv_tas_mode]]<br />
 [[mirv_voice_block|GoldSrc:mirv_voice_block]]<br />
 [[mirv_whereami|GoldSrc:mirv_whereami]]<br />
-[[mirv_zoom_digital|GoldSrc:mirv_zoom_digital]]<br />
-[[mirv_zoom_digital_x|GoldSrc:mirv_zoom_digital_x]]<br />
-[[mirv_zoom_digital_y|GoldSrc:mirv_zoom_digital_y]]<br />
-[[mirv_zoom_optical|GoldSrc:mirv_zoom_optical]]<br />
-[[mirv_zoom_speed|GoldSrc:mirv_zoom_speed]]<br />
-[[mirv_zoom_start|GoldSrc:mirv_zoom_start]]<br />
-[[mirv_zoom_stop|GoldSrc:mirv_zoom_stop]]<br />
+[mirv_zoom_digital](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_digital)<br/>
+[mirv_zoom_digital_x](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_digital_x)<br/>
+[mirv_zoom_digital_y](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_digital_y)<br/>
+[mirv_zoom_optical](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_optical)<br/>
+[mirv_zoom_speed](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_speed)<br/>
+[mirv_zoom_start](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_start)<br/>
+[mirv_zoom_stop](https://github.com/advancedfx/advancedfx/wiki/GoldSrc%3Amirv_zoom_stop)
 
 # Translations
 
