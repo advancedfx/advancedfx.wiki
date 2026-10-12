@@ -3,6 +3,7 @@ This command is for modifying some panorama related things.
 ## Supported Games
 
 Only Counter-Strike 2 is supported.
+Requires HLAE 2.187.6 or newer.
 
 ## Usage
 
