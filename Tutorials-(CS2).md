@@ -23,9 +23,9 @@ If you are using an older HLAE version that doesn't have the dedicated CS2 launc
 
 ## Hide the bomb planted alert
 
-`mirv_panorama panelstyle panelClassName=CSGOHudHintText opacity=0`
+`mirv_panorama panelstyle panelClassName=CSGOHudHintText opacity=0` with HLAE version 2.187.6 or newer.
 
-See [[Source2:mirv_panorama]] for more information.
+See [[Source2:mirv_panorama]] for more information. 
 
 ## Remove the flashbang effect
 
