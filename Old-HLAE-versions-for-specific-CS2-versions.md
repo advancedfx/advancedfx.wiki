@@ -8,6 +8,3 @@ https://github.com/advancedfx/advancedfx/releases/tag/v2.188.0
 
 - **CS2 1.41.4.1** - **HLAE 2.189.7** - 19 April 2026 (before second AG2 update)  
 https://github.com/advancedfx/advancedfx/releases/tag/v2.189.7
-
-- **CS2 1.41.6.7** - **HLAE 2.190.2** - 06 July 2026  
-https://github.com/advancedfx/advancedfx/releases/tag/v2.190.2 
