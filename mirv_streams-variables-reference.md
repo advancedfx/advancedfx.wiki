@@ -16,13 +16,11 @@ Classic image sequence only:<br>
 Other: <br>
 `{SETTING_NAME}` - name of the child setting (multi settings only).<br>
 `{ENTITY_INDEX}` - numeric, entity index for per entity outputs.<br>
-`{AFX_OUTPUT_FILE}` - output file path for ffmpeg options.<br>
-`{AFX_STREAM_PATH}` - folder of `{AFX_OUTPUT_FILE}` ffmpeg options.
 
 Notes:
 
 - Literal braces: use `{{` and `}}`
-- AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg.
+- AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg, see below.
 
 ## Customizable commands and their default value
 
@@ -79,5 +77,71 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENT
 
 ## FFMPEG Options variables
 
+`mirv_settings add ffmpeg <name> <options>`<br>
+Variables:<br>
+`{QUOTE}` - for `"`<br>
+`{AFX_OUTPUT_FILE}` - output file path<br>
+`{AFX_STREAM_PATH}` - folder of `{AFX_OUTPUT_FILE}`<br>
+Example: `mirv_streams settings add ffmpeg exampleProres4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"`<br>
+Then edit path if neccessary `mirv_settings edit exampleProres4444 path "{STREAM_PATH}\video.mov"`<br>
+Default path is `"{STREAM_PATH}\video.mov"`<br>
+
+`mirv_settings add ffmpegEx <name> <options>`<br>
+Variables are the same as above and additionally:<br>
+`{FFMPEG_PATH}`, `{PIXEL_FORMAT}`, `{FRAMERATE}`, `{WIDTH}`, `{HEIGHT}`<br>
+Example:<br>
+```
+mirv_streams settings add ffmpegEx exampleProres4444 "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0 -vf setsar=sar=1/1 -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"
+mirv_streams settings edit exampleProres4444 path "{STREAM_PATH}\video.mov";
+```
+
+## Default output files layout
+
+### AfxHookGoldSrc
+```
+untitled_rec\
+└── take0000\
+    ├── campath.xml               // only if the campath is saved at record start
+    ├── motion.bvh                // mirv_camexport_mode other than 0 or 2
+    ├── motion_left.bvh           // mirv_camexport_mode 2 or higher
+    ├── motion_right.bvh          // mirv_camexport_mode 2 or higher
+    ├── sound.wav                 // mirv_movie_export_sound
+    ├── sound_extra.wav           // mirv_movie_export_sound with extra sound
+    ├── all\                      // each stream has 00000.bmp, 00001.bmp... or video.mp4
+    ├── world\
+    ├── entity\
+    ├── depthall\
+    ├── depthworld\
+    ├── hudcolor\
+    ├── hudalpha\
+    └── debug\
+```
+
+### AfxHookSource, AfxHookSource2
+```
+untitled_rec\                                   // mirv_streams record name
+└── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
+    ├── audio.wav                               // mirv_streams record startMovieWav path
+    ├── campath.xml                             // mirv_streams record campath path
+    ├── cam_main.cam                            // mirv_streams record cam path
+    ├── 00000.tga, 00001.tga... or screen.mov   // screen recording / mirv_streams record screen name
+    ├── <streamName>\                           // one folder per stream
+    │   └── 00000.tga, 00001.tga... or video.mov
+    ├── <multiStream>\                          // stream using a multi setting
+    │   ├── afxClassic\                         // <childSettingName>
+    │   │   └── 00000.tga, 00001.tga...
+    │   └── afxFfmpeg\                          // <childSettingName>
+    │       └── video.mp4
+└──
+```
+
+### AfxHookSource (same as above and additionally) 
+```
+take0000\
+├── afxGameRecord.agr             // mirv_streams record agr path 
+├── cam_main.bvh                  // mirv_streams record bvh cam path
+├── cam_ent_<entityIndex>.bvh     // mirv_streams record bvh ent path (32-bit CS:GO/CS:CO only)
+└── entity_<entityIndex>.wav      // mirv_streams record voices path (32-bit CS:GO/CS:CO only)
+```
 
 ## Examples
