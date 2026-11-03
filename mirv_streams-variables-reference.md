@@ -37,16 +37,16 @@ Default: take<br>
 `mirv_streams record screen name <name`> - Name used for `{STREAM_NAME}` of the screen recording<br>
 Default: screen<br>
 
-`mirv_streams record cam path default|"<pathTemplate>"` - Camera motion data output file<br>
-Default: `{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\cam_main.cam`<br>
+`mirv_streams record cam path default|<pathTemplate>` - Camera motion data output file<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\cam_main.cam"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
 
-`mirv_streams record campath path default|"<pathTemplate>"` - Campath output file<br>
-Default: `{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\campath.xml`<br>
+`mirv_streams record campath path default|<pathTemplate>` - Campath output file<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\campath.xml"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
 
-`mirv_streams record startMovieWavPath default|"<pathTemplate>"` - WAV audio output file<br>
-Default: `{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\audio.wav`<br>
+`mirv_streams record startMovieWavPath default|<pathTemplate>` - WAV audio output file<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\audio.wav"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
 
 
