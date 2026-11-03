@@ -1,5 +1,11 @@
 Since HLAE 2.193.0 there is a lot more possible to customize with regards to output files.
 
+* [Variables](#variables)
+* [Customizable commands and their default values](#customizable-commands-and-their-default-values)
+* [FFMPEG Options variables](#ffmpeg-options-variables)
+* [Default output files layout](#default-output-files-layout)
+* [Examples](#examples)
+
 ## Variables
 
 `{RECORD_PATH}` - full path of mirv_streams record name.<br>
@@ -22,7 +28,7 @@ Notes:
 - Literal braces: use `{{` and `}}`
 - AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg, see below.
 
-## Customizable commands and their default value
+## Customizable commands and their default values
 
 ### AfxHookSource, AfxHookSource2:
 
