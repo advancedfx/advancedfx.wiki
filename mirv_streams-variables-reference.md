@@ -61,7 +61,9 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{STR
 Default (e.g. for afxFfmpegProres): `"{STREAM_PATH}\video.mov"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{STREAM_NAME}`, `{STREAM_PATH}`<br>
 
-TODO: multi settings, interleave
+`mirv_streams settings edit <multiSetting> path default|<pathTemplate>`<br>
+Default: `"{STREAM_PATH}\{SETTING_NAME}"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{STREAM_NAME}`, `{STREAM_PATH}`, `{SETTING_NAME}`<br>
 
 ### AfxHookSource
 
