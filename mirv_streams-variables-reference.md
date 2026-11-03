@@ -144,3 +144,30 @@ take0000\
 ```
 
 ## Examples
+
+### Custom layout for AfxHookSource, AfxHookSource2
+```
+mirv_streams record name "D:\recordings";
+mirv_streams settings edit afxFfmpegProres path "{RECORD_PATH}\{TAKE}{TAKE_NUMBER}_{STREAM_NAME}.mov";
+
+mirv_streams record startMovieWavPath "{RECORD_PATH}\{TAKE}{TAKE_NUMBER}.wav";
+mirv_streams record campath path "{RECORD_PATH}\{TAKE}{TAKE_NUMBER}.xml";
+mirv_streams record campath enabled 1;
+mirv_streams record cam path "{RECORD_PATH}\{TAKE}{TAKE_NUMBER}.cam"
+mirv_streams record cam enabled 1;
+
+mirv_streams add normal normal;
+mirv_streams add depth depth;
+mirv_streams edit normal settings afxFfmpegProres;
+mirv_streams edit depth settings afxFfmpegProres;
+```
+
+Results in following layout:
+```
+D:\recordings\
+├── take0000_normal.mov
+├── take0000_depth.mov
+├── take0000.wav
+├── take0000.xml
+└── take0000.cam
+```
