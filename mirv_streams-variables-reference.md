@@ -179,3 +179,13 @@ D:\recordings\
 ├── take0000.xml
 └── take0000.cam
 ```
+
+### Custom layout with mirv-script for AfxHookSource2
+```
+TODO
+```
+
+Results in following layout:
+```
+TODO
+```
