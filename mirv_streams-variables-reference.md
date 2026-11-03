@@ -97,7 +97,7 @@ Variables are the same as above and additionally:<br>
 `{FFMPEG_PATH}`, `{PIXEL_FORMAT}`, `{FRAMERATE}`, `{WIDTH}`, `{HEIGHT}`<br>
 Example:<br>
 ```
-mirv_streams settings add ffmpegEx exampleProres4444 "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0 -vf setsar=sar=1/1 -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"
+mirv_streams settings add ffmpegEx exampleProres4444 "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0 -vf setsar=sar=1/1 -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}";
 mirv_streams settings edit exampleProres4444 path "{STREAM_PATH}\video.mov";
 ```
 
