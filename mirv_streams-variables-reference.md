@@ -1,6 +1,6 @@
 Since HLAE 2.193.0 there is a lot more possible to customize with regards to output files.
 
-## Reference
+## Variables
 
 `{RECORD_PATH}` - full path of mirv_streams record name.<br>
 `{TAKE}` - mirv_streams record take.<br>
@@ -26,7 +26,7 @@ Notes:
 
 ## Customizable commands and their default value
 
-AfxHookSource, AfxHookSource2:
+### AfxHookSource, AfxHookSource2:
 
 `mirv_streams record name <name>` - Record name, its full path is `{RECORD_PATH}`<br>
 Default: untitled_rec<br>
@@ -48,6 +48,36 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
 `mirv_streams record startMovieWavPath default|<pathTemplate>` - WAV audio output file<br>
 Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\audio.wav"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
+
+`mirv_streams settings edit afxClassic path default|<pathTemplate>` - Output path of the images<br>
+Default: `"{STREAM_PATH}\{SEQUENCE_NR}.{EXT}"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{STREAM_NAME}`, `{STREAM_PATH}`, `{SEQUENCE_NR} (required)`, `{EXT}`<br>
+
+`mirv_streams settings edit <ffmpegSetting> path default|<pathTemplate>` - Output file, used for `{AFX_OUTPUT_FILE}`<br>
+Default (e.g. for afxFfmpegProres): `"{STREAM_PATH}\video.mov"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{STREAM_NAME}`, `{STREAM_PATH}`<br>
+
+TODO: multi settings, interleave
+
+### AfxHookSource
+
+`mirv_streams record agr path default|<pathTemplate>` - AGR output file<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\afxGameRecord.agr"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
+
+`mirv_streams record bvh cam path default|<pathTemplate>` - Main camera BVH output file<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\cam_main.bvh"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`<br>
+
+`mirv_streams record bvh ent path default|<pathTemplate>` - Entity BVH output file (32-bit CS:GO/CS:CO only)<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\cam_ent_{ENTITY_INDEX}.bvh"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENTITY_INDEX} (required)`<br>
+
+`mirv_streams record voices path default|<pathTemplate>` - Voice WAV audio output file for each entity (32-bit CS:GO/CS:CO only)<br>
+Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\entity_{ENTITY_INDEX}.wav"`<br>
+Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENTITY_INDEX} (required)`<br>
+
+## FFMPEG Options variables
 
 
 ## Examples
