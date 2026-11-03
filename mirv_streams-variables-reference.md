@@ -127,12 +127,11 @@ untitled_rec\                                   // mirv_streams record name
     ├── 00000.tga, 00001.tga... or screen.mov   // screen recording / mirv_streams record screen name
     ├── <streamName>\                           // one folder per stream
     │   └── 00000.tga, 00001.tga... or video.mov
-    ├── <multiStream>\                          // stream using a multi setting
-    │   ├── afxClassic\                         // <childSettingName>
-    │   │   └── 00000.tga, 00001.tga...
-    │   └── afxFfmpeg\                          // <childSettingName>
-    │       └── video.mp4
-└──
+    └── <multiStream>\                          // stream using a multi setting
+        ├── afxClassic\                         // <childSettingName>
+        │   └── 00000.tga, 00001.tga...
+        └── afxFfmpeg\                          // <childSettingName>
+            └── video.mp4
 ```
 
 ### AfxHookSource (same as above and additionally) 
