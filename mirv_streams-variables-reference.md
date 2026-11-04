@@ -1,4 +1,4 @@
-Since HLAE 2.193.0 there is a lot more possible to customize with regards to output files.
+Since HLAE 2.193.0 there is a lot more customizability with regards to output files.
 
 * [Variables](#variables)
 * [Customizable commands and their default values](#customizable-commands-and-their-default-values)
@@ -13,18 +13,20 @@ Since HLAE 2.193.0 there is a lot more possible to customize with regards to out
 `{TAKE_NUMBER}` - numeric, default width 4 (can be customized e.g. `{TAKE_NUMBER:2}` for width of 2).<br>
 `{TICK}` - numeric, game tick at start of recording.<br>
 `{TIME}` - game client time at start of recording.<br>
-Streams only:<br>
+
+**Streams only**:<br>
 `{STREAM_NAME}` - name of the stream.<br>
 `{STREAM_PATH}` - output folder of the stream.<br>
-Classic image sequence only:<br>
+
+**Classic image sequence only**:<br>
 `{SEQUENCE_NR}` - numeric, image number, default width 5 (can be customized e.g. `{SEQUENCE_NR:6}` for width of 6). <br>
 `{EXT}` - image file extension (without dot).<br>
-Other: <br>
+
+**Other**:<br>
 `{SETTING_NAME}` - name of the child setting (multi settings only).<br>
 `{ENTITY_INDEX}` - numeric, entity index for per entity outputs.<br>
 
 Notes:
-
 - Literal braces: use `{{` and `}}`
 - AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg, see below.
 
