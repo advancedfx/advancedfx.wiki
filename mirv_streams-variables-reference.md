@@ -110,16 +110,24 @@ mirv_streams settings edit exampleProres4444 path "{STREAM_PATH}\video.mov";
 
 HLAE provides following presets:
 ```
-afxFfmpeg             - H.264 (slow, CRF 22), lossy, pixel format chosen by FFmpeg, .mp4
-afxFfmpegYuv420p      - H.264 (slow, CRF 22), lossy, yuv420p, .mp4
-afxFfmpegLosslessFast - H.264 RGB (ultrafast, CRF 0), loseless, faster encoding but larger files, .mp4
-afxFfmpegLosslessBest - H.264 RGB (veryslow, CRF 0), loseless, slower encoding but smaller files, .mp4
-afxFfmpegRaw          - Uncompressed raw video, very large files, .avi
-afxFfmpegHuffyuv      - HuffYUV, lossless, .avi
-afxFfmpegProres       - ProRes 4444 10-bit without alpha, .mov
-afxFfmpegProresAlpha  - ProRes 4444 10-bit with alpha, .mov
+afxFfmpeg                - H.264 (slow, CRF 22), lossy, pixel format chosen by FFmpeg, .mp4
+afxFfmpegYuv420p         - H.264 (slow, CRF 22), lossy, yuv420p, .mp4
+afxFfmpegLosslessFast    - H.264 RGB (ultrafast, CRF 0), loseless, faster encoding but larger files, .mp4
+afxFfmpegLosslessBest    - H.264 RGB (veryslow, CRF 0), loseless, slower encoding but smaller files, .mp4
+afxFfmpegRaw             - Uncompressed raw video, very large files, .avi
+afxFfmpegHuffyuv         - HuffYUV, lossless, .avi
+afxFfmpegProres422Proxy  - ProRes 422 Proxy 10-bit, .mov
+afxFfmpegProres422LT     - ProRes 422 LT 10-bit, .mov
+afxFfmpegProres422       - ProRes 422 10-bit, .mov
+afxFfmpegProres422HQ     - ProRes 422 HQ 10-bit, .mov
+afxFfmpegProres4444      - ProRes 4444 10-bit without alpha, .mov
+afxFfmpegProres4444Alpha - ProRes 4444 10-bit with alpha, .mov
+afxFfmpegProres          - Non spec compliant fast ProRes 4444 10-bit without alpha, .mov
+afxFfmpegProresAlpha     - Non spec compliant fast ProRes 4444 10-bit with alpha, .mov
 ```
-For general video editing work we recommend using ProRes 4444, as it's has the least decoding lag in video editors.<br>
+For general video editing work we recommend using any of prores options, as it's they the least decoding lag in video editors.<br>
+We recommend `afxFfmpegProres` and `afxFfmpegProresAlpha` presets, but note that they are non spec compliant in terms of bitrate, they use fixed ffmpeg quality scale.<br>
+In our tests they encode much faster than normal `prores_ks` and produce files smaller than `prores` encoder<br>
 More exact details of these presets can be found in https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
 
 
