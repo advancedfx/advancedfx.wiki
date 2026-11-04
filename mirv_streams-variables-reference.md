@@ -11,7 +11,7 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 `{RECORD_PATH}` - full path of mirv_streams record name.<br>
 `{TAKE}` - mirv_streams record take.<br>
 `{TAKE_NUMBER}` - numeric, default width 4 (can be customized e.g. `{TAKE_NUMBER:2}` for width of 2).<br>
-`{TICK}` - numeric, game tick at start of recording.<br>
+`{TICK}` - numeric, game tick at start of recording (can be customized e.g. `{TICK:6}` for width of 6).<br>
 `{TIME}` - game client time at start of recording.<br>
 
 **Streams only**:<br>
