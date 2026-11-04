@@ -3,6 +3,7 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 * [Variables](#variables)
 * [Customizable commands and their default values](#customizable-commands-and-their-default-values)
 * [FFMPEG Options variables](#ffmpeg-options-variables)
+* [Included ffmpeg presets](#included-ffmpeg-presets)
 * [Default output files layout](#default-output-files-layout)
 * [Examples](#examples)
 
@@ -104,6 +105,23 @@ Example:<br>
 mirv_streams settings add ffmpegEx exampleProres4444 "{QUOTE}{FFMPEG_PATH}{QUOTE} -f rawvideo -pixel_format {PIXEL_FORMAT} -loglevel repeat+level+warning -framerate {FRAMERATE} -video_size {WIDTH}x{HEIGHT} -i pipe:0 -vf setsar=sar=1/1 -c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}";
 mirv_streams settings edit exampleProres4444 path "{STREAM_PATH}\video.mov";
 ```
+
+## Included ffmpeg presets
+
+HLAE provides following presets:
+```
+afxFfmpeg             - H.264 (slow, CRF 22), lossy, pixel format chosen by FFmpeg, .mp4
+afxFfmpegYuv420p      - H.264 (slow, CRF 22), lossy, yuv420p, .mp4
+afxFfmpegLosslessFast - H.264 RGB (ultrafast, CRF 0), loseless, faster encoding but larger files, .mp4
+afxFfmpegLosslessBest - H.264 RGB (veryslow, CRF 0), loseless, slower encoding but smaller files, .mp4
+afxFfmpegRaw          - Uncompressed raw video, very large files, .avi
+afxFfmpegHuffyuv      - HuffYUV, lossless, .avi
+afxFfmpegProres       - ProRes 4444 10-bit without alpha, .mov
+afxFfmpegProresAlpha  - ProRes 4444 10-bit with alpha, .mov
+```
+For general video editing work we recommend using ProRes 4444, as it's has the least decoding lag in video editors.<br>
+More exact details of these presets can be found in https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
+
 
 ## Default output files layout
 
