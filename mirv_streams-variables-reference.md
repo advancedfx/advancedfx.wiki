@@ -183,11 +183,41 @@ D:\recordings\
 ```
 
 ### Custom layout with mirv-script for AfxHookSource2
+
+HLAE 2.193.0 ships a mirv-script `"mirv_script_record_name.js"` snippet that improves layout slightly.
+
+Example:
 ```
-TODO
+mirv_streams add normal normal;
+mirv_streams add depth depth;
+mirv_streams edit normal settings afxFfmpegProres;
+mirv_streams edit depth settings afxFfmpegProres;
+
+mirv_streams record name "D:\recordings";
+// These can be disabled if not needed
+mirv_streams record cam enabled 1;
+mirv_streams record campath enabled 1;
+
+// Add ffmpeg presets you use with compatible file extension.
+mirv_script_load "mirv_script_record_name.js";
+mirv_script_record_name ffmpegPresets add afxFfmpegProres mov;
+mirv_script_record_name apply;
 ```
 
 Results in following layout:
 ```
-TODO
+//
+D:\recording\
+└── demo-file-name\
+    ├── pov_player1_012345_normal_00.mov   // pov/cam_tick_stream_takenumber.mov
+    ├── pov_player1_012345_depth_00.mov    // or could be also 
+    ├── pov_player1_012345_audio_00.wav    // cam_012345_normal_00.mov if no player is being spectated
+    ├── pov_player1_012345_camera_00.cam
+    └── pov_player1_012345_campath_00.xml
 ```
+
+Notes: 
+
+Because mirv-script api is limited, it's important you add all presets you intend to use with `mirv_script_record_name ffmpegPresets add` and enable it at least once with either `mirv_script_record_name apply` or `mirv_script_record_name enabled 1`.
+
+What script does is that on every tick it checks demo name, if player is being spectated and their name, then updates all added presets, wav path also campath path and .cam path with the data it got, and on recording it results in layout mentioned above.
