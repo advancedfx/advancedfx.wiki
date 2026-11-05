@@ -104,9 +104,9 @@ Example:
 ```
 mirv_streams settings add ffmpeg exampleProres4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"
 ```
-Then edit path if neccessary: `mirv_settings edit exampleProres4444 path "{STREAM_PATH}\video.mov"`
+Then edit path if needed (e.g. to correct file extension): `mirv_settings edit exampleProres4444 path "{STREAM_PATH}\video.mov"`
 
-Default path is: `"{STREAM_PATH}\video.mov"`
+Default path is: `"{STREAM_PATH}\video.mp4"`
 
 ---
 
