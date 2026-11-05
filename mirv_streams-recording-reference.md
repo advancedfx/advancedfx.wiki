@@ -2,8 +2,8 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 
 * [Variables](#variables)
 * [Customizable commands and their default values](#customizable-commands-and-their-default-values)
-* [FFMPEG Options variables](#ffmpeg-options-variables)
-* [Included ffmpeg presets](#included-ffmpeg-presets)
+* [FFmpeg options variables](#ffmpeg-options-variables)
+* [Included FFmpeg presets](#included-ffmpeg-presets)
 * [Default output files layout](#default-output-files-layout)
   * [AfxHookGoldSrc](#afxhookgoldsrc)
   * [AfxHookSource](#afxhooksource-1)
@@ -91,7 +91,7 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENT
 Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\entity_{ENTITY_INDEX}.wav"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENTITY_INDEX} (required)`<br>
 
-## FFMPEG Options variables
+## FFmpeg options variables
 
 `mirv_settings add ffmpeg <name> <options>`
 
@@ -153,7 +153,7 @@ https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
 
 ## Default output files layout
 
-### AfxHookGoldSrc
+### [[AfxHookGoldSrc]]
 ```
 untitled_rec\
 └── take0000\
@@ -173,7 +173,7 @@ untitled_rec\
     └── debug\
 ```
 
-### AfxHookSource
+### [[AfxHookSource]]
 ```
 untitled_rec\                                   // mirv_streams record name
 └── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
@@ -194,7 +194,7 @@ untitled_rec\                                   // mirv_streams record name
             └── video.mp4
 ```
 
-### AfxHookSource2
+### [[AfxHookSource2]]
 ```
 untitled_rec\                                   // mirv_streams record name
 └── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
