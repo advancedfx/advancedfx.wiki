@@ -9,6 +9,8 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
   * [AfxHookSource & AfxHookSource2](#afxhooksource--afxhooksource2)
   * [Additional AfxHookSource info](#afxhooksource-same-as-above-and-additionally)
 * [Examples](#examples)
+  * [Custom layout for AfxHookSource & AfxHookSource2](#custom-layout-for-afxhooksource--afxhooksource2)
+  * [Custom layout with mirv-script for AfxHookSource2](#custom-layout-with-mirv-script-for-afxhooksource2)
 
 ## Variables
 
