@@ -191,11 +191,12 @@ untitled_rec\                                   // mirv_streams record name
 
 ### AfxHookSource (same as above and additionally) 
 ```
-take0000\
-├── afxGameRecord.agr             // mirv_streams record agr path 
-├── cam_main.bvh                  // mirv_streams record bvh cam path
-├── cam_ent_<entityIndex>.bvh     // mirv_streams record bvh ent path (32-bit CS:GO/CS:CO only)
-└── entity_<entityIndex>.wav      // mirv_streams record voices path (32-bit CS:GO/CS:CO only)
+untitled_rec\
+└── take0000\
+    ├── afxGameRecord.agr             // mirv_streams record agr path 
+    ├── cam_main.bvh                  // mirv_streams record bvh cam path
+    ├── cam_ent_<entityIndex>.bvh     // mirv_streams record bvh ent path (32-bit CS:GO/CS:CO only)
+    └── entity_<entityIndex>.wav      // mirv_streams record voices path (32-bit CS:GO/CS:CO only)
 ```
 
 ## Examples
