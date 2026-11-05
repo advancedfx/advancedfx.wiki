@@ -244,6 +244,6 @@ D:\recording\
 
 Notes: 
 
-Because mirv-script api is limited, it's important to add all ffmpeg presets intended to use with `mirv_script_record_name ffmpegPresets add` and enable it at least once with `mirv_script_record_name enabled 1`.
+Because mirv-script api is limited, it cannot auto-detect ffmpeg settings/presets in use, so they needed to be added manually `mirv_script_record_name ffmpegPresets add` with appropriate file extension as in example above.
 
 What script does is that on every tick it checks demo name, if player is being spectated and their name, then updates all added presets, wav path also campath path and .cam path with the data it got, and on recording it results in layout mentioned above.
