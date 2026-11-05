@@ -28,8 +28,8 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 `{ENTITY_INDEX}` - numeric, entity index for per entity outputs.<br>
 
 Notes:
-- Literal braces: use `{{` and `}}`
-- AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg, see below.
+- Literal braces: use `{{` and `}}` for `{` and `}` accordingly.
+- AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg options.
 
 ## Customizable commands and their default values
 
@@ -125,9 +125,9 @@ afxFfmpegProres4444Alpha - ProRes 4444 10-bit with alpha, .mov
 afxFfmpegProres          - Non spec compliant fast ProRes 4444 10-bit without alpha, .mov
 afxFfmpegProresAlpha     - Non spec compliant fast ProRes 4444 10-bit with alpha, .mov
 ```
-For general video editing work we recommend using any of prores options, as it's they the least decoding lag in video editors.<br>
+For general video editing work we recommend using prores options, as they have the least decoding lag in video editors.<br>
 We recommend `afxFfmpegProres` and `afxFfmpegProresAlpha` presets, but note that they are non spec compliant in terms of bitrate, they use fixed ffmpeg quality scale.<br>
-In our tests they encode much faster than normal `prores_ks` and produce files smaller than `prores` encoder<br>
+In our tests they encode much faster than normal `prores_ks` encoder and produce files smaller than `prores` encoder<br>
 More exact details of these presets can be found in https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
 
 
@@ -224,10 +224,10 @@ mirv_streams record name "D:\recordings";
 mirv_streams record cam enabled 1;
 mirv_streams record campath enabled 1;
 
-// Add ffmpeg presets you use with compatible file extension.
+// Add ffmpeg presets with compatible file extension to be updated.
 mirv_script_load "mirv_script_record_name.js";
 mirv_script_record_name ffmpegPresets add afxFfmpegProres mov;
-mirv_script_record_name apply;
+mirv_script_record_name enabled 1;
 ```
 
 Results in following layout:
@@ -244,6 +244,6 @@ D:\recording\
 
 Notes: 
 
-Because mirv-script api is limited, it's important you add all presets you intend to use with `mirv_script_record_name ffmpegPresets add` and enable it at least once with either `mirv_script_record_name apply` or `mirv_script_record_name enabled 1`.
+Because mirv-script api is limited, it's important to add all ffmpeg presets intended to use with `mirv_script_record_name ffmpegPresets add` and enable it at least once with `mirv_script_record_name enabled 1`.
 
 What script does is that on every tick it checks demo name, if player is being spectated and their name, then updates all added presets, wav path also campath path and .cam path with the data it got, and on recording it results in layout mentioned above.
