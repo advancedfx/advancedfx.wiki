@@ -6,8 +6,8 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 * [Included ffmpeg presets](#included-ffmpeg-presets)
 * [Default output files layout](#default-output-files-layout)
   * [AfxHookGoldSrc](#afxhookgoldsrc)
-  * [AfxHookSource & AfxHookSource2](#afxhooksource--afxhooksource2)
-  * [Additional AfxHookSource info](#afxhooksource-same-as-above-and-additionally)
+  * [AfxHookSource](#afxhooksource-1)
+  * [AfxHookSource2](#afxhooksource2)
 * [Examples](#examples)
   * [Custom layout for AfxHookSource & AfxHookSource2](#custom-layout-for-afxhooksource--afxhooksource2)
   * [Custom layout with mirv-script for AfxHookSource2](#custom-layout-with-mirv-script-for-afxhooksource2)
@@ -38,7 +38,7 @@ Notes:
 
 ## Customizable commands and their default values
 
-### AfxHookSource, AfxHookSource2:
+### AfxHookSource & AfxHookSource2:
 
 `mirv_streams record name <name>` - Record name, its full path is `{RECORD_PATH}`<br>
 Default: untitled_rec<br>
@@ -173,7 +173,28 @@ untitled_rec\
     └── debug\
 ```
 
-### AfxHookSource & AfxHookSource2
+### AfxHookSource
+```
+untitled_rec\                                   // mirv_streams record name
+└── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
+    ├── afxGameRecord.agr                       // mirv_streams record agr path 
+    ├── audio.wav                               // mirv_streams record startMovieWav path
+    ├── campath.xml                             // mirv_streams record campath path
+    ├── cam_ent_<entityIndex>.bvh               // mirv_streams record bvh ent path (32-bit CS:GO/CS:CO only)
+    ├── cam_main.bvh                            // mirv_streams record bvh cam path
+    ├── cam_main.cam                            // mirv_streams record cam path
+    ├── entity_<entityIndex>.wav                // mirv_streams record voices path (32-bit CS:GO/CS:CO only)
+    ├── 00000.tga, 00001.tga... or screen.mov   // screen recording / mirv_streams record screen name
+    ├── <streamName>\                           // one folder per stream
+    │   └── 00000.tga, 00001.tga... or video.mov
+    └── <multiStream>\                          // stream using a multi setting
+        ├── afxClassic\                         // <childSettingName>
+        │   └── 00000.tga, 00001.tga...
+        └── afxFfmpeg\                          // <childSettingName>
+            └── video.mp4
+```
+
+### AfxHookSource2
 ```
 untitled_rec\                                   // mirv_streams record name
 └── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
@@ -188,16 +209,6 @@ untitled_rec\                                   // mirv_streams record name
         │   └── 00000.tga, 00001.tga...
         └── afxFfmpeg\                          // <childSettingName>
             └── video.mp4
-```
-
-### AfxHookSource (same as above and additionally) 
-```
-untitled_rec\
-└── take0000\
-    ├── afxGameRecord.agr             // mirv_streams record agr path 
-    ├── cam_main.bvh                  // mirv_streams record bvh cam path
-    ├── cam_ent_<entityIndex>.bvh     // mirv_streams record bvh ent path (32-bit CS:GO/CS:CO only)
-    └── entity_<entityIndex>.wav      // mirv_streams record voices path (32-bit CS:GO/CS:CO only)
 ```
 
 ## Examples
