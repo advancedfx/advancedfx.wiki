@@ -5,6 +5,9 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 * [FFMPEG Options variables](#ffmpeg-options-variables)
 * [Included ffmpeg presets](#included-ffmpeg-presets)
 * [Default output files layout](#default-output-files-layout)
+  * [AfxHookGoldSrc](#afxhookgoldsrc)
+  * [AfxHookSource & AfxHookSource2](#afxhooksource--afxhooksource2)
+  * [Additional AfxHookSource info](#afxhooksource-same-as-above-and-additionally)
 * [Examples](#examples)
 
 ## Variables
@@ -91,8 +94,8 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENT
 `mirv_settings add ffmpeg <name> <options>`
 
 Variables:
-* `{QUOTE}` - for `"`<br>
-* `{AFX_OUTPUT_FILE}` - output file path<br>
+* `{QUOTE}` - for `"`
+* `{AFX_OUTPUT_FILE}` - output file path
 * `{AFX_STREAM_PATH}` - folder of `{AFX_OUTPUT_FILE}`
 
 Example:
@@ -128,7 +131,7 @@ afxFfmpeg                - H.264 (slow, CRF 22), lossy, pixel format chosen by F
 afxFfmpegYuv420p         - H.264 (slow, CRF 22), lossy, yuv420p, .mp4
 afxFfmpegLosslessFast    - H.264 RGB (ultrafast, CRF 0), lossless, faster encoding but larger files, .mp4
 afxFfmpegLosslessBest    - H.264 RGB (veryslow, CRF 0), lossless, slower encoding but smaller files, .mp4
-afxFfmpegRaw             - Uncompressed raw video, the highest possible quality and file size, .avi
+afxFfmpegRaw             - Uncompressed/raw video, the highest possible quality and file size, .avi
 afxFfmpegHuffyuv         - HuffYUV, lossless, .avi
 afxFfmpegProres422Proxy  - ProRes 422 Proxy 10-bit, .mov
 afxFfmpegProres422LT     - ProRes 422 LT 10-bit, .mov
@@ -141,7 +144,7 @@ afxFfmpegProresAlpha     - Non spec compliant fast ProRes 4444 10-bit with alpha
 ```
 For general video editing work we recommend using prores options, as they have the least decoding lag in video editors. We recommend `afxFfmpegProres` and `afxFfmpegProresAlpha` presets, but note that they are non-spec compliant in terms of bitrate, they use fixed ffmpeg quality scale. In our tests they encode much faster than normal `prores_ks` encoder and produce files smaller than `prores` encoder.
 
-More exact details of these presets can be found here:<br>
+More exact details about these presets can be found here:<br>
 https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
 
 
@@ -167,7 +170,7 @@ untitled_rec\
     └── debug\
 ```
 
-### AfxHookSource, AfxHookSource2
+### AfxHookSource & AfxHookSource2
 ```
 untitled_rec\                                   // mirv_streams record name
 └── take0000\                                   // {TAKE}{TAKE_NUMBER} / mirv_streams record take
@@ -195,7 +198,7 @@ take0000\
 
 ## Examples
 
-### Custom layout for AfxHookSource, AfxHookSource2
+### Custom layout for AfxHookSource & AfxHookSource2
 ```
 mirv_streams record name "D:\recordings";
 mirv_streams settings edit afxFfmpegProres path "{RECORD_PATH}\{TAKE}{TAKE_NUMBER}_{STREAM_NAME}.mov";
