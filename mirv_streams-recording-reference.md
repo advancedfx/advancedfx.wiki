@@ -125,7 +125,10 @@ afxFfmpegProres4444Alpha - ProRes 4444 10-bit with alpha, .mov
 afxFfmpegProres          - Non spec compliant fast ProRes 4444 10-bit without alpha, .mov
 afxFfmpegProresAlpha     - Non spec compliant fast ProRes 4444 10-bit with alpha, .mov
 ```
-For general video editing work we recommend using prores options, as they have the least decoding lag in video editors. We recommend `afxFfmpegProres` and `afxFfmpegProresAlpha` presets, but note that they are non-spec compliant in terms of bitrate, they use fixed ffmpeg quality scale. In our tests they encode much faster than normal `prores_ks` encoder and produce files smaller than `prores` encoder. More exact details of these presets can be found in https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
+For general video editing work we recommend using prores options, as they have the least decoding lag in video editors. We recommend `afxFfmpegProres` and `afxFfmpegProresAlpha` presets, but note that they are non-spec compliant in terms of bitrate, they use fixed ffmpeg quality scale. In our tests they encode much faster than normal `prores_ks` encoder and produce files smaller than `prores` encoder.
+
+More exact details of these presets can be found here:<br>
+https://github.com/advancedfx/advancedfx/blob/main/shared/RecordingSettings.cpp
 
 
 ## Default output files layout
