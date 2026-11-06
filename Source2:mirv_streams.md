@@ -55,21 +55,12 @@ When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler s
 Then use the sampler preset name as the recording preset (see below).
 
 ## Recording preset to use (Optional)
-`mirv_streams settings edit afxDefault settings presetName` // apply a pre-existing preset or one that you made
+`mirv_streams settings edit afxDefault settings presetName` // "globally" apply a pre-existing preset or one that you made. <br>
+`mirv_streams edit streamName settings presetName` // apply preset per stream
 
-**Note**: The default preset exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
+**Note**: The default preset (afxDefault with afxClassic settings) exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
-Other available (built-in) example presets (these cannot be modified):
-* `afxClassic` // tga image sequence
-* `afxFfmpeg` // average quality, low file size .mp4
-* `afxFfmpegHuffyuv` // lossless, higher file size .avi (requires Huffyuv to be installed)
-* `afxFfmpegLosslessBest` // lossless, high file size .mp4
-* `afxFfmpegLosslessFast` // lossless, higher file size .mp4
-* `afxFfmpegProres` // high quality, high file size .mov
-* `afxFfmpegProresAlpha` // same as above, but supports alpha channel
-* `afxFfmpegRaw` // raw (uncompressed) .avi
-* `afxFfmpegYuv420p` // low quality, low file size .mp4
-* `afxSampler30` // basic sampler that exports to 30 FPS
+Other available (built-in) example presets can be found [on reference page](https://github.com/advancedfx/advancedfx/wiki/mirv_streams-recording-reference#ffmpeg-options-variables)
 
 **Note**: Some programs may have trouble handling specific file formats, codecs and/or ffmpeg parameters.
 
