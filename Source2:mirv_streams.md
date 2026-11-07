@@ -298,7 +298,6 @@ This information can be used with `actionFilter` to hide some entities. For exam
 **Notes**: 
 - In the example we used `rootHandle` instead of `handle` because otherwise in that case only the player model would be hidden and gloves/weapons would still be visible.
 - In CS2, handles are not guaranteed to be stable and might be assigned differently each time, e.g. for gloves. In these cases match either by `parentHandle` or `rootHandle`, also you can combine these and also match with `className` and `modelName`.
-- Shadows cannot be hidden per entity currently, as they are rendered in a separate pass and entity hiding doesn't cover this. It's possible to hide the entire pass, but usually that's not very helpful.
 
 # See also
 
