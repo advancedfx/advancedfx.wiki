@@ -60,4 +60,4 @@ mirv_script_point | CS2 | Allows using mirv_campath keyframes as reference and a
 mirv_script_spec_lock | CS2 | Locks spec_player on a specfic player.
 mirv_script_view | CS2 | Shows the view and angles stored in demo (or spectated player) for a given entity.
 mirv_script_voice | CS2 | Easier frontend to tv_listen_voice_indices / tv_listen_voice_indices_h. (Allows selecting which player voices can be heard in case they are present in a demo (e.g. FaceIT demos.))
-mirv_script_record_name | CS2 | Advanced output layout of recording files. See example [on this page.](https://github.com/advancedfx/advancedfx/wiki/mirv_streams-recording-reference#custom-layout-with-mirv-script-for-afxhooksource2)
+mirv_script_record_name | CS2 | Advanced output layout of recording files. See example [on this page.](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#custom-layout-with-mirv-script-for-afxhooksource2)
