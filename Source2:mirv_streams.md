@@ -56,7 +56,7 @@ When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler s
 Then use the sampler preset name as the recording preset (see below).
 
 ## Recording preset to use (Optional)
-* `mirv_streams settings edit afxDefault settings presetName` // "globally" apply a pre-existing preset or one that you made
+* `mirv_streams settings edit afxDefault settings presetName` // globally apply a pre-existing preset or one that you made
 
 * `mirv_streams edit streamName settings presetName` // apply a preset per stream, see [multiple streams](#multiple-streams) on how to add streams
 
@@ -256,9 +256,9 @@ Notes:
 
 # Editing streams
 
-Streams can be edited in similiar fashion as in AfxHookSource (CS:GO), but are somewhat limited: there are fewer actions and they are limited to `draw`, `noDraw` and `zOnly`.
+Streams can be edited in a similiar fashion as in AfxHookSource (CS:GO), but are somewhat limited: there are fewer actions and they are limited to `draw`, `noDraw` and `zOnly`.
 
-To see available actions, add stream `mirv_streams add normal normal` and then enter `mirv_streams edit normal`.<br>
+To see available actions, add a stream, e.g. `mirv_streams add normal normal` and then enter `mirv_streams edit normal`.<br>
 Most actions are available since HLAE 2.192.2 and `scopeAction` since HLAE 2.193.0.
 
 Since HLAE 2.193.0 there is `mirv_streams edit <stream> actionFilter` similar to CS:GO, but only with `draw`, `noDraw` and `zOnly` actions. Also the `mirv_streams picker` sub-command is slightly different from CS:GO, it doesn't need adding a stream to function. See examples below on how to use them. 
@@ -276,7 +276,7 @@ mirv_streams edit normal actionFilter addEx "modelName=\*/nametag/\*" action=noD
 
 ## How to use picker
 
-Start by picking either entity or material e.g. `mirv_streams picker ent 1`. If the entity is now invisible enter `mirv_streams picker ent 0`, then if it became visible enter `mirv_streams picker ent 1` and so on until you see an `Entity determined` message. 
+Start by picking either entity or material e.g. `mirv_streams picker ent 1`. If the entity is now invisible enter `mirv_streams picker ent 0`, then if it became visible enter `mirv_streams picker ent 1` and so on until you see an `Entity determined!` message. 
 
 Don't forget to stop the picker with `mirv_streams picker stop`.
 
@@ -293,13 +293,12 @@ handle=18481389 parentHandle=? rootHandle=18481389 "className=c_cs_player_for_pr
 ==== Entity determined! ====
 ```
 
-This information can be used with `actionFilter` to hide some entities.<br>
-For example, hide player and all entities related to it `mirv_streams edit normal actionFilter addEx rootHandle=18481389 action=noDraw`
+This information can be used with `actionFilter` to hide some entities. For example, to hide the player and all entities related to it:<br> `mirv_streams edit normal actionFilter addEx rootHandle=18481389 action=noDraw`
 
 **Notes**: 
-- We used in example `rootHandle` instead of `handle` because otherwise in that case only the player model will be hidden and gloves/weapons will be still visible.
+- In the example we used `rootHandle` instead of `handle` because otherwise in that case only the player model would be hidden and gloves/weapons would still be visible.
 - In CS2, handles are not guaranteed to be stable and might be assigned differently each time, e.g. for gloves. In these cases match either by `parentHandle` or `rootHandle`, also you can combine these and also match with `className` and `modelName`.
-- Shadows currently cannot be hidden per entity as they rendered in separate pass and entity hiding doesn't cover this. It's possible to hide entire pass, but usually that's not very helpful.
+- Shadows cannot be hidden per entity currently, as they are rendered in a separate pass and entity hiding doesn't cover this. It's possible to hide the entire pass, but usually that's not very helpful.
 
 # See also
 
