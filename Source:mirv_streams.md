@@ -261,7 +261,7 @@ mirv_streams record end
 
 Hint: You can add custom profiles / see the other default profiles by using the mirv_streams settings command.
 
-See also included (built-in) presets with `mirv_streams settings print` or also [on this page](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#included-ffmpeg-presets).
+See also included (built-in) presets with `mirv_streams settings print` or [on this page](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#included-ffmpeg-presets).
 
 
 # Sampling System
