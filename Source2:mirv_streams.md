@@ -61,7 +61,7 @@ Then use the sampler preset name as the recording preset (see below).
 
 **Note**: The default preset (afxDefault with afxClassic settings) exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
-Other available (built-in) example presets can be found [on reference page](https://github.com/advancedfx/advancedfx/wiki/mirv_streams-recording-reference#included-ffmpeg-presets)
+Other available (built-in) example presets can be found [on reference page](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#included-ffmpeg-presets)
 
 **Note**: Some programs may have trouble handling specific file formats, codecs and/or ffmpeg parameters.
 
