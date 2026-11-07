@@ -2,7 +2,7 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 
 * [Variables](#variables)
 * [Customizable commands and their default values](#customizable-commands-and-their-default-values)
-* [FFmpeg options variables](#ffmpeg-options-variables)
+* [FFmpeg variables](#ffmpeg-variables)
 * [Included FFmpeg presets](#included-ffmpeg-presets)
 * [Default output files layout](#default-output-files-layout)
   * [AfxHookGoldSrc](#afxhookgoldsrc)
@@ -32,7 +32,7 @@ Since HLAE 2.193.0 there is a lot more customizability with regards to output fi
 `{SETTING_NAME}` - name of the child setting (multi settings only).<br>
 `{ENTITY_INDEX}` - numeric, entity index for per entity outputs.<br>
 
-Notes:
+**Notes**:
 - Literal braces: use `{{` and `}}` for `{` and `}` accordingly.
 - AfxHookGoldSrc doesn't use templates, only `{AFX_OUTPUT_FILE}` and `{AFX_STREAM_PATH}` can be used with ffmpeg options.
 
@@ -91,7 +91,7 @@ Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENT
 Default: `"{RECORD_PATH}\{TAKE}{TAKE_NUMBER}\entity_{ENTITY_INDEX}.wav"`<br>
 Variables: `{RECORD_PATH}`, `{TAKE}`, `{TAKE_NUMBER}`, `{TICK}`, `{TIME}`, `{ENTITY_INDEX} (required)`<br>
 
-## FFmpeg options variables
+## FFmpeg variables
 
 `mirv_settings add ffmpeg <name> <options>`
 
@@ -101,9 +101,9 @@ Variables:
 * `{AFX_STREAM_PATH}` - folder of `{AFX_OUTPUT_FILE}`
 
 Example:
-```
-mirv_streams settings add ffmpeg exampleProres4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"
-```
+
+`mirv_streams settings add ffmpeg exampleProres4444 "-c:v prores_ks -profile:v 4 -pix_fmt yuv444p10le {QUOTE}{AFX_OUTPUT_FILE}{QUOTE}"`
+
 Then edit path if needed (e.g. to correct file extension):<br>
 `mirv_settings edit exampleProres4444 path "{STREAM_PATH}\video.mov"`
 
