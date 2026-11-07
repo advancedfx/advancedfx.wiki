@@ -33,12 +33,12 @@
   * **Source 2**
     * **Frequently Asked Questions**
       * [How to launch Counter-Strike 2 with HLAE?](#how-to-launch-counter-strike-2-with-hlae)
+      * [Which HLAE versions work with older CS2 versions?](#which-hlae-versions-work-with-older-cs2-versions)
       * [How to remove the flashbang effect in CS2?](#how-to-remove-the-flashbang-effect-in-CS2)
       * [How to remove the smoke effect in CS2?](#how-to-remove-the-smoke-effect-in-CS2)
       * [How to do a weapon-mounted camera in CS2?](#how-to-do-a-weapon-mounted-camera-in-CS2)
     * [HLAE command list for the Source 2 engine](#source2commands)
     * [CS2 Tutorials](#tutorials-cs2)
-    * [[CS2: Old versions for breaking changes]]
   * **Source (1) and Source 2**
     * **Frequently Asked Questions**
       * [Is fov_cs_debug bugged with scopes?](#is-fov_cs_debug-bugged-with-scopes)
@@ -283,6 +283,10 @@ A list of tutorials covering various workflows.
 ## How to launch Counter-Strike 2 with HLAE?
 
 Assuming you have the [latest](#how-to-install--uninstall-hlae) HLAE version, [[see these instructions|https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2#launching-counter-strike-2]].
+
+## Which HLAE versions work with older CS2 versions?
+
+See [[Old HLAE versions for specific CS2 versions]].
 
 ## How to remove the flashbang effect in CS2?
 
