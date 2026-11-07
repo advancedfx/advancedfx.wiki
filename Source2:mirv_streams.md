@@ -17,6 +17,7 @@ Information on how to set up and access the screen recording feature. The previo
   * [Depth based matte](#depth-based-matte)
   * [Advanced depth based matte with median filter](#advanced-depth-based-matte-with-median-filter-to-filter-out-speckles)
   * [Alpha matte streams](#alpha-matte-stream-examples)
+* [Editing streams](#editing-streams)
 
 # Supported games
 
@@ -252,6 +253,52 @@ Notes:
 - **Question**: _Why do some zOnly things flicker between black and transparent with custom settings, based on e.g. distance?_<br/>
 **Answer**: _This depends on the drawing order of things and is not really a bug, the background might be really black there (drawn early) or transparent (drawn after world)._ 
 
+# Editing streams
+
+Streams can be edited in similiar fashion as in AfxHookSource (CS:GO), but are somewhat limited: there are less actions and  they are limited to `draw`, `noDraw`, `zOnly`.
+
+To see availaible actions add stream `mirv_streams add normal normal` and then enter `mirv_streams edit normal`.<br>
+Most actions are availaible since HLAE 2.192.2 and `scopeAction` since HLAE 2.193.0.
+
+Since HLAE 2.193.0 there is `mirv_streams edit <stream> actionFilter` similiar to CS:GO one, but only with `draw`, `noDraw`, `zOnly` actions. Also `mirv_streams picker` subcommand is slightly different from CS:GO, it doesn't need adding a stream to function. See examples below how to use them. 
+
+While editing you can preview stream with `mirv_streams preview` e.g. `mirv_streams preview normal`.<br>
+Disable preview with `mirv_streams preview ""`.
+
+## Example, hide stattrack and nametags
+
+```
+mirv_streams add normal normal;
+mirv_streams edit normal actionFilter addEx "modelName=\*/stattrak/\*" action=noDraw;
+mirv_streams edit normal actionFilter addEx "modelName=\*/nametag/\*" action=noDraw;
+```
+
+## How to use picker
+
+Start by picking either entity or material e.g. `mirv_streams picker ent 1`. If entity is now invisible enter `mirv_streams picker ent 0`, then if it became visible enter `mirv_streams picker ent 1` and so on until you see `Entity determined` message. 
+
+Don't forget to stop picker with `mirv_streams picker stop`.
+
+When entity is determined you will see message like this:
+```
+---- Materials: ----
+"name=characters/models/ctm_sas/materials/ctm_sas_body.vmat" (visible)
+"name=characters/models/ctm_sas/materials/ctm_sas_bodylegs.vmat" (visible)
+"name=characters/models/ctm_sas/materials/ctm_sas_head_gasmask.vmat" (visible)
+"name=characters/models/ctm_sas/materials/ctm_sas_lenses.vmat" (visible)
+---- Entities: ----
+handle=18481389 parentHandle=? rootHandle=18481389 "className=c_cs_player_for_precache" "modelName=agents/models/ctm_sas/ctm_sas.vmdl" (visible)
+---- END ----
+==== Entity determined! ====
+```
+
+This information can be used with `actionFilter` to hide some entities.<br>
+For example, hide player and all entities related to it `mirv_streams edit normal actionFilter addEx rootHandle=18481389 action=noDraw`
+
+Notes: 
+- We used in example `rootHandle` instead of `handle` because otherwise in that case only the player model will be hidden and gloves/weapons will be still visible.
+- In CS2 handles are not guaranteed to be stable and might be assigned different each time e.g. for gloves. In these cases match either by `parentHandle` or `rootHandle`, also you can combine these and also match with `className` and `modelName`.
+- Shadows currently cannot be hidden per entity as they rendered in separate pass and entity hiding doesn't cover this. It's possible to hide entire pass, but usually that's not very helpful.
 
 # See also
 
