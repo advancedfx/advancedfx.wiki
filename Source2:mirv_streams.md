@@ -24,17 +24,17 @@ Information on how to set up and access the screen recording feature. The previo
 Counter-Strike 2 is the only Source 2 game that is supported. For Source (1) engine games, see [[Source:mirv_streams|Source:mirv_streams]].
 
 ## Enable screen recording
-`mirv_streams record screen enabled 1`
+* `mirv_streams record screen enabled 1`
 
 **Note**: Disabled (0) by default. This command is **not** required to record through the [stream system](#multiple-streams).
 
 ## Set the FPS
-`mirv_streams record fps 300`
+* `mirv_streams record fps 300`
 
 Choose how many FPS that you want to record as. If using a sampler, this will be the input FPS.
 
 ## Set the file path (Optional)
-`mirv_streams record name "C:\example\path"`
+* `mirv_streams record name "C:\example\path"`
 
 **Note**: The default setting exports to `...Counter-Strike Global Offensive\game\bin\win64`.
 
@@ -56,12 +56,13 @@ When combining FFmpeg and a sampler, use the FFmpeg preset name in the sampler s
 Then use the sampler preset name as the recording preset (see below).
 
 ## Recording preset to use (Optional)
-`mirv_streams settings edit afxDefault settings presetName` // "globally" apply a pre-existing preset or one that you made. <br>
-`mirv_streams edit streamName settings presetName` // apply preset per stream
+* `mirv_streams settings edit afxDefault settings presetName` // "globally" apply a pre-existing preset or one that you made
+
+* `mirv_streams edit streamName settings presetName` // apply a preset per stream, see [multiple streams](#multiple-streams) on how to add streams
 
 **Note**: The default preset (afxDefault with afxClassic settings) exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
-Other available (built-in) example presets can be found [on reference page](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#included-ffmpeg-presets)
+Other available (built-in) FFmpeg example presets can be found [on the reference page](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference#included-ffmpeg-presets).
 
 **Note**: Some programs may have trouble handling specific file formats, codecs and/or ffmpeg parameters.
 
@@ -255,12 +256,12 @@ Notes:
 
 # Editing streams
 
-Streams can be edited in similiar fashion as in AfxHookSource (CS:GO), but are somewhat limited: there are less actions and  they are limited to `draw`, `noDraw`, `zOnly`.
+Streams can be edited in similiar fashion as in AfxHookSource (CS:GO), but are somewhat limited: there are fewer actions and they are limited to `draw`, `noDraw` and `zOnly`.
 
-To see availaible actions add stream `mirv_streams add normal normal` and then enter `mirv_streams edit normal`.<br>
-Most actions are availaible since HLAE 2.192.2 and `scopeAction` since HLAE 2.193.0.
+To see available actions, add stream `mirv_streams add normal normal` and then enter `mirv_streams edit normal`.<br>
+Most actions are available since HLAE 2.192.2 and `scopeAction` since HLAE 2.193.0.
 
-Since HLAE 2.193.0 there is `mirv_streams edit <stream> actionFilter` similiar to CS:GO one, but only with `draw`, `noDraw`, `zOnly` actions. Also `mirv_streams picker` subcommand is slightly different from CS:GO, it doesn't need adding a stream to function. See examples below how to use them. 
+Since HLAE 2.193.0 there is `mirv_streams edit <stream> actionFilter` similar to CS:GO, but only with `draw`, `noDraw` and `zOnly` actions. Also the `mirv_streams picker` sub-command is slightly different from CS:GO, it doesn't need adding a stream to function. See examples below on how to use them. 
 
 While editing you can preview stream with `mirv_streams preview` e.g. `mirv_streams preview normal`.<br>
 Disable preview with `mirv_streams preview ""`.
@@ -275,11 +276,11 @@ mirv_streams edit normal actionFilter addEx "modelName=\*/nametag/\*" action=noD
 
 ## How to use picker
 
-Start by picking either entity or material e.g. `mirv_streams picker ent 1`. If entity is now invisible enter `mirv_streams picker ent 0`, then if it became visible enter `mirv_streams picker ent 1` and so on until you see `Entity determined` message. 
+Start by picking either entity or material e.g. `mirv_streams picker ent 1`. If the entity is now invisible enter `mirv_streams picker ent 0`, then if it became visible enter `mirv_streams picker ent 1` and so on until you see an `Entity determined` message. 
 
-Don't forget to stop picker with `mirv_streams picker stop`.
+Don't forget to stop the picker with `mirv_streams picker stop`.
 
-When entity is determined you will see message like this:
+When an entity is determined you will see a message like this:
 ```
 ---- Materials: ----
 "name=characters/models/ctm_sas/materials/ctm_sas_body.vmat" (visible)
@@ -295,9 +296,9 @@ handle=18481389 parentHandle=? rootHandle=18481389 "className=c_cs_player_for_pr
 This information can be used with `actionFilter` to hide some entities.<br>
 For example, hide player and all entities related to it `mirv_streams edit normal actionFilter addEx rootHandle=18481389 action=noDraw`
 
-Notes: 
+**Notes**: 
 - We used in example `rootHandle` instead of `handle` because otherwise in that case only the player model will be hidden and gloves/weapons will be still visible.
-- In CS2 handles are not guaranteed to be stable and might be assigned different each time e.g. for gloves. In these cases match either by `parentHandle` or `rootHandle`, also you can combine these and also match with `className` and `modelName`.
+- In CS2, handles are not guaranteed to be stable and might be assigned differently each time, e.g. for gloves. In these cases match either by `parentHandle` or `rootHandle`, also you can combine these and also match with `className` and `modelName`.
 - Shadows currently cannot be hidden per entity as they rendered in separate pass and entity hiding doesn't cover this. It's possible to hide entire pass, but usually that's not very helpful.
 
 # See also
