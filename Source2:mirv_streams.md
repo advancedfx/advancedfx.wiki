@@ -58,7 +58,7 @@ Then use the sampler preset name as the recording preset (see below).
 ## Recording preset to use (Optional)
 * `mirv_streams settings edit afxDefault settings presetName` // globally apply a pre-existing preset or one that you made
 
-* `mirv_streams edit streamName settings presetName` // apply a preset per stream, see [multiple streams](#multiple-streams) on how to add streams
+* `mirv_streams edit streamName settings presetName` // apply a preset per stream, see [multiple streams](#multiple-streams)
 
 **Note**: The default preset (afxDefault with afxClassic settings) exports an uncompressed (tga) image sequence, so you can skip this step if you want that.
 
