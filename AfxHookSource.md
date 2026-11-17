@@ -6,7 +6,7 @@
 * [Command list](#commands)
 * [Tutorials](#tutorials)
 * [Launching Alien Swarm](#launching-alien-swarm)
-* [Launching Black Mesa](#launching-black-mesa)
+* [Launching Black Mesa](#launching-black-mesa-2025-version)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:CO](#launching-classic-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
@@ -50,7 +50,7 @@ The command reference / list for AfxHookSource can be found [[here|Source:Comman
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the swarm.exe in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
@@ -61,11 +61,11 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Black Mesa
+## Launching Black Mesa (2025 version)
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the bms.exe in the <tt>..\Steam\steamapps\common\Black Mesa</tt> folder.
@@ -99,7 +99,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the csgo.exe in the <tt>..\Steam\steamapps\common\Classic Offensive</tt> folder.
@@ -116,7 +116,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the cstrike.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Source</tt> folder.
@@ -131,7 +131,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: `HLAE -> Menu -> Tools -> Developer -> Customloader`
+Open the custom loader: `HLAE -> Menu -> Tools -> Developer -> Custom Loader`
 
 * HookDLL: select the `AfxHookSource.dll`
 * ProgramPath: select the hl2.exe of CSSV84.
@@ -144,7 +144,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2.exe of CSSV34.
@@ -159,7 +159,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Customloader </tt>
+Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the dod.exe in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
@@ -174,7 +174,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the gmod.exe in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
@@ -189,7 +189,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2</tt> folder.
@@ -204,7 +204,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the hl2mp.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
@@ -219,7 +219,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the insurgency.exe in the <tt>..\Steam\steamapps\common\insurgency2</tt> folder.
@@ -238,7 +238,7 @@ First make sure you launched the game at least once without HLAE.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the left4dead2.exe in the <tt>..\Steam\steamapps\common\Left 4 Dead 2</tt> folder.
@@ -253,7 +253,7 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
 * ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
@@ -270,7 +270,7 @@ HLAE 2.189.0 or newer is required.
 
 Start HLAE.exe.
 
-Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
+Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the `AfxHookSource.dll` from the **x64 sub-folder**.
 * ProgramPath: select the `tf_win64.exe` in the `..\Steam\steamapps\common\Team Fortress 2` folder.
