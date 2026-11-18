@@ -33,6 +33,7 @@ One of the hooks for HLAE is AfxHookSource, which is targeted at Source (1) engi
 * [[Advanced stream recording system|Source:mirv_streams]]
 * [[Blocking specific sounds|Source:mirv_snd_filter]]
 * [[Various demo fixes|Source:mirv_fix]]
+* [Recording path customization](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference)
 * And more: see the command list below.
 
 # Commands
