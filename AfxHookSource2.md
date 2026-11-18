@@ -21,6 +21,7 @@ One of the hooks for HLAE is AfxHookSource2, which is a small hook for Counter-S
 * [[Manipulate the skybox|Source2:mirv_sky]]
 * [[Adjust the viewmodel|Source2:mirv_viewmodel]]
 * [Scripting system that lets users create their own features](https://github.com/advancedfx/advancedfx/tree/main/misc/mirv-script)
+* [Recording path customization](https://github.com/advancedfx/advancedfx/wiki/HLAE-recording-path-reference)
 * And more; see the command list below.
 
 # Commands
