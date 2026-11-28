@@ -54,7 +54,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the swarm.exe in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
+* ProgramPath: select the **swarm.exe** in the <tt>..\Steam\steamapps\common\Alien Swarm</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -game swarm -w 1280 -h 720</tt>
 
 Click okay.
@@ -69,7 +69,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the bms.exe in the <tt>..\Steam\steamapps\common\Black Mesa</tt> folder.
+* ProgramPath: select the **bms.exe** in the <tt>..\Steam\steamapps\common\Black Mesa</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game bms</tt>
 
 Click okay.
@@ -79,16 +79,16 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 ## Launching Counter-Strike: Global Offensive
 
-This is also available as a YouTube tutorial by proutounz: [https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)<br />
+This is also available as a YouTube tutorial by proutounz: <br>[https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)<br/>
 [![thumbnail](https://img.youtube.com/vi/NvOxxii8J88/mqdefault.jpg)](https://youtu.be/NvOxxii8J88)
 
 Start HLAE.exe.
 
 Open the CS:GO launcher: <tt>HLAE -&gt; Menu -&gt; File -&gt; Launch CS:GO</tt>
 
-* Game: select the csgo.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Global Offensive</tt> folder here.
+* Game: select the **csgo.exe** in the <tt>..\Steam\steamapps\common\Counter-Strike Global Offensive</tt> folder here.
 * Movie making config parent folder: allows to select the parent folder where your <tt>cfg</tt> folder will be created / located. Click the <tt>What's this?</tt> button for more help.
-* Graphic Resolution: allows to set resolution easily (this will just be added as command-line arguments to the game, so the actual results depend on the game).
+* Graphics Resolution: allows to set resolution easily (this will just be added as command-line arguments to the game, so the actual results depend on the game).
 * Custom command line options: allows to set custom command line options to be passed to the game
 
 Click Launch.
@@ -103,7 +103,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the csgo.exe in the <tt>..\Steam\steamapps\common\Classic Offensive</tt> folder.
+* ProgramPath: select the **csgo.exe** in the <tt>..\Steam\steamapps\common\Classic Offensive</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game csco/csgo</tt>
 
 Click okay.
@@ -120,7 +120,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the cstrike.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Source</tt> folder.
+* ProgramPath: select the **cstrike.exe** in the <tt>..\Steam\steamapps\common\Counter-Strike Source</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
 
 Click okay.
@@ -135,7 +135,7 @@ Start HLAE.exe.
 Open the custom loader: `HLAE -> Menu -> Tools -> Developer -> Custom Loader`
 
 * HookDLL: select the `AfxHookSource.dll`
-* ProgramPath: select the hl2.exe of CSSV84.
+* ProgramPath: select the **hl2.exe** of CSSV84.
 * CommandLine: `-steam -insecure +sv_lan 1 -window -console -game cstrike -afxGame css_v84`
 
 Click okay.
@@ -148,7 +148,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe of CSSV34.
+* ProgramPath: select the **hl2.exe** of CSSV34.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game cstrike -afxV34</tt>
 
 Attention: the -afxV34 parameter is case sensitive!
@@ -163,7 +163,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the dod.exe in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
+* ProgramPath: select the **dod.exe** in the <tt>..\Steam\steamapps\common\Day of Defeat Source</tt> folder.
 * CommandLine: <code><nowiki>-steam -insecure +sv_lan 1 -force32bit -afxGame dod -window -console</nowiki></code>
 
 Click okay.
@@ -178,7 +178,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the gmod.exe in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
+* ProgramPath: select the **gmod.exe** in the <tt>..\Steam\steamapps\common\GarrysMod</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console -game garrysmod</tt>
 
 Click okay.
@@ -193,7 +193,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2.exe in the <tt>..\Steam\steamapps\common\Half-Life 2</tt> folder.
+* ProgramPath: select the **hl2.exe** in the <tt>..\Steam\steamapps\common\Half-Life 2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console</tt>
 
 Click okay.
@@ -208,7 +208,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the hl2mp.exe in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
+* ProgramPath: select the **hl2mp.exe** in the <tt>..\Steam\steamapps\common\Half-Life 2 Deathmatch</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -w 1280 -h 720 -console</tt>
 
 Click okay.
@@ -223,7 +223,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the insurgency.exe in the <tt>..\Steam\steamapps\common\insurgency2</tt> folder.
+* ProgramPath: select the **insurgency.exe** in the <tt>..\Steam\steamapps\common\insurgency2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -w 1280 -h 720</tt>
 
 Click okay.
@@ -242,7 +242,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the left4dead2.exe in the <tt>..\Steam\steamapps\common\Left 4 Dead 2</tt> folder.
+* ProgramPath: select the **left4dead2.exe** in the <tt>..\Steam\steamapps\common\Left 4 Dead 2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -window -w 1280 -h 720 -console</tt>
 
 Click okay.
@@ -257,7 +257,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the tf.exe in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
+* ProgramPath: select the **tf.exe** in the <tt>..\Steam\steamapps\common\Team Fortress 2</tt> folder.
 * CommandLine: <tt>-steam -insecure +sv_lan 1 -force32bit -window -console</tt>
 
 Click okay.
@@ -274,7 +274,7 @@ Start HLAE.exe.
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Custom Loader</tt>
 
 * HookDLL: select the `AfxHookSource.dll` from the **x64 sub-folder**.
-* ProgramPath: select the `tf_win64.exe` in the `..\Steam\steamapps\common\Team Fortress 2` folder.
+* ProgramPath: select the **tf_win64.exe** in the `..\Steam\steamapps\common\Team Fortress 2` folder.
 * CommandLine: `-steam -insecure +sv_lan 1 -window -console`
 
 Click okay.
