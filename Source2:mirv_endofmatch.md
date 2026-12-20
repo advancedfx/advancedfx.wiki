@@ -5,7 +5,7 @@ It is enabled (`1`) by default. Set to `0` to hide the end screen.
 <br>
 Requires HLAE 2.181.1 or newer.
 
-## `mirv_endofmatch pause <0|1>`
-It is disabled (`0`) by default. Set to `1` to pause demo at the end of playback.
+## `mirv_endofmatch pause 0|1`
+It is disabled (`0`) by default. Set to `1` to pause the demo at the end of playback.
 <br>
 Requires HLAE 2.194.0 or newer.
