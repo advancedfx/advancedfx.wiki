@@ -16,4 +16,4 @@ To disable set to 0 (default).
 
 ## Player Crosshair
 
-When using mirv_pov the cl_show_observer_crosshair 0|1|2 engine command is supported (you probably want to set it to 2).
+When using `mirv_pov` the `cl_show_observer_crosshair 0|1|2` engine command is supported (you probably want to set it to 2).
