@@ -25,3 +25,7 @@ Optionally, if demo contains players voices and you want them to be included, do
 _It's only required to do it once per demo. It does set userids to `tv_listen_voice_indices` and `tv_listen_voice_indices_h` cvars to enable their voices._
 3) `mirv_fix voiceUi 1` to display voice indicators in UI of players that are currently speaking
 4) Also make sure that `snd_voipvolume` is set to value higher than `0` e.g. `1` (sets voices volume)
+
+# See also
+
+* [[Source:mirv_pov]] (for CS:GO)
