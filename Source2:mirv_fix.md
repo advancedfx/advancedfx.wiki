@@ -25,6 +25,7 @@ Enabled by default (1), normalizes demo clock on pause/recording start, which re
 
 ## `mirv_fix voiceUi 0|1`
 
-Enable (1) / disable (0) fix to show talking players in HUD during demo playback. Disabled by default (0).
+Enable (1) / disable (0) fix to show talking players in HUD during demo playback. Disabled by default (0).<br> 
+See usage example [here.](https://github.com/advancedfx/advancedfx/wiki/Source2%3Amirv_pov#example)
 <br>
 <sub>Requires HLAE 2.194.0 or newer.</sub>
