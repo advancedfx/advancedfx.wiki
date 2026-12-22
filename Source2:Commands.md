@@ -20,6 +20,7 @@ Command | Source 2 game support | Purpose
 [[mirv_loadlibrary \|Source2:mirv_loadlibrary ]] | CS2 | Load DLL files
 [[mirv_noflash\|Source2:mirv_noflash]] | CS2 | Suppress flashbang effect
 [[mirv_panorama\|Source2:mirv_panorama]] | CS2 | Modify panorama panels
+[[mirv_pov\|Source2:mirv_pov]] | CS2 | Turn a CSTV demo into a fake POV (in-eye) demo
 [[mirv_replace_name\|Source2:mirv_replace_name]] | CS2 | Change names of players in some parts of the HUD
 [[mirv_reshade\|Source2:mirv_reshade]] | CS2 | Control whether ReShade advancedfx plugin will be enabled or not
 [[mirv_script_exec\|Source2:mirv_script_exec]] | CS2 | Execute code in the scripting interface
