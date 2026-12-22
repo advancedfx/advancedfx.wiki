@@ -19,7 +19,7 @@ Enable (1) / disable (0) fix for smooth animations (Default: 0).
 
 ## `mirv_fix demoClock 0|1`
 
-Enabled by default (1), normalizes demo clock on pause/recording start, which results in a more consistent camera position between repeated takes.
+Enabled by default (1), normalizes demo clock on pause/recording start, which results in more consistent recordings between repeated takes.
 <br>
 <sub>Requires HLAE 2.194.0 or newer.</sub>
 
