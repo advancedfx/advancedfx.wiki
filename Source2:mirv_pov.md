@@ -1,5 +1,4 @@
-Turns a CSTV demo into a fake POV demo for the chosen player index or steamid.
-
+Turns a CSTV demo into a fake POV demo for the chosen player index or steamid.<br>
 <sub>Requires HLAE 2.194.0 or newer.</sub>
 
 # Usage
