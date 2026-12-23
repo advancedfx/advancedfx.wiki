@@ -1,20 +1,15 @@
 This command is for modifying some panorama related things.
 
+Requires HLAE 2.187.6 or newer.
+**Since HLAE 2.194.0 this command was greatly improved, see below.**<br> 
+Before that it only allowed setting `opacity` property and match panel only by `panelId` or `panelClassName`.
+
 **Table of Contents**
-* [Supported Games](#supported-games)
 * [Command list reference](#command-list-reference)
 * [Examples](#examples)
 * [Notes](#notes)
 
-## Supported Games
-
-Only Counter-Strike 2 is supported.
-Requires HLAE 2.187.6 or newer.
-
 ## Command list reference
-
-**Since HLAE 2.194.0 this command was greatly improved, see below.**<br> 
-Before that it only allowed setting `opacity` property and match panel only by `panelId` or `panelClassName`.
 
 Available commands:
 | Command | Description |
