@@ -6,7 +6,7 @@
 * [Command list](#commands)
 * [Tutorials](#tutorials)
 * [Launching Alien Swarm](#launching-alien-swarm)
-* [Launching Black Mesa](#launching-black-mesa-2024-version)
+* [Launching Black Mesa](#launching-black-mesa)
 * [Launching CS:GO](#launching-counter-strike-global-offensive)
 * [Launching CS:CO](#launching-classic-offensive)
 * [Launching CS:S](#launching-counter-strike-source)
@@ -62,7 +62,7 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Launching Black Mesa (2024 version)
+## Launching Black Mesa
 
 Start HLAE.exe.
 
