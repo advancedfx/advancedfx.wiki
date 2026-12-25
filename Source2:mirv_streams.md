@@ -268,26 +268,28 @@ Notes:
 
 ### Restoring Old Streams Behavior
 
-CS2 update (1.41.8.3) was a breaking change for HLAE and in the hurry the streams behavior changed in the version [HLAE 2.192.4 (2026-09-24T11:58Z)](https://github.com/advancedfx/advancedfx/releases/tag/v2.192.4) that addressed it.
+CS2 update (1.41.8.3) was a breaking change for HLAE and in the hurry the streams behavior changed in the version [HLAE 2.192.4](https://github.com/advancedfx/advancedfx/releases/tag/v2.192.4) that addressed it.
 
-Here's how to restore streams behavior close to the previous version [HLAE 2.192.3 (2026-09-23T14:38Z)](https://github.com/advancedfx/advancedfx/releases/tag/v2.192.3):
+Here's how to restore streams behavior close to the previous version [HLAE 2.192.3](https://github.com/advancedfx/advancedfx/releases/tag/v2.192.3):
 
 ### Old-style normal stream
-
+```
 mirv_streams add normal oldNormal;
 mirv_streams edit oldNormal capture beforePresent;
 mirv_streams edit oldNormal actionFilter clear;
 mirv_streams edit oldNormal actionFilter addEx "viewName=CSGOHud" scope=pass action=noDraw;
 mirv_streams edit oldNormal actionFilter addEx "viewName=PanoramaEngineConsole" scope=pass action=noDraw;
+```
 
 ### Old-style hud stream
-
+```
 mirv_streams add normal oldHud;
 mirv_streams edit oldHud clearBeforeUi 0.5 0.5 0.5 0;
 mirv_streams edit oldHud scopeAction noDraw;
 mirv_streams edit oldHud overlaysAction noDraw;
 mirv_streams edit oldHud actionFilter clear;
 mirv_streams edit oldHud actionFilter addEx "viewPass=CSGOCrosshair" scope=pass action=noDraw;
+```
 
 # Editing streams
 
