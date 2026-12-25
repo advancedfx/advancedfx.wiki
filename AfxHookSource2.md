@@ -5,7 +5,7 @@
 * [Tutorials](#tutorials)
 * [Launching CS2](#launching-counter-strike-2)
 * [Command line descriptions](#command-line-descriptions)
-* [Old HLAE versions for breaking CS2 changes](#old-hlae-versions-for-breaking-cs2-changes)
+* [Old HLAE versions for specific CS2 versions](#old-HLAE-versions-for-specific-CS2-versions)
 
 # About
 
@@ -81,4 +81,4 @@ See https://developer.valvesoftware.com/wiki/Command_line_options_(Source_2) for
 ### Other possible command line options
 * `-afxFixNetCon`: https://github.com/ValveSoftware/csgo-osx-linux/issues/3603#issuecomment-2163695087
 
-# [Old HLAE versions for breaking CS2 changes](https://github.com/advancedfx/advancedfx/wiki/Old-HLAE-versions-for-specific-CS2-versions)
+# [Old HLAE versions for specific CS2 versions](https://github.com/advancedfx/advancedfx/wiki/Old-HLAE-versions-for-specific-CS2-versions)
